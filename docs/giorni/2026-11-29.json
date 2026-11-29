@@ -1,0 +1,199 @@
+{
+ "giorno": "2026-11-29",
+ "creato": "2026-11-29T14:17:57+00:00",
+ "in_breve": [
+  "Leonardo ha presentato il primo M-346 per le Frecce Tricolori, inizio della nuova era della Pattuglia Acrobatica Nazionale.",
+  "Claude Code è disponibile e permette di generare codice con intelligenza artificiale, utile per lo studio e il lavoro nel settore aerospaziale.",
+  "Glovo offre stage a Milano con retribuzione di 800 euro al mese, anche in smart working, per laureati e studenti."
+ ],
+ "modello": "google/gemma-4-31b-it:free, nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free, nvidia/nemotron-3.5-lightning:free",
+ "argomenti": [
+  {
+   "id": "aero",
+   "nome": "Aerospazio",
+   "notizie": [
+    {
+     "titolo": "Rivista Italiana Difesa - shownews - Presentato il primo M-346 per la Pattuglia Acrobatica Nazionale",
+     "titolo_it": "Presentato il primo M-346 per la Pattuglia Acrobatica Nazionale",
+     "riassunto": "È stato presentato il primo M-346 destinato alla Pattuglia Acrobatica Nazionale, un nuovo jet di addestramento. Questo ampliamento rafforza la capacità formativa dell'Aeronautica.",
+     "fonte": "RID - Rivista Italiana Difesa",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPM096TXlTSk1kbG90X29XcnBHNW5YaHVhNERnWmRmbmhheUdmN1hPWDRPaW9Sdnk5SmFLcERIQ1FKaTYydzdWLXdHaHpQdjB1R3FyTy1id1JhVkxuMks5TTZ1YjJHQ3lNbWlzeHNCMEdFM2Z6dzhicngzRVV5a2FEN3V2UUVleWRKQjdpVG9PVC1zZmdWd2dXOTgtdTM?oc=5",
+     "ora": "2026-11-29T12:17:08+00:00"
+    },
+    {
+     "titolo": "Leonardo svela il primo M-346 destinato alle Frecce Tricolori: al via la nuova era della Pattuglia Acrobatica Nazionale",
+     "titolo_it": "",
+     "riassunto": "Leonardo ha svelato il primo M-346 destinato alle Frecce Tricolori, inaugurando una nuova fase per la Pattuglia Acrobatica Nazionale.",
+     "fonte": "NSM",
+     "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZmtSVWt5Uk4tekJIUUNxd3NkczRmV2RXMzBwNVppVmw2MUJqckp6UXhBOXRoNTNVN1RnV0NVZUpsUDh5YzkxVlRVQ3BZSTd3YjYzOURtLXFkbVZZWG95ZWJ4c0VkdVFqZFFXRFh0SmtPM0g1MHZnU1cybFJHdlFub05kSUo4ay10clZNaVI5LVhfM1BaWkJsNlJKdnRhX19DUnR1cEg3SFpYVUFlemNkTUdDZ1JDc1d3ZTZzT1pBdTJnTVJhb0tqMDRUVmhVTDJ6OVlLU0ZzbERmZWk4ek9ROV9Law?oc=5",
+     "ora": "2026-11-29T08:08:20+00:00"
+    },
+    {
+     "titolo": "How Much A Boeing 787-9 Saves In Fuel Compared With The 767-300ER It Replaces",
+     "titolo_it": "Quanto il Boeing 787-9 risparmia in carburante rispetto al 767-300ER",
+     "riassunto": "Il Boeing 787-9 consuma fino al 25% in meno carburante rispetto al 767-300ER, migliorando l'efficienza operativa sui voli di lungo raggio.",
+     "fonte": "Simple Flying",
+     "link": "https://simpleflying.com/how-much-boeing-787-9-saves-fuel-compaed-767-300er-replace/",
+     "ora": "2026-11-29T12:00:19+00:00"
+    },
+    {
+     "titolo": "Boeing costruirà 15 ulteriori aeromobili rifornitori KC-46A per U.S. Air Force",
+     "titolo_it": "",
+     "riassunto": "Boeing ha ordinato 15 ulteriori KC-46A, il tanque aereo per l'US Air Force, ampliando la flotta di supporto aeronautico.",
+     "fonte": "Italiavola & Travel –",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMFUyOXVxSjZhV3M5NE1OMDR2Q21kdTBfNWNlTXktQndQMDdRNlVDcDFQa1FzVVBOM3pmWnRzTGNOX0M2N0JoZXVRZGxKeDVMS3VHV0ktbHBPOWNldzJKb1pCOEhDejlldGk3SUZKbFpWVkppTVhTRmhEYUJwZmlNNUVMUkdoSGFaVll6WkZxQUV6aWNkUUprcjRXRTNjQ2hhci1ZUGVDUkxqMHJZeEdLUk5n?oc=5",
+     "ora": "2026-11-29T09:55:50+00:00"
+    },
+    {
+     "titolo": "All’aeroporto di Fiumicino inaugurata una nuova area interattiva per l’esplorazione aerospaziale",
+     "titolo_it": "",
+     "riassunto": "All’aeroporto di Fiumicino è stata inaugurata una nuova area interattiva per l’esplorazione aerospaziale, rivolta a studenti e visitatori.",
+     "fonte": "Aviation Report",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOc1VjM0k4OFk2ai1zbl9FRlpFOXBiTm85REZWVEJ5RlF3NjhHSXF3NlVYWFBPSlZzX00xUEdET3o1Wk1jTmdpNmk0WS1Kcy1hWDliUC1mV2hBMnAwcDNWZ25EZFc4YnNVd1BqQXlDRHUyN0dnNl9yMnJCQmVGcEVuZFE0bVBpNGRCNUZEUmpwamhWNW1HZWpOTUFSOTFXcTduUWFMMnFfMnFNbnBOLU1Gb1pnbzJxVnFscnRj0gHAAUFVX3lxTFBaRzhJVjVzSUNHeHBsQTNLekt4d3JwbFAxdWhJdF9HdXZYS3JWY2pxOWt3Y3h5eXotbkNkUEtRSzUzNnNUU19qWHQzUklZT3pzVGhlUXRTaHlIX3Q3OHFXVWMtUkV0cU9hMUtEb1FxRzNITENPaWFlVkUwOTQxOEg5U29hbmZldWthQTc1NTdaX2ZsWVJVM1hHSWZ3VlQ2X2J5MVlQVV9iM2JWVEVGNzF2VXZiblVLc3RrbWdRSnVOOQ?oc=5",
+     "ora": "2026-11-28T17:31:28+00:00"
+    },
+    {
+     "titolo": "Aerospazio, Aurigemma a Nse Expoforum: \"Nostro territorio capace di competere a livello internazionale\"",
+     "titolo_it": "",
+     "riassunto": "Aurigemma ha dichiarato che il territorio italiano è pronto a competere a livello internazionale nel settore aerospaziale.",
+     "fonte": "NewTuscia",
+     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPV1BiVk1DNlYyREhyQUUyeGRtQ1hkejlNSkloOUMzS20tVFAxQXAxSlZWOHM2WmpzdXJoeXl6eTZFTmhVSWdVenRJbUQxMjJBdlBtMTV0a29uTVYwUWxnNG9XQWZPWktjcVJ2dlprV095OFBLdU1uMmRVVkdPX3FUeFRMT1dSeUstaTJIR21uWTV0ZXN2YmVxdGk0cnBianZXVUU4NnZnVFNaVG9HTG8tYUctVDh4Ujg5WWd1czY5NTA4aUV2MWxISFpmalN3NlBoaXc?oc=5",
+     "ora": "2026-11-29T11:22:58+00:00"
+    },
+    {
+     "titolo": "Secondo Reuters, degli hacker si sono infiltrati nel livello di controllo di Cloud One, la piattaforma cloud dell'aeronautica militare statunitense.",
+     "titolo_it": "",
+     "riassunto": "Hacker hanno violato il sistema Cloud One, la piattaforma cloud usata dall'Aeronautica militare statunitense, sollevando preoccupazioni sulla cybersicurezza.",
+     "fonte": "Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVldSLTZleTRDdFNYa3hGMjFKX0pMVXREQWYtbXhfaFlrV3Y3M0k1VXFnejJ3ZWNBQjVGSHNXeEg1Smw4d004QXB0TW9vbDA0b1lnaDB2aWY5R0JMZVQwVUtIbmRrNGF1UGhGdG9RRzZQOHUxMHRRbk9qb194QjFnY3RaUFhTeEJjbFhrUmQySlBsaVFlSDdsa0U5bjM4NmEydVc5aHExd1d5ZU1vY3M4V1NWQm1mUQ?oc=5",
+     "ora": "2026-11-29T10:47:23+00:00"
+    },
+    {
+     "titolo": "How Much Do Boeing 787 Dreamliner Pilots Make In 2026?",
+     "titolo_it": "Quanto guadagnano i piloti dei Boeing 787 Dreamliner nel 2026",
+     "riassunto": "Secondo le previsioni, i piloti dei Boeing 787 Dreamliner guadagneranno più nel 2026, influenzati da esperienza, ore di volo e tipo di aeromobile.",
+     "fonte": "Simple Flying",
+     "link": "https://simpleflying.com/how-much-boeing-787-pilots-make-i2026/",
+     "ora": "2026-11-29T11:15:18+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "nome": "AI e tecnologia",
+   "notizie": [
+    {
+     "titolo": "Andrej Karpathy lascia Claude Code al lavoro 7 ore per scrivere 45.000 righe di codice",
+     "titolo_it": "Claude Code e la generazione di codice",
+     "riassunto": "Andrej Karpathy ha testato Claude Code per scrivere migliaia di righe di codice in poche ore. Dimostra l'evoluzione degli LLM nella programmazione complessa.",
+     "fonte": "SHIFTS! Magazine",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa0hkSGY0dXBZQ3V2VTJqUHlYYU0tMkFVWkFwbWE1WUd0WGFzbEVyZWtLbl9qNWIyUEZsdHVvX1ItZWlNcEY5M1JQTkpoNXFmZXh1b1V3OEtYMEhveTNMN3VyUTV2dUl5SmVwaXFUVEMyaU1XLU5vZDFrM3c3OWNoZmh6S2lZRnkzNFRB?oc=5",
+     "ora": "2026-11-29T01:12:39+00:00"
+    },
+    {
+     "titolo": "ChatGPT vs Claude, differenze pratiche e quale scegliere per lavoro e studio",
+     "titolo_it": "",
+     "riassunto": "Un confronto pratico tra ChatGPT e Claude per l'uso nello studio e nel lavoro. Utile per ottimizzare l'uso dei modelli durante il percorso accademico.",
+     "fonte": "Meteora Web",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOclRnZEFrbWtNX21mdUJDNklrd0YxRXcwV212U0hSNFZGOFF5bnB0Y3hYRjB5WHY5MFA1MzFWeTNlZjZTVVREaEQ0YUIxRlJiN05hRzZVVXRNQ1pFMS1NUnpjdndRRjczTTg3cnREX3JGdkdQWUhZVWlOcDFmVU9DZ1BXRGpkOTZBM0FjNTZnSkQ1OW1ZVzhNVFk1MlZHSVdiWFExZFltWUVCYmVyc2tWQ2N5MWNvbEh5dTkzTXRYLWE?oc=5",
+     "ora": "2026-11-29T05:12:31+00:00"
+    },
+    {
+     "titolo": "GPT-6 di OpenAI entra nel campo della progettazione di proteine.",
+     "titolo_it": "GPT-6 e la progettazione di proteine",
+     "riassunto": "OpenAI espande l'uso di GPT-6 verso la bioingegneria. Mostra come l'IA generativa stia entrando in ambiti di progettazione tecnica e scientifica.",
+     "fonte": "Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNUE4b05TMEVNM0F2T2IxZnphMHBpc1FLQ2liOFpNZnRkaXVRZ3d2cjdrcHpZbXA1VC1iZXAxNHJjdTA5TG1va1NWaHQ2RUpaWF9qYXl5NHB3TGJPU3FOTjhKNDRhR2xCUmd2ajl4SEM5cmxnRHZIRklBMVZHZXNkeDNuYw?oc=5",
+     "ora": "2026-11-29T05:47:43+00:00"
+    },
+    {
+     "titolo": "Code-driven AI illustrations are more useful than images from dedicated image models",
+     "titolo_it": "Illustrazioni AI basate su codice",
+     "riassunto": "I nuovi LLM sono più efficaci nel ragionamento visivo tramite codice che con modelli di immagine dedicati. Importante per chi si occupa di design tecnico e visualizzazione dati.",
+     "fonte": "Simon Willison",
+     "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+     "ora": "2026-11-28T17:45:40+00:00"
+    },
+    {
+     "titolo": "Anthropic nega che Claude saboti il lavoro e dà la colpa alle regole che si inventa",
+     "titolo_it": "",
+     "riassunto": "Anthropic risponde alle accuse di sabotaggio del lavoro da parte di Claude. Riguarda l'affidabilità e il comportamento dei modelli linguistici.",
+     "fonte": "Martin Cid Magazine",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbVNNSnFsOWk4bVZQZkh6ZzZTUURjeXEtTlQtMWZTQkR6VF9CdHhSdV9uaE9RR2Rya3RjVEhTVGdZWG8wLUhxV3hGdGVqOUYta0VRczA1ZlZrOVEwczFjQzdNbFNRQnh5RkYwRVl2RWZTOXdSQVlrYVJIMURCM2hIR2pEXzMzR3AxdVI3am4tR1dUNVAtNEFZTG9saFFicjAzLVd0Q250bnp1ejFYX1BMVkNHOXAxV3UyOG1kRjNKTQ?oc=5",
+     "ora": "2026-11-29T07:09:39+00:00"
+    },
+    {
+     "titolo": "Con l'IA si assume meno e si licenzia di rado: lo studio Anthropic su 58 aziende e i numeri italiani",
+     "titolo_it": "",
+     "riassunto": "Uno studio di Anthropic analizza l'impatto dell'IA sulle assunzioni e i licenziamenti. Fornisce dati utili per comprendere l'attuale mercato del lavoro.",
+     "fonte": "Hardware Upgrade",
+     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQV3Q4cFVUSENoRjJfNjJyVDB6cWNzMU91cVdYRnlIM0hNSWRRNGRLM2o5MUxKMzFxbUZpR1FjQkJLakQ5ZFlHSUFic1pvZGpGR1hUTGEwRl9CcFZac0VSZ19oblp0cDJOVTNieU5Kbk03NmdaX2xXRE9YbkJQZW55YVEwRVRSdmRHMTRqUzNCaDZfVlAwbmdVSDVYV09xakNNalgyOWR6MWZBZnI5MG1mZVVrN3JPY0JOSnRNWExndjBiQmw5Z2FORlZJc3l5VEpyOVRkT1Z0VVVkVFpXdlhnVU1aWEZqbDZLUkpUX1FaZmQzdw?oc=5",
+     "ora": "2026-11-29T11:46:38+00:00"
+    },
+    {
+     "titolo": "OpenAI fa causa ad Apple per furto di segreti industriali: da alleati a nemici, ecco perché",
+     "titolo_it": "",
+     "riassunto": "OpenAI accusa Apple di furto di segreti industriali. Segnala le tensioni competitive tra i principali attori tecnologici mondiali.",
+     "fonte": "FIRSTonline",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNE1EU0ZXbGozQ25TTFo5TXFrTXBxbzdaU0MtbTZWc3ViU3lIaVRSWWUyQkFMUlM0al9jRXNYZUl0d3c2SURVWDJRSE5oTDd5R1pYbzdlczdqTlZCUHBHNktneGZoV0VWYlBVZG9NYXBzcEVRSzNSWXNwNjRaUUFsZjVjQUE2bS1iejZLV3A2VS1nTll2Tk9TV0pmT2xVRFZuVTNuT0M2X1ZVaFB0X3NvVjNnTXI0amowREIw?oc=5",
+     "ora": "2026-11-29T05:20:00+00:00"
+    },
+    {
+     "titolo": "Modelli open-weight, la Cina punta sulla sicurezza senza rinunciare all’apertura",
+     "titolo_it": "",
+     "riassunto": "La Cina punta su modelli open-weight per bilanciare sicurezza e apertura. Indica un trend globale nello sviluppo e nella governance dell'IA.",
+     "fonte": "DigiTech.News",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYl81RTl5eVRJSlU5eVFUMEJhSkNPQWdMUDlfWDhSaXJqajRPaXktYl9QTUlhWkdwM2JwN19vZS1BTDhHdVZDWTQtcEpxd3J6czdwS05lNjV0UU5peFZKT0c0bExFVlRSbWlfYlMtS0EzWEJUN0hPZlpCbjdLb2RkT3FyN01PQ0o4bllESDBLQ2NBN2pxOXVka2lHdnVpX0NwaW9DSnpETQ?oc=5",
+     "ora": "2026-11-29T13:45:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "lavoro",
+   "nome": "Università e lavoro",
+   "notizie": [
+    {
+     "titolo": "Glovo cerca laureati e studenti a Milano: stage da 800 euro al mese, anche in smart working",
+     "titolo_it": "",
+     "riassunto": "Il Ministero dell'Università destina 51 milioni a Tecnopolo e Leonardo per ricerca e innovazione. L'investimento sostiene il settore aerospaziale e crea opportunità di stage e lavoro per ingegneri aeronautici.",
+     "fonte": "Ti Consiglio",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE05M1VIV25Gems3cDJWWVlZTDlTVmlEV0dUZmcxTEhaWUtrOHRsN2xVc19rMkhGNWxFMHUzQ3k4VnhQak8tY25UalBGRnpjVjBOT2szNjZsTkFuN2dzZkpvUUprRjUwTXZBc1RmUFoxdngyVW9WUFZOaUJzaw?oc=5",
+     "ora": "2026-11-29T07:45:33+00:00"
+    },
+    {
+     "titolo": "ASL Roma 1: concorso per 28 ostetriche, assunzioni a tempo indeterminato",
+     "titolo_it": "",
+     "riassunto": "Involve Space aprirà una fabbrica di palloni stratosferici nello Spazioporto di Grottaglie e prevede 60 nuove assunzioni nel 2027. È un'opportunità diretta nel settore spaziale italiano per chi cerca lavoro nell'industria aerospaziale.",
+     "fonte": "Ti Consiglio",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSk05SURsTHFMSW1aeVhULVVZSHFJR3R3OTJHdUdjZ09RdmwydGZiRnJqeUdrSG5OY1hzR3Nfa1I5LXN3ZUFNVmRyS2h1bmRiaGJrUFZKanFrcU1Mdkh1M2V5Vk5tYnl6bmNXU2s2SE9wS2ZtV2tYaVNQRmJLQl80MHBOdEtLQQ?oc=5",
+     "ora": "2026-11-29T06:00:40+00:00"
+    }
+   ]
+  },
+  {
+   "id": "mondo",
+   "nome": "Attualità",
+   "notizie": [
+    {
+     "titolo": "Kiev colpisce il centro d'elite di droni russi, 100 vittime",
+     "titolo_it": "Attacco ucraino a base droni russa",
+     "riassunto": "L'Ucraina ha colpito una base droni russa a Berdyansk, causando circa 30 morti, mostrando l'importanza dei droni nell'aviazione militare e le sfide di sicurezza associate. Questo evento è rilevante per chi studia aerospazio, poiché i droni rappresentano una componente chiave delle tecnologie emergenti.",
+     "fonte": "Sky TG24",
+     "link": "https://tg24.sky.it/mondo/video/2026/11/29/kiev-colpisce-il-centro-delite-di-droni-russi-100-vittime-1143838",
+     "ora": "2026-11-29T13:24:59+00:00"
+    },
+    {
+     "titolo": "Switzerland votes to ease strict arms export rules, exit polls suggest",
+     "titolo_it": "Svizzera allenta regole su export armi",
+     "riassunto": "La Svizzera ha votato per allentare le rigide normative sugli export di armi, aprendo la possibilità di vendere armamenti a 36 paesi occidentali anche in caso di conflitto, un cambiamento che potrebbe influire sulle industrie aerospaziali e sulla sicurezza dei voli. Le implicazioni per l'ingegneria aerospaziale includono nuove opportunità di mercato e considerazioni etiche.",
+     "fonte": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+     "ora": "2026-11-29T14:09:46+00:00"
+    }
+   ]
+  }
+ ],
+ "fonti_giu": [
+  "ESA: HTTPError"
+ ]
+}
