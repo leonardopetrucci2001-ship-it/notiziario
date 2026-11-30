@@ -1,0 +1,187 @@
+{
+ "giorno": "2026-11-30",
+ "creato": "2026-11-30T16:58:26+00:00",
+ "in_breve": [],
+ "modello": null,
+ "argomenti": [
+  {
+   "id": "aero",
+   "nome": "Aerospazio",
+   "notizie": [
+    {
+     "titolo": "The $5.3 Billion Program Turning 2 Stored Boeing 747-8s Into America's Next Air Force One",
+     "titolo_it": "",
+     "riassunto": "Air Force One is getting the modern treatment, with the new VC-25B program almost arriving. In the meantime, a bridge 747-8 is being trusted.",
+     "fonte": "Simple Flying",
+     "link": "https://simpleflying.com/the-53-billion-program-turning-2-stored-boeing-747-8s-into-americas-next-air-force-one/",
+     "ora": "2026-11-30T15:30:18+00:00"
+    },
+    {
+     "titolo": "Sciopero aerei 4 dicembre 2026, voli garantiti ENAC: orari, Fiumicino, Malpensa, Ryanair, ITA Airways, easyJet e rimborsi",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "AlphabetCity",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTUE3aHI2OXdoQXdLeHZwOGVIbGRuUDd3TXVrVUJrdUk5aUE4VnZDSmxYS1l0cFIzcVFrYmYtTDVXVXk5TFgxRmd5dGtya2NPNXRKaWtRTHYxVU9wOTlieHFfaVJpOThXeElCbXM2SW9xb1VvN2VkSDZfekxoZUw0LUdYQ0xSQWVPNnVOMjhVTVA?oc=5",
+     "ora": "2026-11-30T12:15:18+00:00"
+    },
+    {
+     "titolo": "EASA published Revision from November 2026 of the Easy Access Rules for Air Traffic Controllers’ Licensing and Certification",
+     "titolo_it": "",
+     "riassunto": "European Union Aviation Safety Agency has published the Revision from November of the Easy Access Rules for Air Traffic Controllers’ Licensing and Certification available in PDF, machine-readable XML, and in a new improved online version with:",
+     "fonte": "EASA",
+     "link": "https://www.easa.europa.eu/newsroom-and-events/news/easa-published-revision-november-2026-easy-access-rules-air-traffic-controllers-licensing-and",
+     "ora": "2026-11-30T00:00:00+02:00"
+    },
+    {
+     "titolo": "Cpc e Mitsubishi Chemical Group a Modena, 'guardiamo anche ad aerospazio e difesa'",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "ANSA",
+     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxONklOQnBOQ0FKZU1qc0w3NHhFZnhiUHhWWDBlSHlxMkR6NHNUTnl1Y0c4cnlkcm1Jdlc2T0Z6T3NycUJucU15RDZBaFVCczFkZTBUcml0YW1XYmdMcFdpQ0NvZEJBRnpSbWRINm5CdmVZLUJwWm1PZm80a3IwN3BBeHRjTXVWOC1DTUM5QkZkT0xZc2VIOXZPQlMtSjBVZE1Ya1ktRm9zUUFkS0NvbWZuQ1BlR3JVWmFla25jVE5WTmoxU1B3cFBYTUxDNnVkU3NZRGlwaWFxeFpEYUZmY2M5RlcydTFVekVaYTNxRnJGLXNUcmtwTVRTMHExVmpYQ0ZfZDZMdtIBigJBVV95cUxPVDRDTkdUWGFKalhFNnhiNkZMSUhCVmx1WjdoTGRVV0REY2hPSFN6bk9ZdUp5NzBpSjFMOFh0eHZHWmdUSVhlZ0MydWNoa3VpLW1jOWl0Y3NiUVJIcVljVFd1cDVaT1JfdW1qYUpXWWlMbi1JamF4MzFNcENETGR6YVBYOExTTVJrSUxJcVB1dThmTFQzRjlKRXhvR2hFTmxRM1c0NEgzWmZMTVZhdlFWcjJhQVFuN0tsOS0zdkphVXc1aUdTTENGVUNqNzFrU3JoSzh3eTNqNUpyU01iSmk0QU9KOUpUQ08yZ1RUZk5jWGZhUVdJb3F3Rk5ac0xBTzZZRndlYnNoelgyQQ?oc=5",
+     "ora": "2026-11-30T16:20:00+00:00"
+    },
+    {
+     "titolo": "Hubble Studies Galaxy Similar to Milky Way",
+     "titolo_it": "",
+     "riassunto": "A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov. 24, 2026. With its graceful spiral arms and central bar of stars, NGC 4394 closely resembles what astronomers think our home galaxy, the Milky Way, would look like if we were…",
+     "fonte": "NASA",
+     "link": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
+     "ora": "2026-11-30T16:16:57+00:00"
+    },
+    {
+     "titolo": "German Airbus Workers and Lawmakers Push Back Against Joining GCAP",
+     "titolo_it": "",
+     "riassunto": "Airbus employee representatives and a lawmaker warned that Germany could be relegated to a subordinate industrial role if it joins GCAP, instead favoring a collaborative project with Sweden and Spain. Airbus employee representatives and a German lawmaker have spoken out against Germany joining the UK-Italy-Japan-led…",
+     "fonte": "The Aviationist",
+     "link": "https://theaviationist.com/2026/11/30/german-airbus-workers-and-lawmakers-no-gcap/",
+     "ora": "2026-11-30T13:49:26+00:00"
+    },
+    {
+     "titolo": "The Real Reason Emirates Has Ordered More Boeing 777Xs Than Any Other Airline",
+     "titolo_it": "",
+     "riassunto": "With 270 777Xs on order, Emirates leads every other airline by far. Its all-widebody Dubai hub and the end of the A380 explain why.",
+     "fonte": "Simple Flying",
+     "link": "https://simpleflying.com/real-reason-emirates-ordered-more-boeing-777xs-any-other-airline/",
+     "ora": "2026-11-30T09:00:18+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "nome": "AI e tecnologia",
+   "notizie": [
+    {
+     "titolo": "IA, Anthropic rinvia il lancio del nuovo modello \"per migliorarne la sicurezza\"",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Agenzia Dire",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUmRtUW9rR0tDc3hTbDAwSHFPdEwwR2JYSlZxSUVtQjZxVktta1ctZk9GUFgyNFVtelR5TmdPZkZMNWVIN2JtbVlJVi1zVDVmQlRtalJoSkxlZUx6ckNST1FMdi1ZTndIaTc1M1BlUFhpWFFsekdLc2xlMHhGY3FNRFdRY0lSd2VQODNYdkhQaWRjdWU1Y0JsQ1VjN1hXdnNoVkl0OFZ0QlZQOUp1Y2czQmYtaVZ1TmM?oc=5",
+     "ora": "2026-11-30T16:55:05+00:00"
+    },
+    {
+     "titolo": "Anthropic frena lo sviluppo dell’IA e propone un “limite di velocità”: rinviato a gennaio l’addestramento del prossimo modello di punta",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "DDay.it",
+     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNM2Q4aDVaUEFFQkMyOXFSTTBqbnRpTnRxRlJfOU4xaGFuamppcEYxRzRJaWJ2NFUxekEtanRLSTFTTDBWREhFdzBMalVIVmozWDBwR0dLc0hlVHhUdE5vYkN5eDdWVkJ4alMzQnBoTjJZRkZvTWNmZnoyNTZ0NFV4UnpvQzh0bnJIS3NxbmI1QTFFY2hPVGhTdjRwLXAxN0p0N2d3ZTRBdkZVXzQ2b0pab1pmc2N6dG40N1N6cldLYXplVjNHTzFfYTdrTHVEQnFzQ01RM0oyZ090VjdzTDQ4cUJuQkZhUFhBYTVJWVVFNHBvREwxdVpnSEpB?oc=5",
+     "ora": "2026-11-30T16:18:00+00:00"
+    },
+    {
+     "titolo": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+     "titolo_it": "",
+     "riassunto": "Following companies like Meta, Anthropic, and OpenAI, today Apple also announced \"commercial partnerships\" with several news publishers with the goal of expanding Siri AI's ability to respond with \"accurate, up-to-date information from the web.\" Through these new agreements, Siri AI responses can include \"past and…",
+     "fonte": "The Verge",
+     "link": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+     "ora": "2026-11-30T10:15:41-05:00"
+    },
+    {
+     "titolo": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+     "titolo_it": "",
+     "riassunto": "Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace. In a lengthy post on Monday, Amodei lays out possible legislation for regulating frontier AI, which includes a \"speed limit\" on using AI to develop next-gen…",
+     "fonte": "The Verge",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+     "ora": "2026-11-30T10:10:04-05:00"
+    }
+   ]
+  },
+  {
+   "id": "lavoro",
+   "nome": "Università e lavoro",
+   "notizie": [
+    {
+     "titolo": "Nuove assunzioni educatrici",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Comune di Alcamo",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBrWVBDUDcyeXg5QU9lalgzNzRHbHRHYUdZRzNucHg3QmgtcGVhWWVPdjl1MDkyVHlyeV8xaGhNaGRFdEN2RVV6TkY2bGhKcnJWamxMN2dNMi00Tk5WdlhyMXhTNkw0bEpNcVZBNjBocjYyb1ZEV0E?oc=5",
+     "ora": "2026-11-30T16:11:40+00:00"
+    },
+    {
+     "titolo": "Concorsi Pubblici Dicembre 2026: oltre 4200 assunzioni, bandi e scadenze",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Ti Consiglio",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZUVHa25MZFpOMTFzQl9JUmdESVluQ0hidFBOTlBRSm01UU9TWFlYMVNXVUo0bzkwa25BN1FxRi05RlJXaGU3TlZicVRrdW8tTVhOZVVWUTZpd3F3enY1TEJER2NkMDdUaGE3dGl4VnZGcWltQ3lwbFBTcnZRN2Q3b2dzSjhkczBLSWtMX19CYw?oc=5",
+     "ora": "2026-11-30T09:45:56+00:00"
+    },
+    {
+     "titolo": "Come funziona la rappresentanza studentesca alla Sapienza: organi, seggi e poteri",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "UniversiNet Magazine",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOa0hFQnNEaGJfT1djY1oyM0UxV0x6NlIzLXdPcGFDLUY5VXpWN2JCTXV2RnB5OTZvbjNFZ1NHWlU5dFgxVnpoSk9WVnZxbFR0OHNxWnNRakgzS3g1dmhoM0VDQnBlX3dJejZxa19oNUw3U1dPVGlVQmVueW1YaVppNE9yRnA3RTN3MHVTdUlfak9WNjdH?oc=5",
+     "ora": "2026-11-27T16:39:07+00:00"
+    },
+    {
+     "titolo": "La Sapienza raccoglie fondi dopo la morte: il diritto allo studio non può finire in tenda",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "La Cronaca di Roma",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOalFMY0xFMmdqWllpNU9MREx2ZnZsdDc0YVVNeG9HV0Rqem5xZ3FOcUJ5VW9xa1ZCdzJBMXVzYk0xV0hjMHFmZ1RFTjR6dkhHaGttbE50aUo1bXhJLXV1SVFFZWFzVWFjY3VIVjh5S1NCU0F3cU9yQkc4NkdQREN2dUhJWXVoZC02QTRPb1VFRExhZkxLVjVKYmZUT1M0b05TXzByeDFkSnNWNUhteGxnODU5VW5ycHEyNXQyNnc5TFJMRXEzUWc?oc=5",
+     "ora": "2026-11-27T16:23:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "mondo",
+   "nome": "Attualità",
+   "notizie": [
+    {
+     "titolo": "Incontro Meloni-Merz. La premier: \"Temo allargamento guerra Ucraina. Serve prudenza\"",
+     "titolo_it": "",
+     "riassunto": "Il Cancelliere tedesco, in visita a Roma, è stato ricevuto dal Pontefice al Palazzo apostolico. Si è parlato di intelligenza artificiale e del conflitto in Ucraina. Poi il faccia a faccia con la presidente del Consiglio italiana a Palazzo Chigi",
+     "fonte": "Sky TG24",
+     "link": "https://tg24.sky.it/politica/2026/11/30/merz-roma-oggi-papa-leone-xiv-meloni",
+     "ora": "2026-11-30T17:45:00+00:00"
+    },
+    {
+     "titolo": "Meloni: \"Temo allargamento guerra in Ucraina\"",
+     "titolo_it": "",
+     "riassunto": "\"Io temo ovviamente l'allargarsi del conflitto e penso che sarebbe un errore portare il conflitto nel Mediterraneo. Penso che su questo bisogna essere tutti più prudenti e penso che sia importante anche un maggiore coordinamento che anche il presidente Zelensky diceva di voler mettere in campo quando ci siamo…",
+     "fonte": "Sky TG24",
+     "link": "https://tg24.sky.it/politica/video/2026/11/30/meloni-allargamento-guerra-in-ucraina-1144266",
+     "ora": "2026-11-30T17:39:21+00:00"
+    },
+    {
+     "titolo": "Treccani, è 'coraggio' la parola per il 2026",
+     "titolo_it": "",
+     "riassunto": "Di fronte alle incertezze del mondo contemporaneo e alle paure legate al futuro",
+     "fonte": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/cultura/libri/altre_proposte/2026/11/30/treccani-e-coraggio-la-parola-per-il-2026_462ea5d2-c657-41f9-97e8-a3f667ff050d.html",
+     "ora": "2026-11-30T17:43:56+01:00"
+    },
+    {
+     "titolo": "Italia regina del tennis, Musetti: 'Ora punto al numero tre al mondo'",
+     "titolo_it": "",
+     "riassunto": "Volano ascolti e tesserati. Berrettini: 'io capitano in Davis? E' presto..'",
+     "fonte": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/sport/tennis/speciali/coppa-davis/2026/11/30/italia-regina-del-tennis-musetti-ora-punto-al-numero-tre-al-mondo_0027c7fd-27a7-4f26-b1b5-61f4b9e8e3f4.html",
+     "ora": "2026-11-30T17:34:14+01:00"
+    }
+   ]
+  }
+ ],
+ "fonti_giu": [
+  "ESA: HTTPError"
+ ]
+}
