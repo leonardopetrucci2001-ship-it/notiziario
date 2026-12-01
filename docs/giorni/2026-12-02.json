@@ -1,0 +1,227 @@
+{
+ "giorno": "2026-12-02",
+ "creato": "2026-12-01T23:55:33+00:00",
+ "in_breve": [],
+ "modello": null,
+ "argomenti": [
+  {
+   "id": "aero",
+   "nome": "Aerospazio",
+   "notizie": [
+    {
+     "titolo": "Iceye aperta a ruolo Stato italiano in affare Avio mentre Roma esamina offerta - fonti",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9yTnJiWUdkRDNwSlBzSEJwUzRVMWlyOHJGbkFGYVFTb3B0ekhEcWwyRm5FOHBUVUZBRGZXdFJYdWo0ZThnTFZXdnZ5aDF3aGwzdDR3NTFyNHpJWkJaY01idUlSdXVOS2N6Qzh1LWxWSWNRWnpDQllJ?oc=5",
+     "ora": "2026-12-01T16:57:22+00:00"
+    },
+    {
+     "titolo": "Esami per piloti di droni, PND e DAST Confesercenti chiedono cambiamenti all’ENAC",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Drone Blog News",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVi1TWmZXNGo5a1FkX0NwNWt5dEk1MUZCU2pMMmlOamRpZE9sV09KTjBQVGxrU2o2el9ZTHFjWUFPLVBJOU1tb3o3NFExV3pLR3c2YTNaMndna283cmlGWlJUVU9WczNpT0h4UVNFUmpFdWdaQjFTeEZfYjExY0daVGk4ejdfZzcxVkFSeWpZdHBGMHpQWGZoYkhZTEZrSGdCMmZyNUZnNWRqTVE?oc=5",
+     "ora": "2026-12-01T14:37:29+00:00"
+    },
+    {
+     "titolo": "Leonardo unveils AW109 EVO to replace GrandNew",
+     "titolo_it": "",
+     "riassunto": "Leonardo unveiled the AW109 EVO at European Rotors in Lyon, France, on December 1, 2026, giving its light…",
+     "fonte": "AeroTime",
+     "link": "https://www.aerotime.aero/articles/leonardo-aw109-evo-grandnew",
+     "ora": "2026-12-01T20:55:41+00:00"
+    },
+    {
+     "titolo": "FedEx orders 16 Boeing freighters, becomes first US customer for 777-8F",
+     "titolo_it": "",
+     "riassunto": "FedEx said on December 1, 2026, that it had ordered 16 Boeing 777 freighters to replace its aging…",
+     "fonte": "AeroTime",
+     "link": "https://www.aerotime.aero/articles/fedex-boeing-777-freighter-order-md-11-retirement",
+     "ora": "2026-12-01T20:31:26+00:00"
+    },
+    {
+     "titolo": "How Emirates Quietly Built A Backup Plan For The World's Longest Airbus A380 Route",
+     "titolo_it": "",
+     "riassunto": "The airline offers a nonstop and one-stop itinerary between Dubai and Auckland.",
+     "fonte": "Simple Flying",
+     "link": "https://simpleflying.com/emirates-quietly-built-backup-plan-worlds-longest-airbus-a380-route/",
+     "ora": "2026-12-01T20:30:18+00:00"
+    },
+    {
+     "titolo": "Allegiant Air Adds 40 New Boeing 737 MAX Routes: See Full List Now",
+     "titolo_it": "",
+     "riassunto": "Allegiant shifts busy seasonal services to high-capacity MAX 8-200 aircraft, boosting departures on core Myrtle Beach and Punta Gorda links.",
+     "fonte": "Simple Flying",
+     "link": "https://simpleflying.com/allegiant-air-adds-40-new-737-max-8-routes/",
+     "ora": "2026-12-01T19:30:19+00:00"
+    },
+    {
+     "titolo": "Garmin Introduces Panel-Mount DME",
+     "titolo_it": "",
+     "riassunto": "New $9,000 unit brings standalone distance measuring equipment to Garmin’s general aviation avionics lineup.",
+     "fonte": "AVweb",
+     "link": "https://avweb.com/aviation-news/garmin-introduces-panel-mount-dme/",
+     "ora": "2026-12-01T19:12:47+00:00"
+    },
+    {
+     "titolo": "Pan Am Revival Seeks Federal Approval for Charter Flights",
+     "titolo_it": "",
+     "riassunto": "The Miami-based carrier plans to begin passenger operations with a single Airbus A320.",
+     "fonte": "AVweb",
+     "link": "https://avweb.com/aviation-news/pan-am-revival-seeks-charter-flight-approv/",
+     "ora": "2026-12-01T16:57:19+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "nome": "AI e tecnologia",
+   "notizie": [
+    {
+     "titolo": "Anthropic rinvia il modello: rischio roadmap per le API",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "AI4Business",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQzBhTmxDWnJfczhLM3ctd1JkanNHbUhQcmFPS0FhcDRKb1JmOGNuajk1aDE2dmVLZXg1R1VKM0F3VHNSQlMxYS1jSDZRa0tQcWk0MVd2Uy0tbGo0czhEVG5MQ0xBRy1Yck4wVDdlYVFJbG5BeW1MY3ZlWHVEZ0FaMmc5TTNaM2xEYnhWZXVkS3BOcmZxRUlGVVVvR0FMS2d4N0pZMjBtR0pHYUJkT25LSGF5c2ZQUDZiOVd6TzlFUElCQTQ?oc=5",
+     "ora": "2026-12-01T21:48:15+00:00"
+    },
+    {
+     "titolo": "Anthropic lancia la versione beta di Claude Managed Agents su Amazon Bedrock",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Unite.AI",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOXFMWGl4eF9kVXlCYjdVTlZEQW5xS1Nja3JVRVVMOUlqYUs0LTVpd3lzTnBUckdsTmZIOVlldXo2UWNZZUtrWXVWN21aSWFpa2RjUzhUUGxqTkc1Si1lT25hN1VPdl91alo1Rnl5Skx1MnFkc3VKMWRaN3JHSUJ6LUlrNVpCRWRQVGktZC1NYS1yQQ?oc=5",
+     "ora": "2026-12-01T19:02:02+00:00"
+    },
+    {
+     "titolo": "Anthropic seemed poised to end privacy — then its research dropped",
+     "titolo_it": "",
+     "riassunto": "For days, the AI world's rumor mill has been running rampant - not about alleged Chinese spies or massive IPOs, but the end of internet encryption as we know it. High-profile commentators feared an internal Anthropic AI model had cracked 2048-bit RSA, an encryption standard vital to internet platforms, financial…",
+     "fonte": "The Verge",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+     "ora": "2026-12-01T16:07:43-05:00"
+    },
+    {
+     "titolo": "Google will allow you to opt out of AI training without losing your search history",
+     "titolo_it": "",
+     "riassunto": "Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the \"Search Services History\" option to block AI…",
+     "fonte": "The Verge",
+     "link": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+     "ora": "2026-12-01T17:15:33-05:00"
+    },
+    {
+     "titolo": "ty 1.0",
+     "titolo_it": "",
+     "riassunto": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x speedup and 73%…",
+     "fonte": "Simon Willison",
+     "link": "https://simonwillison.net/2026/Dec/1/ty/",
+     "ora": "2026-12-01T21:53:09+00:00"
+    },
+    {
+     "titolo": "AT Protocol: The Spaces Public Beta is Now Live",
+     "titolo_it": "",
+     "riassunto": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new work introduces a model for private and selectively…",
+     "fonte": "Simon Willison",
+     "link": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+     "ora": "2026-12-01T20:48:54+00:00"
+    }
+   ]
+  },
+  {
+   "id": "lavoro",
+   "nome": "Università e lavoro",
+   "notizie": [
+    {
+     "titolo": "Under 15: l’1 e il 2 dicembre a Montichiari stage Area Nord per Nazionale e Sperimentale",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "LND - Lega Nazionale Dilettanti",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQ25ya052NWpVenFUQmJaaW5VUWVNTlZIYzlONXg3ZlZnSlV3MjQ1SWRzaUN6LTFxbEhkdEFadFl2YzlPajlwRmJnZDZDNGp3VWVCSUJCSjdic2tUemQzWmhiTmYtOXJLX0Y4RTdERTJYbkxEY2VqVjcyWnhjcEVhNjdWTkNMeHIwYUlTaGNzUTVwS0FIU01vTHIzTGNLRDNyb3hLTGhuOE92MFBqMjRxTmRzUG16ZTRGUjgxeDEzdw?oc=5",
+     "ora": "2026-12-01T08:47:01+00:00"
+    },
+    {
+     "titolo": "Fendi stage a Roma per laureati e studenti senza esperienza",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Ti Consiglio",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sZlRGNzdHY2RUdTZVdDVGcE1PLWxPQm5DOWJCbURIaHRkZk9xeVF3VnhRV2QxVjZBSTczUWVQbkVXV2hxUmFYZUhnajZiRGQ2UzJrNjliLXFNbVZxLUhUZ3d3ai1BaTFMbjVxQ0h0UU4?oc=5",
+     "ora": "2026-12-01T08:30:23+00:00"
+    },
+    {
+     "titolo": "I 90 anni dell’architetto White, una vita per l’arte e la bellezza: tra la Costiera e la Sapienza",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Il Quotidiano della Costiera",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQckNsUDRaX1pNMUtyb0lFczRIcWxBZm00eUhpSl9QZnkwUXRZMWRVYTQxWVBEdGt0NVdnem1jdW9fRGhQd3BTVUJoemJ4T0tfc1E5N3FUMzFLd2llOWhVVWVuWXF5SEdLc2g3RW9lbl9VenFlWFpSYmhkaEZnNnI4c3RGaTYzR2NzUXZxOU5IWWNXLVdLcHZ4d3VGaUJQQm1sanFwdUlidw?oc=5",
+     "ora": "2026-11-30T10:04:00+00:00"
+    },
+    {
+     "titolo": "Come funziona la rappresentanza studentesca alla Sapienza: organi, seggi e poteri",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "UniversiNet Magazine",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOa0hFQnNEaGJfT1djY1oyM0UxV0x6NlIzLXdPcGFDLUY5VXpWN2JCTXV2RnB5OTZvbjNFZ1NHWlU5dFgxVnpoSk9WVnZxbFR0OHNxWnNRakgzS3g1dmhoM0VDQnBlX3dJejZxa19oNUw3U1dPVGlVQmVueW1YaVppNE9yRnA3RTN3MHVTdUlfak9WNjdH?oc=5",
+     "ora": "2026-11-27T16:39:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "mondo",
+   "nome": "Attualità",
+   "notizie": [
+    {
+     "titolo": "Mass trial of more than 560 alleged gang members begins in El Salvador",
+     "titolo_it": "",
+     "riassunto": "Many of the defendants have been held for years in prison without charge and without evidence being presented against them.",
+     "fonte": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
+     "ora": "2026-12-01T22:32:29+00:00"
+    },
+    {
+     "titolo": "'Papa Leone potrebbe essere il relatore principale a Davos'",
+     "titolo_it": "",
+     "riassunto": "Lo riporta il New York Post, 'porterà le sue riflessioni sull'Ia'",
+     "fonte": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/01/papa-leone-potrebbe-essere-il-relatore-principale-a-davos_f9ed2be5-9568-4454-8a60-4ae9226a9a50.html",
+     "ora": "2026-12-01T23:28:24+01:00"
+    },
+    {
+     "titolo": "Coppa Italia: Provedel para rigore al 94', Inter ai quarti col brivido",
+     "titolo_it": "",
+     "riassunto": "Messias sbaglia per il Genoa, Chivu avanti con rete di Pavard e due pali",
+     "fonte": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/01/coppa-italia-provedel-para-rigore-al-94-inter-ai-quarti-col-brivido_c74b3cc1-8db1-404d-a83e-359624b98fdc.html",
+     "ora": "2026-12-01T23:21:35+01:00"
+    },
+    {
+     "titolo": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+     "titolo_it": "",
+     "riassunto": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+     "fonte": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+     "ora": "2026-12-01T21:10:26+00:00"
+    },
+    {
+     "titolo": "Mauritania, naufragio di un'imbarcazione: almeno 150 migranti morti, 300 a bordo",
+     "titolo_it": "",
+     "riassunto": "Un cayuco partito dal Senegal con circa 300 persone a bordo si è capovolto al largo della Mauritania. Il bilancio è ancora incerto: decine di morti e dispersi",
+     "fonte": "Euronews",
+     "link": "https://it.euronews.com/2026/12/01/mauritania-naufragio-di-unimbarcazione-almeno-150-migranti-morti-300-a-bordo",
+     "ora": "2026-12-01T21:43:39+01:00"
+    },
+    {
+     "titolo": "Polonia pronta a intervenire prima della NATO in caso di attacco russo ai Baltici",
+     "titolo_it": "",
+     "riassunto": "La Polonia non intende aspettare una decisione di tutta la Nato se uno dei Paesi del fianco orientale viene attaccato. Il ministro della Difesa polacco Władysław Kosiniak-Kamysz ha promesso sostegno immediato agli alleati, ricevendo la reazione entusiasta della Lituania",
+     "fonte": "Euronews",
+     "link": "https://it.euronews.com/2026/12/01/polonia-pronta-a-intervenire-prima-della-nato-in-caso-di-attacco-russo-ai-baltici",
+     "ora": "2026-12-01T20:28:26+01:00"
+    }
+   ]
+  }
+ ],
+ "fonti_giu": [
+  "ESA: HTTPError"
+ ]
+}
