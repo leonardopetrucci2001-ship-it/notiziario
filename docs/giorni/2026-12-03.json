@@ -1,0 +1,219 @@
+{
+ "giorno": "2026-12-03",
+ "creato": "2026-12-03T05:05:03+00:00",
+ "in_breve": [],
+ "modello": null,
+ "argomenti": [
+  {
+   "id": "aero",
+   "nome": "Aerospazio",
+   "notizie": [
+    {
+     "titolo": "Difesa: Procacci (Avio Aero), in propulsione Europa sia rapida a fissare requisiti",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Il Sole 24 ORE",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1XRWlWdjhJc2ZmbDdKTkVuSnRKQWwxbDhBNzRtenptamhMNktHVGJPT2JrUFdzQUFDN3p5dE0yU2VvYzhVQkhOUU5tT05PV01nX1RZcHFfMmpXajJxSWgzRDNlNk54YXQ5cDhvRVZIb29Kc2l3?oc=5",
+     "ora": "2026-12-02T17:24:19+00:00"
+    },
+    {
+     "titolo": "Why The Boeing 737 MAX Has Actual Door Plugs When The Airbus A321neo Doesn't To Hold More Passengers",
+     "titolo_it": "",
+     "riassunto": "The differing design choices front and center on two of the world's most popular jetliners.",
+     "fonte": "Simple Flying",
+     "link": "https://simpleflying.com/why-boeing-737-max-actual-door-plugs-airbus-a321neo-doesnt-hold-more-passengers/",
+     "ora": "2026-12-02T20:00:18+00:00"
+    },
+    {
+     "titolo": "Il Commissario ENAC Mearelli interviene all’inaugurazione della nuova infrastruttura BCUBE per Lufthansa Cargo a Roma Fiumicino: investimenti e sinergie per il cargo aereo nazionale - Ente Nazionale per l'Aviazione…",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Ente Nazionale per l'Aviazione Civile",
+     "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQWjZ4aWVPV0swVE02c2NsZUlsSjVqTXBqbzNPYWZjNTlVWTR5d2k2anhIbmNmMHFua0tfYzNxMDdtLUFDUW82VHd2c0p3VG8xWU1QVUZQTUtyOWpKVDdDWDVva0xjQU92WXJYYXpjS1M3TnZQOG1zMDZKZENWdmRhaUJsY0I1YjJ4dHQ5aEJmcTdFd0dodnRpUTE2elktQTA1UERoWkdUVENHNnNBYnRGZVlXWHF3SlRoTU5EWHpUMFdEakVXaXZkeEYtRTQwV0xoVmVfUGRramtTQjlRN1JxMHZKS3QyZl9vbUlrV0JQaFktcml2a1FILTFSZV9BN09WX3ZFeUszRXZpOVlwS1hJS085TlphMVZ1aHJRUjZRRzZKU0xqZkpBaDJlOVFvV2dtbzhn?oc=5",
+     "ora": "2026-12-02T16:06:05+00:00"
+    },
+    {
+     "titolo": "Boeing becomes Archer’s largest shareholder as Wisk and Insitu deal closes",
+     "titolo_it": "",
+     "riassunto": "Boeing has become Archer Aviation’s largest shareholder after the electric vertical takeoff and landing (eVTOL) aircraft developer completed…",
+     "fonte": "AeroTime",
+     "link": "https://www.aerotime.aero/articles/boeing-archer-aviation-largest-shareholder-wisk-insitu-skygrid-evtol-air-taxi",
+     "ora": "2026-12-02T15:19:43+00:00"
+    },
+    {
+     "titolo": "Archer Takes Over Wisk in Boeing Deal",
+     "titolo_it": "",
+     "riassunto": "Acquisition brings three Boeing businesses under Archer’s ownership.",
+     "fonte": "AVweb",
+     "link": "https://avweb.com/recent-updates/evtols-urban-mobility/archer-takes-over-wisk-in-boeing-deal/",
+     "ora": "2026-12-02T21:57:29+00:00"
+    },
+    {
+     "titolo": "Army Delays Resumption of Helicopter Flights Near DCA",
+     "titolo_it": "",
+     "riassunto": "The decision comes as lawmakers continue negotiations over aviation safety requirements for military aircraft.",
+     "fonte": "AVweb",
+     "link": "https://avweb.com/aviation-news/army-delays-resumption-helicopter-dca/",
+     "ora": "2026-12-02T20:42:40+00:00"
+    },
+    {
+     "titolo": "Italy’s Air Corporate orders 15 Airbus helicopters to expand charter fleet",
+     "titolo_it": "",
+     "riassunto": "Italian charter operator Air Corporate has ordered 10 ACH130s and five ACH160s from Airbus Corporate Helicopters to expand…",
+     "fonte": "AeroTime",
+     "link": "https://www.aerotime.aero/articles/air-corporate-orders-15-airbus-helicopters",
+     "ora": "2026-12-02T20:37:38+00:00"
+    },
+    {
+     "titolo": "5 Reasons Why Pilots Prefer The Boeing 787 Dreamliner",
+     "titolo_it": "",
+     "riassunto": "The aircraft offers exceptional long-haul capabilities.",
+     "fonte": "Simple Flying",
+     "link": "https://simpleflying.com/5-reasons-why-pilots-prefer-the-boeing-787/",
+     "ora": "2026-12-02T18:30:19+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "nome": "AI e tecnologia",
+   "notizie": [
+    {
+     "titolo": "Anthropic and OpenAI should release their secret internal models",
+     "titolo_it": "",
+     "riassunto": "Article URL: https://www.dwarkesh.com/p/no-internal-external-gap Comments URL: https://news.ycombinator.com/item?id=50735572 Points: 628 # Comments: 403",
+     "fonte": "Hacker News",
+     "link": "https://www.dwarkesh.com/p/no-internal-external-gap",
+     "ora": "2026-12-02T20:28:54+00:00"
+    },
+    {
+     "titolo": "OpenAI raggiunge i 100 milioni di abbonamenti e lancia il suo agente AI anche in Europa",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Milano Finanza",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYVgySkM3UEVaUDBNbUNHa0JFOEdGVkNEZU10U0Jpb01SZTJQR1Q2N2ZFOWFVNnlwNFpaNzZIdl9OTFJQZHJjamp0VU1LN3oyS19XVTA5YXFOWHlqZ0ZJTGhTS3hxWjlxUkpsQ1hYQzdyZFRWLWMteGdwT3Q5RFV5YkJSbkd1NnZBZ2s2dDZiU1ZxU1ZJZHhmMGNlTEtjVTh5d09pbUJGWFVmZS05TWdPSHg5dUlFVFBMWnV5OVVjSEo0WUdUR2JNbjAtTGlJT1JzX1JTMmF0Zw?oc=5",
+     "ora": "2026-12-02T17:43:00+00:00"
+    },
+    {
+     "titolo": "Abbiamo provato Dot, l’agente di OpenAI che “sogna” e risponde al telefono. Ed è fin troppo amico",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "la Repubblica",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTzI3YU9OYkVQZWNqbFA0NDFJSjV1U25sMFFyMnNXN211aXJzZEs4VkRObC1TV082cUdGa0lYYUpEd0VpZEs3UnhSNFluVERjSlBkeGRRTXFkclpKTkpfa2xvT0xYN2lVVXhTZnF6MDFBU2N4ZDNzVHZkeGkwbDRGZjNsa0FFVHJwcHBPX01PZDFJd014S1ZBdWVYNUFNS0x4QUptZzVaamp6OUotRnhwNDRDNGJzcXdK?oc=5",
+     "ora": "2026-12-02T14:30:00+00:00"
+    },
+    {
+     "titolo": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+     "titolo_it": "",
+     "riassunto": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen […]",
+     "fonte": "The Verge",
+     "link": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+     "ora": "2026-12-02T14:01:43-05:00"
+    },
+    {
+     "titolo": "OpenAI just dropped the cost of Dots by $80 a month",
+     "titolo_it": "",
+     "riassunto": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Enterprise users. Dots are also coming to…",
+     "fonte": "The Verge",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+     "ora": "2026-12-02T09:30:00-05:00"
+    }
+   ]
+  },
+  {
+   "id": "lavoro",
+   "nome": "Università e lavoro",
+   "notizie": [
+    {
+     "titolo": "Leonardo rilancia il polo campano con 160 milioni di investimenti. Previste 300 nuove assunzioni",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "ItalyPost",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQcnZTVW4wNGlzSWVHX1M0ajlsRmlSYlBDTzQwWnNub0lzWWtZSHFySkl6dU5uVEpZUjk4TEVZVzFNazFCdkVnMXlydk4tV1F6akFuWVhXSXBmSnp4U25GblE0YUxxUFpzS1Rua3pGT3F2UkVlZzhydjh1RlAxcWJjal83SWtISDJnY0FUWHNidjBYdGZjb3dKazd4MkdqbXRfUFQtS0gxOGRzSW0wR211Y3RPWTdBUnJmMjV1ekdkN1J5dFNnbEJvSVhEdlVlWWo4Zk9kc0t5SGNvaDdwOVFsS0s5Z2hYOUx0?oc=5",
+     "ora": "2026-12-02T19:00:07+00:00"
+    },
+    {
+     "titolo": "Leonardo annuncia 300 assunzioni tra Pomigliano e Nola entro il 2030",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Metropolisweb",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcDROOWR4dk5yVmF4ZWdrQ2RCTk1YUnJBMGZLbHFxd0JHR0gxOVZzQTlRWUhFckNXdmlTOGdTX21xRVJjd2NoRnZfcmszSGh4Vk9RWXZYYlNJZG1IVl9BTXhYa0RuSlY3SVNGSjJLRWF3VkJKNEtVOXZteEwxckk5MzFpVDhTM0JnQm5oRkNTNXdwTmxaZTBneVFBZUNVZVNKamJ1RnNYNjdlb0g5Znc?oc=5",
+     "ora": "2026-12-02T18:11:11+00:00"
+    },
+    {
+     "titolo": "LARES 2 conferma Einstein: su Nature i risultati di uno studio realizzato nell’ambito di un Accordo ASI–Sapienza",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Agenzia Spaziale Italiana",
+     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUEh5dHdkYkMzaVRSaGVMTVd2ZTlnNTZ3b21MYkpuOVRHQUxjSnVMdkM3cS0yVHFOR05BSzAxWml1WGRLMFlIMkZQa1JhVjY1bHJDdXM4eVlkRmowc3VvaWEtMnFMQXNCaUliTlZtcmJWM3h0eW1YN0o3aG1pcGxtMVlaTFl6dzBfekNBdGFWV05VU1JNTDY0WFc3aVU3MEU1VFRrU0o2bm9NZjZ0OGtWUzNuRmpaaUhQZW9YZVgtTlVWQWJONy1KQTI5ZlIxMEg5QnNySA?oc=5",
+     "ora": "2026-12-02T17:17:11+00:00"
+    },
+    {
+     "titolo": "Sapienza a bordo della Stazione Spaziale Internazionale con il progetto APHRODITE",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Sapienza Università di Roma",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY3FyZ1cySERTMTNpWWJJeG9KcFVjWmpXZ2RoQkJRY04xVC00TUQwUG13NzlQMjItNF9tNXdDWkUzT3hybHgxcnVvd21qMWplcE9VdmhfNkt5U0ZtUmszUVJSYzgyQWY0cjZHV0d1SWVmTjFXTENtYnRoeTROOUdienV1akxLc3BEOEVfNG9aQVV1UVQ5bEhlMjF4V0xtMmpScWh3SkloT2F2VHlqNDFCUkJCbFQ?oc=5",
+     "ora": "2026-11-30T13:41:49+00:00"
+    }
+   ]
+  },
+  {
+   "id": "mondo",
+   "nome": "Attualità",
+   "notizie": [
+    {
+     "titolo": "OpenAI denunciata all'ONU da avvocati per impatto climatico dell'AI",
+     "titolo_it": "",
+     "riassunto": "Le emissioni di OpenAI nei prossimi quattro anni potrebbero superare le emissioni annuali complessive prodotte da Norvegia e Irlanda.",
+     "fonte": "Euronews",
+     "link": "https://it.euronews.com/2026/12/03/openai-denunciata-allonu-da-avvocati-per-impatto-climatico-dellai",
+     "ora": "2026-12-03T06:02:12+01:00"
+    },
+    {
+     "titolo": "Trump condemns decision to strip John Wayne's name from California airport",
+     "titolo_it": "",
+     "riassunto": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.",
+     "fonte": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
+     "ora": "2026-12-03T03:46:06+00:00"
+    },
+    {
+     "titolo": "L'ira del Papa per la Cisgiordania: 'Contro le chiese attacchi razzisti'",
+     "titolo_it": "",
+     "riassunto": "Operazione dell'Idf contro i coloni violenti, 8 arrestati e poi rilasciati su cauzione",
+     "fonte": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/02/tre-soldati-israeliani-arrestati-per-le-violenze-in-cisgiordania_51b023b9-bfdd-4f9e-bc6d-76bce9706dd3.html",
+     "ora": "2026-12-03T03:47:36+01:00"
+    },
+    {
+     "titolo": "Respinta la richiesta di Harry e Meghan di rafforzare la loro scorta",
+     "titolo_it": "",
+     "riassunto": "'Nessuna misura aggiuntiva con fondi pubblici, dovranno affidarsi a sicurezza privata'",
+     "fonte": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/02/respinta-la-richiesta-di-harry-e-meghan-di-rafforzare-la-loro-scorta_ec50f782-b21a-425c-a592-3ccc7ed27c4e.html",
+     "ora": "2026-12-03T03:46:50+01:00"
+    },
+    {
+     "titolo": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+     "titolo_it": "",
+     "riassunto": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\".",
+     "fonte": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+     "ora": "2026-12-03T00:15:42+00:00"
+    },
+    {
+     "titolo": "Incendio di Crans-Montana: Jessica Moretti nuovamente interrogata",
+     "titolo_it": "",
+     "riassunto": "Diciassette persone, tra cui funzionari locali in carica ed ex, sono accusate di negligenza per l’incendio di Capodanno, dopo che è emerso che il bar non era stato sottoposto a controlli di sicurezza dal 2019",
+     "fonte": "Euronews",
+     "link": "https://it.euronews.com/2026/12/02/incendio-di-crans-montana-jessica-moretti-nuovamente-interrogata",
+     "ora": "2026-12-02T20:33:45+01:00"
+    }
+   ]
+  }
+ ],
+ "fonti_giu": [
+  "ESA: HTTPError"
+ ]
+}
