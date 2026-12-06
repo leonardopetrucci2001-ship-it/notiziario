@@ -1,0 +1,211 @@
+{
+ "giorno": "2026-12-06",
+ "creato": "2026-12-06T14:27:13+00:00",
+ "in_breve": [],
+ "modello": null,
+ "argomenti": [
+  {
+   "id": "aero",
+   "nome": "Aerospazio",
+   "notizie": [
+    {
+     "titolo": "Mid-Flight Throttle Jam Triggers FAA's Second Airbus A220 Safety Order In A Week",
+     "titolo_it": "",
+     "riassunto": "Crew struggle with a jammed thrust lever reveals a hidden assembly fault and prompts rapid safety actions industrywide.",
+     "fonte": "Simple Flying",
+     "link": "https://simpleflying.com/mid-flight-throttle-jam-faa-second-airbus-a220-safety-order/",
+     "ora": "2026-12-06T04:09:59+00:00"
+    },
+    {
+     "titolo": "Why Alaska Airlines Is Betting On The Boeing 787-10 For Its Next 5 Long-Haul Jets",
+     "titolo_it": "",
+     "riassunto": "Alaska is looking to go global, and the 787-10 is seen as the perfect option to make that a reality.",
+     "fonte": "Simple Flying",
+     "link": "https://simpleflying.com/why-alaska-airlines-boeing-787-10-next-5-long-haul-jets/",
+     "ora": "2026-12-06T14:00:18+00:00"
+    },
+    {
+     "titolo": "Il saluto via radio al Papa dalla Torre di controllo Enav di Fiumicino",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Il Sole 24 ORE",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GVmJhWUJCNWVOTnl3T2tyS3l1aDNwRjNCaTB4OUNyTDYyR1BVemVMZUY0amhZNWhvanhHSm5FZnNzT0EzRU44b3I0Sm02cXlERW5Yem1TZkdFNkE?oc=5",
+     "ora": "2026-12-05T16:40:13+00:00"
+    },
+    {
+     "titolo": "Allarme lupi in Italia a dicembre 2026 tra coppia filmata davanti alla scuola a Riccione, maremmani feriti ad Avio e il piano del Piemonte su 23 capi",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Cavalierenews",
+     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPeDRKVTQ5M3plRjQxaXFsNjJQUW1lSFZLV0lZc21KMEljOVozOTdOUE90ek1iaFdYdUhyMHc1aTFldG5aMFpRbmV6enU0NWxiVlpSdnhuenRUZUs5U1VqSXZTNmVhRlFNbXEtck54WFhpR01Od2NNN1ZWeEdHNE56QmNfOE5tbXV1WlVNVWZHeDNmWDJiOWlyOGhma1dYYlVLZkZ1WWh2QzdBT0UxSnNvaU5XOE5SckE2aHdlSnBjdTVrSW9tMERhVm9vNEdhU3d1YmhpU3dzVWt5Vlhnb0gxYWJGQ2Zpb0ZkTVh3aDZZTkMzbXBEXzJUUEEzTkNHRXFaM3dhdA?oc=5",
+     "ora": "2026-12-06T12:07:36+00:00"
+    },
+    {
+     "titolo": "Archer lays off 20% of its staff as it integrates recent acquisitions",
+     "titolo_it": "",
+     "riassunto": "Archer Aviation is laying off 20% of its combined workforce, the company announced in a filing it submitted…",
+     "fonte": "AeroTime",
+     "link": "https://www.aerotime.aero/articles/archer-lays-off-20-of-its-staff-as-it-integrates-recent-acquisitions",
+     "ora": "2026-12-06T13:18:40+00:00"
+    },
+    {
+     "titolo": "KLM cancels nearly 100 flights during Christmas period due to lack of aircraft",
+     "titolo_it": "",
+     "riassunto": "KLM is cancelling up to 92 international flights in the second half of December, Dutch media reported on…",
+     "fonte": "AeroTime",
+     "link": "https://www.aerotime.aero/articles/klm-cancels-nearly-100-flights-during-christmas-period-due-to-lack-of-aircraft",
+     "ora": "2026-12-06T12:17:29+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "nome": "AI e tecnologia",
+   "notizie": [
+    {
+     "titolo": "Crittografia, OpenAI e Anthropic scoprono debolezze, stretta sui modelli",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "AI4Business",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObEFRb3JCWFd4b0kxYm9FTVJMNG1FR0ItQkVuc0lqV2hnYWowN1lGUE9YWDg0Mm91WnRnMzRhSC03OXJEbi1mTFJkak5iOHhuNU5nVHJoWlNQa3JUY2VRMXFwRmU0SWkxS1lIRVRlRTExRXdWd3RTczNETWFmUnJVaUZNdzFZVlRNQXptOWRwNG1MZWxJWVpFcWRKeEZkZE4wWkpqdFpNX0dTdGtYdU5RZkUtUjFuSUNESHlGVDlXWDg?oc=5",
+     "ora": "2026-12-06T09:37:09+00:00"
+    },
+    {
+     "titolo": "Anthropic e OpenAI: i modelli AI hanno scoperto falle nella crittografia",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Investing.com - Quotazioni, Borsa, Economia e Finanza",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTUpTUkpucGI3UlhPV1JuSVdhU3hIWENZeXZIV1M1bWRrLUdabkJvbzVTdENyUU9FdXFROU9xc0dsbFRaQWIzdURxeEdQSUdxSHFLTVRHYnY5cVpwTFRkR21USE4wR1ZMNlNsOHNjYWl3QTZjU1BWbkx5UjBZM1VibGpPRDRqMjMxbUh2UWxQQUM1SlRCY3ZiYnk4aGFxZmI0Skprcm1FQV9scVI1MVd3cGJQbUxrU0tQOTVValMxUnlYOGJmZ0E?oc=5",
+     "ora": "2026-12-05T18:17:00+00:00"
+    },
+    {
+     "titolo": "Quoting Joint statement from OpenAI and Anthropic",
+     "titolo_it": "",
+     "riassunto": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t…",
+     "fonte": "Simon Willison",
+     "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+     "ora": "2026-12-05T18:13:53+00:00"
+    },
+    {
+     "titolo": "datasette-llm 0.2a0",
+     "titolo_it": "",
+     "riassunto": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm…",
+     "fonte": "Simon Willison",
+     "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+     "ora": "2026-12-05T23:12:52+00:00"
+    },
+    {
+     "titolo": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+     "titolo_it": "",
+     "riassunto": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and…",
+     "fonte": "The Verge",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+     "ora": "2026-12-05T14:49:32-05:00"
+    },
+    {
+     "titolo": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+     "titolo_it": "",
+     "riassunto": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 1163 # Comments: 775",
+     "fonte": "Hacker News",
+     "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+     "ora": "2026-12-05T17:22:31+00:00"
+    }
+   ]
+  },
+  {
+   "id": "lavoro",
+   "nome": "Università e lavoro",
+   "notizie": [
+    {
+     "titolo": "Polo drugstore CRAI-Forza 3: assunzioni per negozi e uffici",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Ti Consiglio",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaTJwYl9ia3VrLW1vWmFKS3VyRVdobVg0b0RQdlhxeXB0N1A0OFpycVBZal9ESDBob3pGb2JQYjE0MkRlY0tuRER3SFJKbFFaQ3V6XzJhaUlXSTViYVRiZlk1bVQ2N0doNS13QVN0YmhPZEJnT1dnTE9LSzhuR1Bac3FRejdXcFJCN3d3T0FqNVk?oc=5",
+     "ora": "2026-12-06T08:30:23+00:00"
+    },
+    {
+     "titolo": "L'unicità di Sapienza a Latina: corsi di laurea per studenti stranieri, ma la burocrazia non parla inglese",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "LatinaToday",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSmhCYkJLekZjaHFsbHUweXdIUUI4MGxYRl9obVBKZWFFUUJHaWxsVWZ1YkMwcmN6VzMzYmlOM01IVU9SdFE3U1FHbm9IeGFCbHRvTzdINE9QS3FRdmZUa3VEcUZTbVQ3c1JtRUozMG55LUhYa2ZIak1VYU8wYjg1eG5TOGJMQ2R0bFE?oc=5",
+     "ora": "2026-12-06T08:10:00+00:00"
+    },
+    {
+     "titolo": "UNICEF: stage presso l’ufficio volontari a Roma con rimborso di 800 euro lordi",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Ti Consiglio",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1nZUl2ekloajZXTGVVc1lKVDRweVAySlVhWUVtZzdXLUZtU1duSVM1Unc1NWJHNzRSekw0b1VnQmw2YTgzWWlRbmx6MU9yR3lYaGpGQWk0WTVrQVByaUFHNGh3NGZXSVpYTUtkakYwMlE0YTlsRFE5WTNtUQ?oc=5",
+     "ora": "2026-12-06T07:45:32+00:00"
+    },
+    {
+     "titolo": "Ricerca: Erc da 10 mln per progetto Disturb su turbolenza, 2 mln a La Sapienza",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Ore12",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWmp2RUVCeXdwazJkSHkzakpUV1hGbEpRX0pTRklIb0lNSmFhOVQxNFY1dnc1R2JMQ2ZKa3B2blhkb1Ayd0NweDd1eHZTNHlabVlOREV0MUJVNTFpRXAwMHpsSlVjN3lGemlRYmd0TktjR0VndzlGRGVyM2RKYjB2U2pPcGs5TXR1bERvZjhjZWx2M1VGRDdWcjc0ei1mX3Vr?oc=5",
+     "ora": "2026-12-05T14:47:47+00:00"
+    }
+   ]
+  },
+  {
+   "id": "mondo",
+   "nome": "Attualità",
+   "notizie": [
+    {
+     "titolo": "Garlasco, il pm: 'Verifiche su istigatori o beneficiari del silenzio di Marino'",
+     "titolo_it": "",
+     "riassunto": "La Procura di Pavia: 'Focus sui rapporti con chi potrebbe forse averlo indotto a dire il falso'",
+     "fonte": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/06/garlasco-il-pm-verifiche-su-istigatori-o-beneficiari-del-silenzio-di-marino_57ad0dbf-9c39-4f22-b516-6ba64cb7d637.html",
+     "ora": "2026-12-06T15:24:23+01:00"
+    },
+    {
+     "titolo": "Serie A: in campo Lazio-Atalanta 0-1 DIRETTA",
+     "titolo_it": "",
+     "riassunto": "Al 12' annullato per fuorigioco un gol a Noslin, lanciato in area da Frattesi",
+     "fonte": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/04/serie-a-lazio-atalanta-in-campo-domenica-alle-15-diretta_732f56ba-6c7f-40aa-b5cb-d4aa9e2f5dbe.html",
+     "ora": "2026-12-06T15:24:03+01:00"
+    },
+    {
+     "titolo": "Polonia, nuovo intercettamento di aereo russo Ił-20 sul Mar Baltico",
+     "titolo_it": "",
+     "riassunto": "Come ha riferito il ministro della Difesa Władysław Kosiniak-Kamysz, l’incidente è avvenuto circa 20 km a nord-ovest di Ustka. Il velivolo non ha violato lo spazio aereo polacco, ma minacciava altri aerei.",
+     "fonte": "Euronews",
+     "link": "https://it.euronews.com/2026/12/06/polonia-nuovo-intercettamento-di-aereo-russo-il-20-sul-mar-baltico",
+     "ora": "2026-12-06T15:21:58+01:00"
+    },
+    {
+     "titolo": "Moldova, a Chișinău la parata di Babbo Natale apre il mercatino di Natale",
+     "titolo_it": "",
+     "riassunto": "Circa 500 persone vestite da Babbo Natale hanno sfilato per le strade di Chișinău sabato 5 dicembre 2026, inaugurando la stagione festiva. I festeggiamenti si sono conclusi con l'accensione dell'albero di Natale mentre iniziava a cadere una fitta neve.",
+     "fonte": "Euronews",
+     "link": "https://it.euronews.com/video/2026/12/06/moldova-a-chisinau-la-parata-di-babbo-natale-apre-il-mercatino-di-natale",
+     "ora": "2026-12-06T14:32:48+01:00"
+    },
+    {
+     "titolo": "Surfer dies in shark attack in eastern Australia",
+     "titolo_it": "",
+     "riassunto": "Police identified the surfer as 22-year-old Phillip Davies, according to local media reports.",
+     "fonte": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+     "ora": "2026-12-06T13:24:41+00:00"
+    },
+    {
+     "titolo": "One year on from Bondi Beach shooting, Australia remembers",
+     "titolo_it": "",
+     "riassunto": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
+     "fonte": "BBC World",
+     "link": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+     "ora": "2026-12-06T13:04:25+00:00"
+    }
+   ]
+  }
+ ],
+ "fonti_giu": [
+  "ESA: HTTPError"
+ ]
+}
