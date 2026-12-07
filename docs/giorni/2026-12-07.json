@@ -1,0 +1,211 @@
+{
+ "giorno": "2026-12-07",
+ "creato": "2026-12-07T17:03:49+00:00",
+ "in_breve": [],
+ "modello": null,
+ "argomenti": [
+  {
+   "id": "aero",
+   "nome": "Aerospazio",
+   "notizie": [
+    {
+     "titolo": "Aerospazio, difesa e sicurezza: il Consigliere di Amministrazione ENAC Lupoli e il VDG Nicolai alle celebrazioni per gli 80 anni di UNAVIA",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Ente Nazionale per l'Aviazione Civile",
+     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNUFpfQ2swZ2JBMkJaWC1MRTBmN3IzcjlqR1FyVWI2RjhlQ3dVTFE4ajYyRTNfVFc1ZkJIbmFfa1o1Q0IwYTN2VGRVTDdfM1hFbzFDNFdDMEpGMkhYSkhmbi1PZlRpSlU3TFJsSTd0T2pfTFBUcmpfTHFjbGp3TUYyeG11MHhQVl9rSlU4ZE9TUERSYXBPUmlrYTlUOExxLVpFUVdiekdNQ3FnWnNYbzFwN1FGWll2SVUtamQ3MzdqM0FhdjNVYldabUpEMGtMcU1HYTNBdlZEREZub0tSdTc5bV9JUHlWOGZuZ2ZTcm5Gcm9lbWcyODlhdlpn?oc=5",
+     "ora": "2026-12-07T09:59:46+00:00"
+    },
+    {
+     "titolo": "The Slowdown Speed That Triggers The Boeing 777X's Wings' Automatic Folding After Landing",
+     "titolo_it": "",
+     "riassunto": "The Boeing 777X's wings fold without pilot input, but require the pilot to extend them manually before take off.",
+     "fonte": "Simple Flying",
+     "link": "https://simpleflying.com/slowdown-speed-triggers-boeing-777x-wings-fold-automatically-landing/",
+     "ora": "2026-12-07T17:00:19+00:00"
+    },
+    {
+     "titolo": "Air Europa exercises options for 20 Airbus A350-900 aircraft",
+     "titolo_it": "",
+     "riassunto": "Air Europa has exercised its options to acquire an additional 20 Airbus A350-900 aircraft, according to Spanish media…",
+     "fonte": "AeroTime",
+     "link": "https://www.aerotime.aero/articles/air-europa-exercises-options-for-20-airbus-a350-900-aircraft",
+     "ora": "2026-12-07T16:03:00+00:00"
+    },
+    {
+     "titolo": "It Happened Again: Why The Boeing 767 Is Susceptible To Fuselage Wrinkling On Hard Landings",
+     "titolo_it": "",
+     "riassunto": "The Boeing 767 (and 757) is particularly vulnerable to visible crown buckling on its upper fuselage during hard landings compared with other aircraft.",
+     "fonte": "Simple Flying",
+     "link": "https://simpleflying.com/why-boeing-767-susceptible-fuselage-wrinkling-hard-landings/",
+     "ora": "2026-12-07T16:00:19+00:00"
+    },
+    {
+     "titolo": "China Southern picks CFM engine to power 63 new Airbus A320neo family aircraft",
+     "titolo_it": "",
+     "riassunto": "China Southern Airlines has picked CFM International’s LEAP-1A engine to power 63 new Airbus A320neo family aircraft. On…",
+     "fonte": "AeroTime",
+     "link": "https://www.aerotime.aero/articles/china-southern-airlines-cfm-engine-airbus-neo-aircraft",
+     "ora": "2026-12-07T14:59:16+00:00"
+    },
+    {
+     "titolo": "Lunghe code per il Natale al castello di Avio: +20% rispetto al 2025",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "RaiNews",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSnAxN3BzUUZxWnZyS2JIVnJRc2ZxSXBTNGRmN1Z3WnV1R1hyZk9GY3haTFhfY0FsQTVfSmZYYUhnSmkwUjluVHE1Y1ZlcElrTmZBcW5OdGtrZFhYVC1sS05hWlFkLVJkRFR6LU5jYmY0dFNsN1drOHdoTFlaYzhISjlCMTNXMElGcktwT1RzVGhYaV92X2VtT0NFdUR2S19iYmlOMTBNN2JGYkVHUTFYd3d6VE9TUXFvM3l2bllLSDlJMk41TGZIQVg3bGRGUlnSAdQBQVVfeXFMTXJ1b1FPNW4zTU5YSDNwSUwyR256VVpLLVpPSkdvTTBRMlZud201WFF1TlhyMEZSbDNnbVI2MkxHMjJCcERySG9jY0dtU3RHV3RjbXMxYWhlaVFTMTQ2dTdValpud0ExeWlsb01tQ2NkY2FqeEp5RUtaY2hUX2pSVldQNDVoaUwyM19rdml4bVFmUWhCVGlDal96VGVfZTFiZlNWVnowVGpmTjdNZ0VqaWpIdnZMMERBSlhEdkRWVl9NX0tqenV2NDgxdG0tWTcwcWRnWU4?oc=5",
+     "ora": "2026-12-07T13:26:00+00:00"
+    },
+    {
+     "titolo": "EASA and EUROCONTROL publish an updated assessment of gate-to-gate CO2 emissions in a joint report",
+     "titolo_it": "",
+     "riassunto": "EUROCONTROL teamed up with EASA to leverage actual flight data to validate, refine and calibrate the gate-to-gate CO₂ emissions estimation capability based on actual fuel burn.",
+     "fonte": "EASA",
+     "link": "https://www.easa.europa.eu/newsroom-and-events/news/easa-and-eurocontrol-publish-updated-assessment-gate-gate-co2-emissions-joint-report",
+     "ora": "2026-12-07T00:00:00+02:00"
+    },
+    {
+     "titolo": "Pilot Behind Cuba Leaflet Flight Crashes in Florida Everglades",
+     "titolo_it": "",
+     "riassunto": "A Canadian pilot reportedly crashed his amphibious ultralight in the Everglades days after flying over Cuba. He later claimed on social media that he was safe.",
+     "fonte": "AVweb",
+     "link": "https://avweb.com/aviation-news/steven-mylrea-everglades-crash-missing/",
+     "ora": "2026-12-07T16:58:40+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "nome": "AI e tecnologia",
+   "notizie": [
+    {
+     "titolo": "Un modello di OpenAI smentisce la congettura di Poincaré, uno dei più celebri problemi matematici ancora aperti",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Corriere della Sera",
+     "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQcThuYVkxalVIazlnSjFPdDZiZk5RSkVwUWhsWHJ2QmNObVhQaV9OV2k3SEwyd2RRMHZ1X0ZRYWhCNzAtel8weWY1eTBrRHFxR1Zsd1h6dHhOeTIwandTSUZCQzRPb2JzMmxudzBMcVMyNDFWT1JxeXlqLW5USEpXZUpBYjZmWWJmSGEwZThBbkU2cVp6cWxFM3lwR3hDYkk1MWF3a3lDVld1YXRyN2lrNTNWVEQ2MzlrMWJGMThUazNJWHBMN2wxYlRtNExlU2NGQ2VVZjNWTW53VHl5U3FnMzU0aUJjdzJTQXRsaWpTNVM2UFRETnlsZ29LOW01WWYzOVdGX3R1STdldkVaUm9fN1FiUEUxWmlVbF9yYkRvRm9tR0ZwNXE2VDI2VdIBsAJBVV95cUxQYVI0OVpqczBkREw0X1FGYWFJNkhja2ZNRlp1SzdEMFRLSkpMbk5mS3ZGenAtS0VLUGxHV2NfTUhVdU0wMEc4U2RjQ19OUEVMakhyWDh1ZE9iSUR5M3NZYklURFBDUVJqSGYydUZoSzVTZy1XQTd3V21uNk5UVkV0SERteDVXekRNbjA4elZGdWREZmlKanJHdExwRHZRU0l5YkpCYjN4WkJJZEcyVkZhaFZqa240N0lLZHo4aExadVpGTkkyaU1uOFY5YU9VUk5BdUZvRWc0OTF1aXoyOGtuTVRjQi05N1JzNjdwR3JXek1ubnltZWZvME16VER5WnJXbEJIMm96TXVYUGRMQ3VNbFl2SEVCRmROMURRcHlsdVBBTDFPbmc2eFB3VjRIQjlX?oc=5",
+     "ora": "2026-12-07T15:17:00+00:00"
+    },
+    {
+     "titolo": "OpenAI e Anthropic accelerano sulla crittografia: cosa hanno scoperto i nuovi modelli di IA",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "L'Espresso",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNeWN6TGxhYnA4dnBwbG9BSTV3YkdtajFpc1F6Zjl3dVFtdmNzMXVFZDRNR3ZDX0hfbk1pSzRhN1VNSDVMaXNJSW50Tk84TDRuQkhRZGpkVUJKQU8wNHprUDNsSEc1eGZHVTR6Q0VDbV8zdi1yV1VSa3hNVU1ETE1QemYtRTdZcU9BVlhkTl9BVllDd0ZSVnMzOVp6Y2dNQlE2bzhKM0xyeXRRQzVnNDAxNjFnQVhYXzlYVWxTVVpoMWZpVUJKM3hIYTdBVDJQNjVoZ2tobU81VUE?oc=5",
+     "ora": "2026-12-07T14:49:34+00:00"
+    },
+    {
+     "titolo": "LLM UI Smells & How to Avoid Them",
+     "titolo_it": "",
+     "riassunto": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Taylor Finley collected…",
+     "fonte": "Simon Willison",
+     "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+     "ora": "2026-12-07T05:33:18+00:00"
+    },
+    {
+     "titolo": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+     "titolo_it": "",
+     "riassunto": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the…",
+     "fonte": "MIT Technology Review",
+     "link": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+     "ora": "2026-12-07T13:10:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "lavoro",
+   "nome": "Università e lavoro",
+   "notizie": [
+    {
+     "titolo": "Rappresentativa Serie C, iniziano gli stage a Coverciano: i convocati",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "La Casa di C",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOU3dELUFuWlJpaENLZnVoWmxvUlhLXzFLTW11dkxuYW80dkNDSjJLbnFnQmFpbExCZFZNY0RDZkFiWmcwVUdfX2FNRFRZX3JDcjU1NjB1UFp3YlljLVllVFFpS0dqYzhSZ1hNMmlmYWR1dUdaR214US13S1lTRF9OX2hjNHU0OUpsc0E?oc=5",
+     "ora": "2026-12-07T10:56:18+00:00"
+    },
+    {
+     "titolo": "Fincantieri, il piano di crescita avanza: 1.200 assunzioni in Italia entro il 2030, ecco i profili cercati",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Ti Consiglio",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMEpkWXFBSDFzeGEwSmpaS2c2QklOUFpmb3FhQWNFT0pjajRSUnoydjRacnBBRnVoR1Bld2VNNldpY2t6cmRoRlVRWElBeGdFUjlsM1ROQlVZdUUwZkdDYy13MEN4bmk2TUFFbWZxcDJncjNpQjMxTGR3ME1BN2c4MVh0NW5jNGUxUGJDdlZKVjBYcHdacUhmdkxuZFk?oc=5",
+     "ora": "2026-12-07T09:15:17+00:00"
+    },
+    {
+     "titolo": "L'unicità di Sapienza a Latina: corsi di laurea per studenti stranieri, ma la burocrazia non parla inglese",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "LatinaToday",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSmhCYkJLekZjaHFsbHUweXdIUUI4MGxYRl9obVBKZWFFUUJHaWxsVWZ1YkMwcmN6VzMzYmlOM01IVU9SdFE3U1FHbm9IeGFCbHRvTzdINE9QS3FRdmZUa3VEcUZTbVQ3c1JtRUozMG55LUhYa2ZIak1VYU8wYjg1eG5TOGJMQ2R0bFE?oc=5",
+     "ora": "2026-12-06T08:10:00+00:00"
+    },
+    {
+     "titolo": "Ricerca: Erc da 10 mln per progetto Disturb su turbolenza, 2 mln a La Sapienza",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Ore12",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWmp2RUVCeXdwazJkSHkzakpUV1hGbEpRX0pTRklIb0lNSmFhOVQxNFY1dnc1R2JMQ2ZKa3B2blhkb1Ayd0NweDd1eHZTNHlabVlOREV0MUJVNTFpRXAwMHpsSlVjN3lGemlRYmd0TktjR0VndzlGRGVyM2RKYjB2U2pPcGs5TXR1bERvZjhjZWx2M1VGRDdWcjc0ei1mX3Vr?oc=5",
+     "ora": "2026-12-05T14:47:47+00:00"
+    }
+   ]
+  },
+  {
+   "id": "mondo",
+   "nome": "Attualità",
+   "notizie": [
+    {
+     "titolo": "Prima della Scala, Verdi protagonista con l'Otello e la direzione di Chung",
+     "titolo_it": "",
+     "riassunto": "La Scala inaugura la stagione 2026/2027 con Otello di Verdi, diretto da Myung-Whun Chung e firmato da Damiano Michieletto. La storia della Prima e le proteste fuori dal teatro",
+     "fonte": "Euronews",
+     "link": "https://it.euronews.com/2026/12/07/prima-della-scala-verdi-protagonista-con-lotello-e-la-direzione-di-chung",
+     "ora": "2026-12-07T18:01:02+01:00"
+    },
+    {
+     "titolo": "Mattarella: 'Guerre di oggi aggrediscono i popoli, tornare al diritto internazionale'",
+     "titolo_it": "",
+     "riassunto": "Il capo dello Stato in Giordania. Il messaggio del Pontefice diffuso dal cardinale Parolin",
+     "fonte": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/07/mattarella-tra-gaza-e-ucraina-ormai-si-aggrediscono-i-popoli.-per-le-violazioni-servono_e7e97284-62e1-4072-80de-bc6b563af124.html",
+     "ora": "2026-12-07T17:55:58+01:00"
+    },
+    {
+     "titolo": "Ue propone bando per cychlorphine e spirochlorphine, oppioidi legati a oltre 30 morti",
+     "titolo_it": "",
+     "riassunto": "I controlli proposti a livello UE riguardano due nuove droghe che possono essere vendute come alternative all'eroina, talvolta senza che i consumatori sappiano cosa stanno assumendo.",
+     "fonte": "Euronews",
+     "link": "https://it.euronews.com/2026/12/07/ue-propone-bando-per-cychlorphine-e-spirochlorphine-oppioidi-legati-a-oltre-30-morti",
+     "ora": "2026-12-07T17:52:01+01:00"
+    },
+    {
+     "titolo": "Nvidia shares fall further as Huang's affair delays financial filing",
+     "titolo_it": "",
+     "riassunto": "The chipmaker said those weaknesses related to Huang's affair and other policy violations.",
+     "fonte": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+     "ora": "2026-12-07T16:46:39+00:00"
+    },
+    {
+     "titolo": "What we know about New York subway killing of chef Liang Jie Cai",
+     "titolo_it": "",
+     "riassunto": "Two teenagers and a 12-year-old have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
+     "fonte": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+     "ora": "2026-12-07T16:30:23+00:00"
+    },
+    {
+     "titolo": "Taylor Swift incinta? Foto virali sul web scatenano i fan",
+     "titolo_it": "",
+     "riassunto": "La popstar mostra una 'pancetta', scommesse per milioni di dollari",
+     "fonte": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/07/taylor-swift-incinta-foto-virali-sul-web-scatenano-i-fan_ffa16a70-8399-4912-8d92-3a820cfc48d4.html",
+     "ora": "2026-12-07T17:24:35+01:00"
+    }
+   ]
+  }
+ ],
+ "fonti_giu": [
+  "ESA: HTTPError"
+ ]
+}
