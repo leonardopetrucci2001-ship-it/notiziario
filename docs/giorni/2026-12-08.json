@@ -1,0 +1,219 @@
+{
+ "giorno": "2026-12-08",
+ "creato": "2026-12-08T16:46:04+00:00",
+ "in_breve": [],
+ "modello": null,
+ "argomenti": [
+  {
+   "id": "aero",
+   "nome": "Aerospazio",
+   "notizie": [
+    {
+     "titolo": "*** Leonardo: Macri', cda 10 dicembre, tra temi opa Iceye su Avio",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Il Sole 24 ORE",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5pZ3c0dmFiYnlCamRmMFlmc3VIWTBKclV0enE3QUM3NDNGMWtKTWtwU3ZYVktGbzBLRW4yczJBRDdOODhuMmVwSm1qSVIwT1RVMEQybXROdWI4ZzJxUVZWRGVzVnl2VlpVV1B2ZGxhMWlhbUU?oc=5",
+     "ora": "2026-12-08T15:59:41+00:00"
+    },
+    {
+     "titolo": "Avio, il documento dell’OPA ICEYE da 41 euro è ora all’esame Consob",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Sbircia la Notizia Magazine",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aWUg4TXRaMnVWUlhkc21GV2swRkJzZHRnR0NlUGFXVS1ybEpENXd2cGs0R0ZHSmQ4UFVCVGQzQmE5SlJ6N19OUkhXMzdFcEo2ZGw4SE5rakRnYnBXUDV6UlVQcjZzNi1QQXBqVEl2aUtQNW1MblE?oc=5",
+     "ora": "2026-12-08T09:29:31+00:00"
+    },
+    {
+     "titolo": "161 Aircraft In 31 Days: Airbus Faces Record December Sprint To Hit 870 Deliveries",
+     "titolo_it": "",
+     "riassunto": "Airbus needs its busiest month ever, despite ongoing engine shortages.",
+     "fonte": "Simple Flying",
+     "link": "https://simpleflying.com/airbus-december-sprint-870-deliveries-161-aircraft-31-days/",
+     "ora": "2026-12-08T16:43:32+00:00"
+    },
+    {
+     "titolo": "Pentagon orders second Australian hypersonic aircraft after Mach 5 test",
+     "titolo_it": "",
+     "riassunto": "Australian aerospace company Hypersonix has secured a follow-on contract with the Pentagon’s Defense Innovation Unit (DIU) to build…",
+     "fonte": "AeroTime",
+     "link": "https://www.aerotime.aero/articles/pentagon-australian-hypersonic-aircraft-dart-ae",
+     "ora": "2026-12-08T15:32:13+00:00"
+    },
+    {
+     "titolo": "Watch: Qantas Boeing 787 Has Door Blown Off Hinges During LAX Slide Test",
+     "titolo_it": "",
+     "riassunto": "The jet is yet to fly again since the incident on Friday.",
+     "fonte": "Simple Flying",
+     "link": "https://simpleflying.com/qantas-boeing-787-door-ripped-off-lax-slide-test/",
+     "ora": "2026-12-08T14:55:43+00:00"
+    },
+    {
+     "titolo": "flydubai formalizes Dubai Airshow MoU with 150 Airbus A321neo order",
+     "titolo_it": "",
+     "riassunto": "flydubai has formalized a Memorandum of Understanding (MoU) with Airbus, confirming an order for 150 Airbus A321neo aircraft…",
+     "fonte": "AeroTime",
+     "link": "https://www.aerotime.aero/articles/flydubai-order-airbus-a321neo-confirm",
+     "ora": "2026-12-08T13:25:01+00:00"
+    },
+    {
+     "titolo": "Craft Prospect builds the foundations of Smart, Secure, Space",
+     "titolo_it": "",
+     "riassunto": "The future of space is intelligent, connected and secure As satellite networks become more capable and mission requirements become increasingly complex, operators need technologies that enable greater autonomy, higher performance […]",
+     "fonte": "SpaceNews",
+     "link": "https://spacenews.com/craft-prospect-builds-the-foundations-of-smart-secure-space/",
+     "ora": "2026-12-08T16:09:19+00:00"
+    },
+    {
+     "titolo": "FAA Misses Congressional Deadline for Part 108 Rule",
+     "titolo_it": "",
+     "riassunto": "Final drone regulations remain under federal review five months after their submission.",
+     "fonte": "AVweb",
+     "link": "https://avweb.com/aviation-news/faa-misses-congressional-part-108-deadline/",
+     "ora": "2026-12-08T15:15:04+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "nome": "AI e tecnologia",
+   "notizie": [
+    {
+     "titolo": "Meta Platforms presenta il modello di intelligenza artificiale Muse Ember 1.1",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "MarketScreener Italia",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdGd6RWhJOUNTSVFBRmxnWjkxc0J2dE1hWnpRZnBmLUxWSEYwYVRybE1yRmlEQjY4M2VydzVqcGY2TERxclVRNjVvRVFYU0VFV2VBRlptNm1DMENvVjYyQ3UzLWZ5NkhTaEdBejBNcDI2Z05uSnV3QjJhWWdMNUlSYVcxRkNmRUJhN2JYSEtHdjB0RDdTc1B1RHJPd0pYN2k3eHY4enZHaUtTellNVjE5ZDFUbmdQV0lHZWlSdTlKSHJ6Qk9HazBjZk1lamo?oc=5",
+     "ora": "2026-12-08T16:11:51+00:00"
+    },
+    {
+     "titolo": "Intuit integra QuickBooks e Intuit Accountant Suite in Claude (Anthropic)",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "MarketScreener Italia",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWVBIYzE5Mm9iNVRoQ29zVFo1WjNWVXBCSlhTYkJEY0dCcHd3Wm14OVZPNFZZTHdYNVdNaFpjOXdhNFhoTmV1T21MaGNla2s5RkI4ZHRiTlBueFgtdVB6UDBsbzNIdVZKRTJlcGk4cldSZjM0b0l2eEdPMGgtXzdDcXhnVnlCd1Y1QzU5bElkeVBaVk1HUzVQa09vSm43bXptN1Y1QktQV0xadGFjaGRTNC16QVdWYUJMMHhuT2ZuS1A0a3lJ?oc=5",
+     "ora": "2026-12-08T15:32:16+00:00"
+    },
+    {
+     "titolo": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+     "titolo_it": "",
+     "riassunto": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land in LLM this year,…",
+     "fonte": "Simon Willison",
+     "link": "https://simonwillison.net/2026/Dec/7/llm/",
+     "ora": "2026-12-07T23:57:32+00:00"
+    },
+    {
+     "titolo": "A web app for running live transcription through Cohere Transcribe 2",
+     "titolo_it": "",
+     "riassunto": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on…",
+     "fonte": "Simon Willison",
+     "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+     "ora": "2026-12-07T21:46:56+00:00"
+    },
+    {
+     "titolo": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+     "titolo_it": "",
+     "riassunto": "OpenAI, Nvidia, Microsoft, and Notion are backing a new initiative that aims to connect AI agents across platforms, as reported earlier by Bloomberg. In an announcement on Monday, the companies commit to adopting new and existing \"Interoperable Context\" standards that will allow them to share skills, plugins, and…",
+     "fonte": "The Verge",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+     "ora": "2026-12-07T13:26:12-05:00"
+    }
+   ]
+  },
+  {
+   "id": "lavoro",
+   "nome": "Università e lavoro",
+   "notizie": [
+    {
+     "titolo": "Rappresentative Serie C a Coverciano: 3 stage, tutti i convocati Under 15, 16 e 17",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "SetteCalcio",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdGg5aWNKZGMzUF9wakx5bzZPQ2doYThBMmRuWVRtUnEtTzBTUmUtODVhYnVmekpYODh5RVF3ZjJBQ25fRzhsQl9BWlZta2tvTTk1MVRjQkprdFBlekZ2dFJMNzVVdGJJLWExWDNWRlNyZlFHWTJtVlR1QV8wcVZXbmU1azJMdkNzdjlKYnA2ZlBpSkMya2RpSWRaVUJ5MkdFdUJkRkhUSW9XR0k?oc=5",
+     "ora": "2026-12-08T08:39:00+00:00"
+    },
+    {
+     "titolo": "Acqua & Sapone e La Saponeria, nuovi negozi e assunzioni: selezioni aperte da Nord a Sud",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Ti Consiglio",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQUxxTmxjOVdGYzE5V1M2NFBZeVlob0NMODZYM2pEaW50UFRwSDB6TlZLR3l1SWJ6WFdTTElFeEkxTl9oTURlY2Y0Y3RuZzVSYlY2ZVlqY3YtaW52MTItVE5hNG9OQnAzdlBSS01sWEx0cUVUWmN0RllKM1pFb2d4dzNWY2Jtb2Z4bjZNSktlZkRXckRyS0FB?oc=5",
+     "ora": "2026-12-08T08:30:28+00:00"
+    },
+    {
+     "titolo": "Sicurezza del volo e infrastrutture, alla Sapienza la 129ª Assemblea IFSC - ADI - Agenzia delle Infrastrutture",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "ADI - Agenzia delle Infrastrutture -",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX0llUGpycDNLZVBPOW1MUVktR3M5V20wSFljeVNBeFVHT0dEMDJMYzFPVFRBaUZoZjZqMXFuZ1lwQ29JdWRFWERUaFItS0FxWU5RcFozalJ5YTVUbVZoV2hpU0pyZmFZaEpPdFFfV2w1blVseWIyQVlsdzJVNmR0LThyVFpMMWtCRm1xQ3I3VDdHeC1LUFgzcGNTY0RlejFWQTY3TWdHYVE4d1pOLTduNW1RdDRvdWdqREtJ?oc=5",
+     "ora": "2026-12-05T09:35:43+00:00"
+    },
+    {
+     "titolo": "Sapienza a Latina: corsi internazionali e ostacoli burocratici",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "News Istruzione",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQN3ZrTVdUdEpmamktTllPekpvemFYM0Z2dkF1U2dMbUFWc01NSTlPMEtJQno3WjVOMFA2eERrallKb2tVTFltcTBsdlRibmxQNGFDOHlETUlkeDBFR2EtTjFtQjBZN1ctQXJTT3BKX3h6MWl0eFBVdEMxRzcwNkc2OVdkMm9UdUk2Mllj0gGQAUFVX3lxTFB3QmRsZ3prc1lrall5OW1feXBjSmJ4WlFQYzQ2bEdRb3RERFN2TWxodEttOXllMVN3clg4YVJSWG5mRlUwOU8xRVJJTmc4MmdkV1dIZVQ1SkpyTDQxU3NqWmRiYkF1OWppSGtsQ25TdEQtUlRxSDJySlFCTFd0RFZ6ZjNxd09lTzlvVG8wcGJPSQ?oc=5",
+     "ora": "2026-12-03T11:45:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "mondo",
+   "nome": "Attualità",
+   "notizie": [
+    {
+     "titolo": "Ethiopian athlete Frehiwot Gesese found killed at home",
+     "titolo_it": "",
+     "riassunto": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
+     "fonte": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+     "ora": "2026-12-08T16:42:33+00:00"
+    },
+    {
+     "titolo": "8 dicembre, l'omaggio dei vigili del fuoco alla statua dell'Immacolata a Roma",
+     "titolo_it": "",
+     "riassunto": "La tradizione deposizione della corona dei fiori in piazza Mignanelli",
+     "fonte": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/08/8-dicembre-lomaggio-dei-vigili-del-fuoco-alla-statua-dellimmacolata-a-roma_8105fa3a-c870-43d8-a4c6-2ea66f388f9b.html",
+     "ora": "2026-12-08T17:35:42+01:00"
+    },
+    {
+     "titolo": "Le figlie abusate e segregate in casa, arrestato il padre",
+     "titolo_it": "",
+     "riassunto": "Le violenze per anni a Trieste, potevano uscire solo con un microfono",
+     "fonte": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/08/figlie-abusate-e-segregate-in-casa-a-trieste-arrestato-il-padre_b1bf435c-4e1c-4120-9376-ece1fd1fe8f8.html",
+     "ora": "2026-12-08T17:35:04+01:00"
+    },
+    {
+     "titolo": "Chi guida davvero i negoziati sul bilancio UE? Il ruolo crescente di von der Leyen",
+     "titolo_it": "",
+     "riassunto": "Il presidente del Consiglio europeo António Costa guida i negoziati sul bilancio UE, ma si affida sempre più alla Commissione europea. Nessun leader nazionale si è proposto come mediatore",
+     "fonte": "Euronews",
+     "link": "https://it.euronews.com/2026/12/08/chi-guida-davvero-i-negoziati-sul-bilancio-ue-il-ruolo-crescente-di-von-der-leyen",
+     "ora": "2026-12-08T17:25:20+01:00"
+    },
+    {
+     "titolo": "Arboreto Volčji Potok in Slovenia illumina il Natale con 2,3 milioni di luci",
+     "titolo_it": "",
+     "riassunto": "Un giardino botanico in Slovenia scintilla con 2,3 milioni di luci di Natale. I visitatori aggiungono i loro desideri a una lettera gigante a Babbo Natale lunga 130 metri.",
+     "fonte": "Euronews",
+     "link": "https://it.euronews.com/video/2026/12/08/arboreto-volcji-potok-in-slovenia-illumina-il-natale-con-23-milioni-di-luci",
+     "ora": "2026-12-08T17:14:02+01:00"
+    },
+    {
+     "titolo": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+     "titolo_it": "",
+     "riassunto": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
+     "fonte": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+     "ora": "2026-12-08T15:59:24+00:00"
+    }
+   ]
+  }
+ ],
+ "fonti_giu": [
+  "ESA: HTTPError"
+ ]
+}
