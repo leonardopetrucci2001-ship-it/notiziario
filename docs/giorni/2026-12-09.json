@@ -1,0 +1,219 @@
+{
+ "giorno": "2026-12-09",
+ "creato": "2026-12-09T18:59:49+00:00",
+ "in_breve": [],
+ "modello": null,
+ "argomenti": [
+  {
+   "id": "aero",
+   "nome": "Aerospazio",
+   "notizie": [
+    {
+     "titolo": "Azioni AVIO e OPA Iceye: Leonardo passa all’esame, cosa può succedere?",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Meteofinanza.com",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORHU2d1JHZXNYTENvX254S2RDclRhSjE0UmJuc1hqT2xHUmtRSnBzdU42T2xKN3FCNHJpVHNKbl9FWEFTYnJWb3loRUxaMi0zOVVDQm9HYWI2eU1pUmZLNjAwaDVDSEMtWHdONjYyeFJkY2tmYW1qaTJVWlRXSnhkREUzb2NMOEpTZ0N2U3VHVmYxS21ldVdQSXlFblc?oc=5",
+     "ora": "2026-12-09T09:24:22+00:00"
+    },
+    {
+     "titolo": "Avio, il 10 dicembre Leonardo esamina l’Opa di Iceye",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Business People",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdHdKaE8zSnBoOTZkeFBOODgtMEpYc2xqdDRvUFlVeDhxcm02RFlGb01xcDFuUEVHQjY5ckE0Y0JaUG9xUjNnNkNJb2lOY2dBQzhYQnE3SGhjRlpHRHZmdldUbFJ5UlB0b2s2TDNPbzFkZ3U4STJVWE5MQXJVc2tvVHY4b2t2blVjYmtKUDhmSFBuU0VDU21ybGdQMDFnLXM?oc=5",
+     "ora": "2026-12-09T09:17:13+00:00"
+    },
+    {
+     "titolo": "AMAC Aerospace: keeping Airbus-Boeing flying from VIP jets to airline workhorses",
+     "titolo_it": "",
+     "riassunto": "AMAC Aerospace has more strings to its bow than most full-scale orchestras. As well as being synonymous with…",
+     "fonte": "AeroTime",
+     "link": "https://www.aerotime.aero/articles/amac-aerospace-mro-airbus-boeing-vip-jets-airline-workhorses",
+     "ora": "2026-12-09T04:01:00+00:00"
+    },
+    {
+     "titolo": "Picture of the Day: Dec. 9, 2026",
+     "titolo_it": "",
+     "riassunto": "A Spitfire lands behind a Hurricane and three re-enactors at Duxford in September 2023.",
+     "fonte": "AVweb",
+     "link": "https://avweb.com/multimedia/gallery/picture-of-the-day-dec-9-2026/",
+     "ora": "2026-12-09T18:30:00+00:00"
+    },
+    {
+     "titolo": "NTSB: Improperly Installed Gear Led to Fatal Learjet Accident",
+     "titolo_it": "",
+     "riassunto": "Investigators found that improperly installed landing gear went undetected for nearly eight months.",
+     "fonte": "AVweb",
+     "link": "https://avweb.com/aviation-news/ntsb-improper-landing-gear-learjet-crash/",
+     "ora": "2026-12-09T15:45:00+00:00"
+    },
+    {
+     "titolo": "Air Canada Adds 1st-Ever Boeing 787-10 Routes: See Full List Now",
+     "titolo_it": "",
+     "riassunto": "The largest Dreamliner will initially be flown from Toronto. Find the routes here!",
+     "fonte": "Simple Flying",
+     "link": "https://simpleflying.com/air-canada-adds-1st-ever-boeing-787-10-routes/",
+     "ora": "2026-12-09T15:00:18+00:00"
+    },
+    {
+     "titolo": "Airbus delivers Air India’s first of 25 A350-1000 widebody aircraft",
+     "titolo_it": "",
+     "riassunto": "Airbus has delivered Air India’s first of 25 A350-1000 widebody aircraft with the carrier becoming the first in…",
+     "fonte": "AeroTime",
+     "link": "https://www.aerotime.aero/articles/airbus-delivers-air-indias-first-a350-1000-widebody-aircraft",
+     "ora": "2026-12-09T13:51:05+00:00"
+    },
+    {
+     "titolo": "Retiring A350s Already!? Malaysia Airlines Chooses Dreamliners For Next Widebodies",
+     "titolo_it": "",
+     "riassunto": "Malaysia Airlines has put pen to paper with US planemaker Boeing on a deal for up to 16 787-10 Dreamliner aircraft. This consists of 10 firm orders and another six options, with deliveries of these stretched 787s set to take place from 2032 to 2035. Malaysia Airlines has selected the Rolls-Royce Trent 1000 turbofan…",
+     "fonte": "Simple Flying",
+     "link": "https://simpleflying.com/video/retiring-a350s-already-malaysia-airlines-chooses-dreamliners-for-next-widebodies/",
+     "ora": "2026-12-09T13:29:20+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "nome": "AI e tecnologia",
+   "notizie": [
+    {
+     "titolo": "Google, Gemini Agent arriva nelle aziende e apre ai modelli di Claude e OpenAI",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "HDblog.it",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORk1HSWxhNG5FQzVGSEt2dThVc0N1dTNjVFFseC0zcXlpRHFmNlMtNlVFZ3pIbDVjeGZCdm15eEowREEyZmJJUnpSOTJxdV96b3VIa0dPdGVNUTdicl9GbGxGeUxrTkE0a0p4RUlGal9KZXNUS2tQYWZtQ3hlblBYN3lmYnZ6OHlYYXF0Tw?oc=5",
+     "ora": "2026-12-09T15:20:00+00:00"
+    },
+    {
+     "titolo": "Google porta Gemini nei processi aziendali e apre ai modelli AI di OpenAI e Anthropic",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Data Manager Online",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZ2E1WHZrN0NYWDJ2bm5JS3dmdmoteWtYa0w2ODZGdjJWZTd5d2dwa0pucXIwODFPanAzdE8tWjlwQkdHREVYQjNwenBleTgwRTFSdzVnd2x3MkFTUlNlRjJrbS0tZnBuT2FqeGdCOEJRUnNkUHJaZGJCUEdPYXFOaHp3?oc=5",
+     "ora": "2026-12-09T15:42:46+00:00"
+    },
+    {
+     "titolo": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+     "titolo_it": "",
+     "riassunto": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The safeguards will prevent…",
+     "fonte": "The Verge",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+     "ora": "2026-12-08T16:31:00-05:00"
+    },
+    {
+     "titolo": "Quoting Anthropic",
+     "titolo_it": "",
+     "riassunto": "Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break widely used cryptography, or to solve the mathematical problems its security relies on. — Anthropic , Updates to our Usage Policy and cyber safeguards for cryptanalysis Tags: anthropic , claude , ai , llms ,…",
+     "fonte": "Simon Willison",
+     "link": "https://simonwillison.net/2026/Dec/8/anthropic/",
+     "ora": "2026-12-08T19:17:25+00:00"
+    },
+    {
+     "titolo": "Google is rolling out its Gemini AI agent for work",
+     "titolo_it": "",
+     "riassunto": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gemini agent runs in…",
+     "fonte": "The Verge",
+     "link": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+     "ora": "2026-12-09T09:30:00-05:00"
+    }
+   ]
+  },
+  {
+   "id": "lavoro",
+   "nome": "Università e lavoro",
+   "notizie": [
+    {
+     "titolo": "Leonardo investe in Campania: oltre 300 assunzioni a Pomigliano e Nola",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Edizione Caserta",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSkFnN09PQnRrcVAwUXpDanUxOGh0N25fMFlXbmF2aVQ2UXhUZHVtb0hXbkJYV3hta1lRRGU5cFpodnh4RlFqSFlNUTlUVzJuT2ZFV1VFUXdCMlAyZ2ZCc2lza3BqOUtzaXpTMzB0SXBuTlIxRWY2TUdaalVYNHhMcDdWdVNJemwtY1lydC12dW1ncTNCYXc0OFpoN2RvZkJaWVVYQmpYd29IZTU3WkHSAbMBQVVfeXFMUHFPTzhsYmtBOXlicUFpblV2OEdoSVdBaGQ4YjFRZXZsNTBTdHZocWZ1NHVST25NbktTcjNoYkhLUHRybU5vOW1ZSklhcENTMG9ZNWNvVi1WRi1uRC1PM09LM09KNFp1TjdGMmpjSmNmY21GTzhwSWZEZE5TdGczNlVlOThQMHNzSk84V1hGZGNsTEM0LXUxU1E4OXdzcGx1UzVPLUpTaHV4SGRmLUM0c0hMQXM?oc=5",
+     "ora": "2026-12-09T18:35:34+00:00"
+    },
+    {
+     "titolo": "Safilo cerca studenti e neolaureati per stage a Padova con smart working e mensa gratuita",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Ti Consiglio",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcXZ4U0RUSGhTMXlCeUk0bk0teUdJRjEzREVGSjJvTEJCNEV1X21lX0tqMmtsN0tYQWl5dFhFanlFWEVnakdnNjNXdHVVb2JpOXFfbl9LQ3ZZSEpjSHpqajR4czNmN3JIb3B6dUtyRzRhaXczMUlQYjFUZ3VLZzNZNVdBZHFiQzVjNXFLUDkyMlVpUDBxYVprazJONTktN0VEa21Ta3ZiYw?oc=5",
+     "ora": "2026-12-09T07:45:41+00:00"
+    },
+    {
+     "titolo": "Sicurezza del volo e infrastrutture, alla Sapienza la 129ª Assemblea IFSC",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "ADI - Agenzia delle Infrastrutture -",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX0llUGpycDNLZVBPOW1MUVktR3M5V20wSFljeVNBeFVHT0dEMDJMYzFPVFRBaUZoZjZqMXFuZ1lwQ29JdWRFWERUaFItS0FxWU5RcFozalJ5YTVUbVZoV2hpU0pyZmFZaEpPdFFfV2w1blVseWIyQVlsdzJVNmR0LThyVFpMMWtCRm1xQ3I3VDdHeC1LUFgzcGNTY0RlejFWQTY3TWdHYVE4d1pOLTduNW1RdDRvdWdqREtJ?oc=5",
+     "ora": "2026-12-05T09:35:43+00:00"
+    },
+    {
+     "titolo": "Spazio e Underwater, l’AI e la sostenibilità per la difesa e la cybersicurezza dei due domìni",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "CyberSecurity Italia",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaldlbFNyVXY5RzJuejVOV1dGNEQzemN0ZElGOTdEZlFBUm1udUh4SGU2SDloaGhoNF9hT0ttT1JndlBPbGdMb0piaDZhWXpzbkJLamJra24xNEVmc1R4T3NlSXBvbWZ2RW1GaXoxNnlWR2lrSFR1RWNUQ3N1bTM2dU15WHB1RTlUamJFeDZzbFZHTTFKYm1MaDI4aTRxMW9WbFFWVHRVOS1IYjNaOXRwV21zMVdBdXpYUGZ0U0x0SnF3UGFMcnJn?oc=5",
+     "ora": "2026-12-09T14:23:58+00:00"
+    }
+   ]
+  },
+  {
+   "id": "mondo",
+   "nome": "Attualità",
+   "notizie": [
+    {
+     "titolo": "Al via il governo Eisenkot, Netanyahu capo dell'opposizione",
+     "titolo_it": "",
+     "riassunto": "La Knesset abolisce il fulcro della riforma giudiziaria di Bibi. Stretta sui coloni violenti",
+     "fonte": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/09/-al-via-il-governo-eisenkot-netanyahu-capo-dellopposizione-_da09447c-1bd3-42aa-974e-07f1f45e1941.html",
+     "ora": "2026-12-09T19:56:57+01:00"
+    },
+    {
+     "titolo": "Putin autorizza la gestione statale dei data center che non cedono capacità",
+     "titolo_it": "",
+     "riassunto": "I proprietari di data center in Russia devono cedere il 10% della loro capacità entro 24 ore se una commissione governativa lo ordina per mantenere online i siti approvati dallo Stato",
+     "fonte": "Euronews",
+     "link": "https://it.euronews.com/2026/12/09/putin-autorizza-la-gestione-statale-dei-data-center-che-non-cedono-capacita",
+     "ora": "2026-12-09T19:56:50+01:00"
+    },
+    {
+     "titolo": "Avvenire escluso dal G20, solidarietà contro 'la vendetta di Trump'",
+     "titolo_it": "",
+     "riassunto": "L'appello al governo ad intervenire da opposizioni e Fnsi. Fuori anche altre testate",
+     "fonte": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/09/avvenire-escluso-dal-g20-solidarieta-contro-la-vendetta-di-trump-_1773fb80-a00e-495b-a769-dd6237da93c4.html",
+     "ora": "2026-12-09T19:53:51+01:00"
+    },
+    {
+     "titolo": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+     "titolo_it": "",
+     "riassunto": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
+     "fonte": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+     "ora": "2026-12-09T18:53:01+00:00"
+    },
+    {
+     "titolo": "Commissione europea e calcio: 140 club denunciano l'UEFA per violazione delle norme sulla concorrenza",
+     "titolo_it": "",
+     "riassunto": "Circa 140 club hanno chiesto alla Commissione europea di esaminare un accordo UEFA che indica un organismo come unico rappresentante dei club europei. Guarda il video!",
+     "fonte": "Euronews",
+     "link": "https://it.euronews.com/2026/12/09/commissione-europea-e-calcio-140-club-denunciano-luefa-per-violazione-delle-norme-sulla-co",
+     "ora": "2026-12-09T19:35:19+01:00"
+    },
+    {
+     "titolo": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+     "titolo_it": "",
+     "riassunto": "The late princess wore the strapless evening dress to a dinner hours after the then-Prince Charles publicly admitted to an affair during their marriage.",
+     "fonte": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
+     "ora": "2026-12-09T18:09:28+00:00"
+    }
+   ]
+  }
+ ],
+ "fonti_giu": [
+  "ESA: HTTPError"
+ ]
+}
