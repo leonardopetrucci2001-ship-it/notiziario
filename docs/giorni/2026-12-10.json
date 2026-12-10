@@ -1,0 +1,231 @@
+{
+ "giorno": "2026-12-10",
+ "creato": "2026-12-10T20:55:40+00:00",
+ "in_breve": [
+  "Leonardo assume oltre 300 persone a Pomigliano e Nola nel settore aerospaziale.",
+  "Un interruttore sugli aerei Airbus potrebbe causare lo spegnimento accidentale dei motori.",
+  "Claude è stato usato per identificare un possibile pianeta nano oltre Nettuno."
+ ],
+ "modello": "meta/muse-ember-1.1:free, nvidia/nemotron-3-ultra-550b-a55b:free, nvidia/nemotron-3.5-lightning:free, nvidia/nemotron-3.5-super-vl:free",
+ "argomenti": [
+  {
+   "id": "aero",
+   "nome": "Aerospazio",
+   "notizie": [
+    {
+     "titolo": "Leonardo punta a rafforzarsi in Avio: via libera all’aumento della partecipazione fino al 29,9%",
+     "titolo_it": "",
+     "riassunto": "Il consiglio di amministrazione di Leonardo ha approvato l'aumento della partecipazione in Avio fino al 29,9%, senza una contro offerta pubblica per Iceye. La mossa conta per il peso dell'Italia in un settore strategico come quello dei lanciatori spaziali.",
+     "fonte": "Associated Medias",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYTNmRVRPX3RDT25KQmxzVHNwajk5SmJvRmFQVnVKQnJyZWpEZXJXUVVnb2lpV3htSk12SFB0RXRrZnozTExrUHlEX2JvOUk5ODE1empKRHZBb3B2MnJxc2ctdGdYLW9lRDduc0tPdUtoektiS05EU2pvLVdaOWRSbHRKLXV5bkhqQjhBZnZEeW9hOFZSWVhxYzhRWHh3WkdNUFd2SmRlTVA0N0pSQzBEQ2NqS0l1d3hMcHZhWjRweFhyQQ?oc=5",
+     "ora": "2026-12-10T20:43:53+00:00"
+    },
+    {
+     "titolo": "Switch on 13,000+ Airbus jets could cause accidental engine shutdown, says TAIC",
+     "titolo_it": "Interruttore Airbus rischia spegnimenti accidentali dei motori",
+     "riassunto": "Secondo l'autorità neozelandese per la sicurezza dei trasporti, un interruttore presente su oltre 13.000 aerei Airbus può causare lo spegnimento accidentale di un motore. Conta perché riguarda la sicurezza del volo su una flotta molto ampia.",
+     "fonte": "AeroTime",
+     "link": "https://www.aerotime.aero/articles/switch-on-13000-airbus-jets-could-cause-accidental-engine-shutdown-says-taic",
+     "ora": "2026-12-10T10:25:51+00:00"
+    },
+    {
+     "titolo": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
+     "titolo_it": "Ricerca sulla Stazione Spaziale per Luna e Marte",
+     "riassunto": "La NASA presenta ricerche sulla Stazione Spaziale per costruire habitat, produrre materiali e riparare attrezzature per missioni su Luna e Marte. Conta perché riguarda le tecnologie necessarie per permanenze lunghe nello spazio.",
+     "fonte": "NASA",
+     "link": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
+     "ora": "2026-12-10T16:30:00+00:00"
+    },
+    {
+     "titolo": "Hudson Accident Prompts New Bird-Strike Recommendations",
+     "titolo_it": "Nuove raccomandazioni dopo l'incidente sull'Hudson",
+     "riassunto": "Gli investigatori hanno attribuito l'incidente mortale del 2025 a un elicottero turistico sull'Hudson alla rottura di una pala del rotore dopo un impatto con un uccello. Le nuove raccomandazioni contano per la prevenzione del bird strike nei voli a bassa quota.",
+     "fonte": "AVweb",
+     "link": "https://avweb.com/aviation-news/hudson-accident-bird-strike-recommendation/",
+     "ora": "2026-12-10T20:29:17+00:00"
+    },
+    {
+     "titolo": "Aeronautica Militare,esercitazione “Cyber Eagle 2026”: simulata una minaccia multidominio per rafforzare la difesa delle infrastrutture critiche",
+     "titolo_it": "",
+     "riassunto": "L'Aeronautica Militare ha svolto Cyber Eagle 2026, un'esercitazione con una minaccia multidominio simulata contro le infrastrutture critiche. Conta perché unisce difesa aerea, sicurezza informatica e protezione dei sistemi essenziali.",
+     "fonte": "Ministero della Difesa",
+     "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNVUtURjVKbTRGSnNmeVY3SEpKRVFTa1VMLUduSXkzRndJNmRyeGFNMV9RSXU3SHhBeGxaSWxJZ092U2lPTllIQ2dXbE45M0ktaWZqdFRraWJpTXpIS0NyelRLYk56R01XZFBvQS01RnFuMnp2Rng4Y2dEVXN2cUxXQ21aQWRaajNtY2lYZ0R0Tkk4MEZjSnJuTTZWZTRNakpYMnFlZ0JkT3dsXzY2aDNlWHducUdlRWt3TW1HNG03VlJrN2VSRDhFS0RsMlhXcFdwYmt0SnpnRURBb1BIZGlfOEo4TmJBVThfQ2Z3QjRfOWxsTGNNRzlSOEhzMmdqaDFUdEE2Rmp2RUhucEk?oc=5",
+     "ora": "2026-12-10T15:35:26+00:00"
+    },
+    {
+     "titolo": "Componenti di aerei spariti dall'arsenale, avviso di chiusura indagini su militari e Ge Avio: in 12 rischiano il processo",
+     "titolo_it": "",
+     "riassunto": "È stato notificato l'avviso di chiusura delle indagini sulla sparizione di componenti di aerei da un arsenale, con 12 persone tra militari e personale di GE Avio a rischio processo. La vicenda conta per il controllo dei materiali aeronautici e per la sicurezza della filiera in Italia.",
+     "fonte": "Quotidiano Di Puglia",
+     "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNTmpOWk95WmpZRG1tbjlmWE05amluLVI5ZXBDS3FJelpXcDhyRWFaTHNIaWVud1VCaFVSdHhLXzNKcEkyUm5OY0FTa054SFBfWkFESVFUWHBjRmIzTjZpc1lVQ25xTDV0Q29HOXQ2X0dfUjFxRXFDSzZDWTJ2aHVoNTNVUWJTWlJpdzlIM18xbk9TbUxQbDlfaTZnN1JQS2lOQ3otLWdIazd5TGlkSWNUXzZ3UXJ3R2hfX2pUMDFuaHVwbVlIaXpOSE9weHBOTVYzM1RZWFZvQTRRWE0zWGpUQ0tnN01uOVpmYzEyRmYtUHlWTVNwQWRMdy1xZjktOWg4ckJVNHBTNEFMMzhyX1FvaFlzYXFVaTBXQ29hejdjd0ZmamNvVDdyTHpwbnl6NF9wRUF2VVB6SEjSAb4CQVVfeXFMTTNUaHg2WVFMallCVWpEVkZXSGVnNGZMVldTZzMyd3BZdDg5cXYzT2x5SXI4V2t4ZnZIMl8wOVVSal9KQ2wwOVhmdVhjQ00wOTFkdXRSWnJ1YnJPRjRyU0FybXhiRkFfZno5amFOc0taaHE4MkZxTlYxeS1RZ3Zab25vMlJDYWc0aktDZzhfR0NFRE43ZnZvSmNucVQxZy1pTG9hR3ktendnNFBlM1FCV3ZIT0Uxa2h2b1FFSFRLaEJuR0loZEZhNkxYaXhBWlpYVUt0MzlFRkpCQkVHTEV1bV9ibW96Y0VuM1B2RHZ5OV94UEh1LVczMTdTYmhHbWY2d01oc3lqaGRYV2lnTTgtamVEMXFMdHBYSTJrUHQwckh3eXNNUjlvaWpLcldSNXkwZTNEemVkcFVReS1taXhR?oc=5",
+     "ora": "2026-12-10T19:10:50+00:00"
+    },
+    {
+     "titolo": "Lettonia insiste contro \"nemico inesistente\" russo, pronto centro anti-droni gestito dall'Aeronautica a difesa del Mar Baltico",
+     "titolo_it": "",
+     "riassunto": "La Lettonia prepara un centro contro i droni gestito dalla sua aeronautica per la difesa del Mar Baltico. Conta perché riguarda lo sviluppo di contromisure contro i droni nella difesa aerea europea.",
+     "fonte": "Il Giornale d'Italia",
+     "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNZ09laG0zbWdNRTkwWVlITzVVSHNLWmJ5NmEwaWNhcDRrNkJJVnJEcEJiVDFZYlZhcEp6cnhOQmVKMjhlWUl5OTl2bjNuWThEeHFsclp2NjlEeVRBcno4UDQwMnB0WFJjRVJnVE1TNkpWam5WeDJKMjNveXhkNllzUUFNWHZDUXEtRjdEVzhKdlRrWDJDWVk0T29PV05JcnM3VlJMTXhYa1hrT05wMVlobFlxMEJsVFF1Rk1TM3RTSTVpLU5vRkxnZ1BzWks3TF9kclNKTE9uRzZ0SmNrdnRhbFNnWjRSanQyTktMeW9fY2lVX2V3bGt4YnJGbHdHN2JXV015Ymd3SlJhUFBX?oc=5",
+     "ora": "2026-12-10T14:54:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "nome": "AI e tecnologia",
+   "notizie": [
+    {
+     "titolo": "Claude aiuta a trovare un candidato pianeta nano oltre Nettuno",
+     "titolo_it": "",
+     "riassunto": "Claude ha aiutato a trovare un candidato pianeta nano oltre Nettuno. È un uso concreto dei modelli linguistici nella ricerca spaziale, un tema vicino agli interessi in ambito aerospaziale.",
+     "fonte": "HDblog.it",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMWltSzI2THZneTlYMXNpUUtlVV9IYTNXcDFkSnd4OVRnWUpQS1FRaldseDcyVUNhWU1CTTN4c2dmenpVRVlYcXNsUnJ2Snk1OTBLaW1sQXprTGhKaEIxWUt5TnJUN1NleHBPajVmS25vNVBQa3JRNTFMOWNoNVhmX3pHeEdLRDhsdE5fOTNkYmtEZkE?oc=5",
+     "ora": "2026-12-10T17:40:00+00:00"
+    },
+    {
+     "titolo": "Dario Amodei persona dell'anno per «Time»: chi è il fondatore di Anthropic",
+     "titolo_it": "",
+     "riassunto": "Time ha nominato Dario Amodei, fondatore di Anthropic, Persona dell'anno 2026. Il riconoscimento conferma il ruolo centrale di Claude e di Anthropic nel settore dell'intelligenza artificiale.",
+     "fonte": "Corriere della Sera",
+     "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxOeUkzVXFjdFJ5bmEzZHgwUWN5d1BJZkR0Q3l4eDJ5WmxiaU5fb0NVQS1sZ0ZvS2lYN1NYWG44VFBkYWcxNkNfMk5sU2RlYzA4UUh2WEhPZFcwaDdOZlZYMjZ3cTFnbGhxY0RPc0hGTHBBeXRScmxQbGNhckJ0N055akdXOGJGS3ZrNEtBZi1NbWVJWGE3c3dRQzRMQkgxRnBKR2NOT0Eya0ZVSjRnWkwzT0J2VVZEUTJmVGw1Zy1jT1RUSWd1VnRJcU9CTXFjelREeUNpOGE1NWZmT09wa3dZRElkTE4wR0FESVpVamItS0R1cWtOYlI2ak4xYWxzMHZXX01JeldqTVpKMW1nVDY2UlRlQ0JFejRMOF93YUpRanNJVjFiRWhFetIBrgJBVV95cUxQbXA3aDJ1cXpWSFJDMVZXcFQwM3F4V3l5LXlROEc2NzhIU2R1ZDVoYzl6aEpuWlZUSmE5Vnh4Q2pReTNCZXJKNjZvU2ZSQUliSl9wVUx1NlZiWnQxSVI0QWs2SV8xVWdYRVZLSF82Y0w2YlhBLUxjMHJ0aS1rSm10ZXRTNjhUbUZYbmlzbFJWc29BbFJQX2N4S1ZQNk5fRmhXR3pHTUZlNTNiMDBrcHF6VFc4dDBLeERoNFpzTVJKaTM2Mll0REZBT1pjQWNwZ09NS1JNdEV4NFY5RHQyejNDQW5HTnIyYWVHTWFwVTZnYWN4d21HLW83UTA4dlMwZ2JtUGMzNkw3ZW1NaUZLLVlDWi1fc2dpRGpUb3hETDZ3b3pEakpLSlFBZk1vSktSdw?oc=5",
+     "ora": "2026-12-10T16:56:12+00:00"
+    },
+    {
+     "titolo": "OpenAI, Microsoft, NVIDIA e Notion uniti per la portabilità degli agenti",
+     "titolo_it": "",
+     "riassunto": "OpenAI, Microsoft, NVIDIA e Notion hanno avviato un lavoro comune sulla portabilità degli agenti di intelligenza artificiale. Uno standard condiviso può facilitare lo sviluppo di applicazioni e ridurre la dipendenza da una sola piattaforma.",
+     "fonte": "Tom's Hardware",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcVZ0VEVUVU5ReFNnWlFqTkJLdTFXX3lNVzlCLUpDcUItcmoxVkNZUmZ6emFuR2dtdlFlTUY3UW5EWE9BeEVKbkQ1cUkzUnpLYWNZNHJxWG1CbERfTlZxVkdQUnU5bWJyRnotUWhSZUREUFE4eGVhb2hZNDZHUkplNGJjVWV6aWNqQnlyMXFnYVFLZ1lmZ2dnT2hjeFktNk5nejBr?oc=5",
+     "ora": "2026-12-10T16:27:00+00:00"
+    },
+    {
+     "titolo": "Anthropic, il cantiere Nscale rallenta: che cosa rischia l’accordo da 44,6 miliardi",
+     "titolo_it": "",
+     "riassunto": "Il cantiere Nscale legato ad Anthropic ha rallentato e mette a rischio l'accordo da 44,6 miliardi di dollari. Il caso mostra il peso delle infrastrutture di calcolo per la crescita dei modelli di intelligenza artificiale.",
+     "fonte": "DiariodelWeb.it",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRGthNGJfTzNVRnNGMXhwUkEtOGRHcnhhb21nWFhyRzNhNnY5M2trM2dNX1VEeTJ6YzdIel9lTWI3X09od0V4ZWRockZ5MmFVVlNKdVdSamxEQjlaeTByTnN1dlI3bk9Ia3ptRHR1Y2FaSGxxb085bnhzU3d3X1AzcW1VdUlsMWp3eUN1MkFMMWZYbDA5WXBiUDdJVTJid0RjU1RXM1Y3b0JIUQ?oc=5",
+     "ora": "2026-12-10T19:17:15+00:00"
+    },
+    {
+     "titolo": "DeepSeek prepara Ipo da 250 miliardi di dollari: il confronto con OpenAI e Anthropic",
+     "titolo_it": "",
+     "riassunto": "DeepSeek prepara una IPO da 250 miliardi di dollari e viene confrontata con OpenAI e Anthropic. La notizia aiuta a capire la competizione economica tra i principali laboratori di intelligenza artificiale.",
+     "fonte": "Borsa&Finanza",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb0dJSzEzYnYtM29UWWdRNG5rZHBFdF8wTEhTUXBITlhOQ1laS1YzM1R0ZFdoU0x5b3pBNUVtMmNXYS11ODF1MUxrZFlIczNmYU9zSUZ5RXRWWHk5RWd5UFFNSVNMQm9HZ2dUMF9HMDRwaG5pWnpOdTBLUkpZMF83cHR0TjhZaTByUFdWU3NzME0taTF4NG1RX0NSTUFPN3BxOUhjTl9qR3pMUQ?oc=5",
+     "ora": "2026-12-10T16:00:00+00:00"
+    },
+    {
+     "titolo": "Quanta energia consuma ChatGPT, cosa dicono i dati di OpenAI",
+     "titolo_it": "",
+     "riassunto": "OpenAI ha fornito dati sul consumo di energia di ChatGPT. I dati sono utili per valutare costi, sostenibilità e capacità infrastrutturale dei grandi modelli linguistici.",
+     "fonte": "Franz Russo",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdjg2OFlRMDU3V1lGbzNlR1dWeVdrNldVLXE0QS1adFBGT3hZc3FuMVRoSk5FcUI2U3RIeF9IMWIyb0dHOVlOT3hyNzFjMmh1Tmh2WGpzanpOMFJ6NGJ4Z2VIU2NrZTRSd0JmOWxZakpBVmFXSmxCN1luWUNRTS05VkVNX2V1cmo4UG5La3phVjd6VjhPNE9n?oc=5",
+     "ora": "2026-12-10T18:15:27+00:00"
+    },
+    {
+     "titolo": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+     "titolo_it": "LLM locali come Qwen dentro Datasette per analisi e app personalizzate",
+     "riassunto": "Un nuovo plugin permette di eseguire modelli linguistici locali come Qwen dentro Datasette per analizzare dati e costruire applicazioni personalizzate. È uno strumento pratico per progetti di studio e di sviluppo che richiedono controllo sui dati.",
+     "fonte": "Simon Willison",
+     "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+     "ora": "2026-12-09T23:56:27+00:00"
+    },
+    {
+     "titolo": "Google’s new Gemini transcription models are built right into the app",
+     "titolo_it": "Nuovi modelli Gemini per la trascrizione dentro l'app",
+     "riassunto": "Google ha lanciato due nuovi modelli di intelligenza artificiale per la trascrizione audio, disponibili dentro l'app Gemini. La funzione può essere utile per registrare e trascrivere lezioni, interviste e riunioni.",
+     "fonte": "The Verge",
+     "link": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+     "ora": "2026-12-10T14:29:32-05:00"
+    }
+   ]
+  },
+  {
+   "id": "lavoro",
+   "nome": "Università e lavoro",
+   "notizie": [
+    {
+     "titolo": "Barilla, nuove assunzioni e un investimento da 100 milioni per il polo di Foggia: opportunità di lavoro e stage",
+     "titolo_it": "",
+     "riassunto": "Leonardo crea oltre 300 nuovi posti di lavoro a Pomigliano e Nola nel settore aerospaziale e difesa, offrendo concrete opportunità di stage e lavoro per neolaureati in ingegneria aeronautica.",
+     "fonte": "Ti Consiglio",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdExrUlNtekI5TUkzTjRFZHdXUGttS2gweVZzZEpFbmlnT1puM0RCbDFVXzJLcEV1VUE5dGZLU0VPaUR3RmJlSkl4aExGLXhIOWs4N19YQ1M2NVJaMnRkOVZCeXBOQWFSWThuY19FdGNXY0ozRnpjNUlWdkVrWDJ6Tjh1THFkQlRVZkxJbUZR?oc=5",
+     "ora": "2026-12-10T08:30:59+00:00"
+    },
+    {
+     "titolo": "Macrì (Leonardo): \"\"Al Sud futuro estremamente positivo, in Campania 160 milioni e 300 assunzioni",
+     "titolo_it": "",
+     "riassunto": "Si è tenuta alla Sapienza la 129ª assemblea IFSC su sicurezza del volo e infrastrutture, coinvolgendo l'ateneo su temi chiave del settore aeronautico. Utile per conoscere le ultime novità su fattori umani e ATM.",
+     "fonte": "Startupbusiness.it",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcjhxd1VMMndsMU1WRzJYLXpwbzIyazNlN25BWlpLdjUxZC1jMG01VVJhZkh0VERTb1VzekVQN05Gb0dHTXhVWG51X210dEw5dXh1VlA2SzU2enU5UkRHTjBZeV9VX1lyUk1ISjM5ek96SUdMWkRoV1JIdGhOU2RKT3BOTXZWWUNwQmozTUtyT0pseHdYd2p6ZlN0VU9NUTlSVHBOcWp2WDJrLUJxTTVxMTlWOHpJaGZvMFc3NV9qYnJSRUJ6QlpOeGFB?oc=5",
+     "ora": "2026-12-10T09:52:03+00:00"
+    },
+    {
+     "titolo": "Disney: stage a Milano nella produzione di film e serie TV per studenti universitari",
+     "titolo_it": "",
+     "riassunto": "Macrì di Leonardo spinge per l'autonomia strategica globale dell'Italia nel comparto aerospaziale, evidenziando il ruolo del paese nell'industria globale. Fornisce insight sulle direzioni future del settore per chi cerca lavoro.",
+     "fonte": "Ti Consiglio",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNU9JQnMzMy1JNmlxT1ZaSlJvNVhvd1dmbXZBcmtUYm15ZTFzVWhsdjh0Q2t3TE9pZ0FTUTNpLV9NMlg0MFp5MmRZLXhaV2dCTTdHaFpCdEVxd3RjT3o5N1hfMXBuTWNseHRZZkp4SzR1MFZWaXpBXzdLNmhWajJvbThmZDh6UGQzRzVoX2k0Tk1RVzdhYnlBOFFPbw?oc=5",
+     "ora": "2026-12-10T07:45:22+00:00"
+    },
+    {
+     "titolo": "Leonardo investe in Campania: oltre 300 assunzioni a Pomigliano e Nola",
+     "titolo_it": "",
+     "riassunto": "Intelligenza artificiale e sostenibilità al servizio della difesa e della cybersicurezza nello spazio e underwater. Mostra come l'AI, inclusi modelli linguistici, venga applicata in contesti aerospaziali e di difesa, rilevante per gli studi su Claude e simili.",
+     "fonte": "Edizione Caserta",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSkFnN09PQnRrcVAwUXpDanUxOGh0N25fMFlXbmF2aVQ2UXhUZHVtb0hXbkJYV3hta1lRRGU5cFpodnh4RlFqSFlNUTlUVzJuT2ZFV1VFUXdCMlAyZ2ZCc2lza3BqOUtzaXpTMzB0SXBuTlIxRWY2TUdaalVYNHhMcDdWdVNJemwtY1lydC12dW1ncTNCYXc0OFpoN2RvZkJaWVVYQmpYd29IZTU3WkHSAfgDQVVfeXFMUC1NdEp2NFhlTlRVU25NX0FOc1Fjd0IwcEVEdmlQc3lpekxxSGp0ZHJMTlA1U1hwcDV5ajVMbDBLemF0TGlZVHpnVTNqOENfYjdrWGtoQ2d2S3E3YVAteUpoeXBoSVpFZzNGQVhQX29lN0JKbmhVWkNEMUZ4cXJEa2l5VmstakJlTTBqVGFuczl6blJlem15cDZzX2tzMS1nbjd0MW5weXdiaS1kWWRsZFdELXFpSlNQWWU1aGE2UDd6N1VkeU1RTTR1SnZ1a3JCN2RyM2syN3d6YU1iYi1DaHNGUW9nVzNrY2FNNHJSN2ZRQ3V4bk5iYkpTMFFORHEwOEZ1Zlpsb09iQzhlNE1qMTBrbElSdDNRcUFSSWdoRjFRc0pyUkFmczB6ZldzdDlvRVhZQTNKVjBQME5KdlhYSVllM3FsSWRSZU1vcTZBcE1LODJ2VTJxRVV5aUFtVHpnQTJqaFQ4UjB2a0ZEdU9nemV2aWJKc3JEMlo0TXlYdWVXVEdRQVNkVEFWYlFMczY3UDRhQUFPeHI2WjU3YnlVajhLZ1NwZ0xoS05LV2x1MUhPQ1dPZlc1TlNvaWlCVGZrci1PdVYxV0g3Q1NfbWs5d0tLVDVHS3BweC1NaUJzZklQdl9wQV9WcC1Tb2ZjeVNVUmNzYndfVjZX?oc=5",
+     "ora": "2026-12-09T18:35:34+00:00"
+    }
+   ]
+  },
+  {
+   "id": "mondo",
+   "nome": "Attualità",
+   "notizie": [
+    {
+     "titolo": "AI firms want Australia to change copyright laws - artists are crying foul",
+     "titolo_it": "IA e copyright: scontro in Australia",
+     "riassunto": "Le aziende di IA spingono per cambiare le leggi sul copyright australiane, suscitando proteste degli artisti. Rilevante per capire l'evoluzione normativa che regolerà addestramento e uso degli LLM come Claude.",
+     "fonte": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
+     "ora": "2026-12-10T19:28:58+00:00"
+    },
+    {
+     "titolo": "Putin: \"Il nostro arsenale nucleare di gran lunga superiore a quello della Nato\"",
+     "titolo_it": "Putin: arsenale nucleare superiore alla Nato; Zelensky: 40mila uomini a Kaliningrad",
+     "riassunto": "Putin rivendica superiorità nucleare mentre Zelensky avverte di un massiccio schieramento russo a Kaliningrad. Cruciale per scenari di deterrenza, difesa aerea e gestione dello spazio aereo nel Baltico.",
+     "fonte": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/10/zelensky-mosca-pianifica-linvio-di-40mila-uomini-a-kaliningrad_3d7d1d71-ca72-452a-a3b6-250edf9f2d63.html",
+     "ora": "2026-12-10T19:33:23+01:00"
+    },
+    {
+     "titolo": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
+     "titolo_it": "Attacco ucraino su Taganrog, 14 morti",
+     "riassunto": "Colpo ucraino su città russa vicino al confine; vittime e dispersi. Mostra la realtà operativa della guerra aerea profonda e i rischi per la sicurezza del volo e l'ATM in zone di conflitto attivo.",
+     "fonte": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/cme87k3j64w9o?at_medium=RSS&at_campaign=rss",
+     "ora": "2026-12-10T19:23:11+00:00"
+    },
+    {
+     "titolo": "Tsahkna a Euronews: guerre Russia-Iran collegate, 2027 forse più pericoloso",
+     "titolo_it": "Ministro estone: guerre Russia-Iran collegate, 2027 più pericoloso",
+     "riassunto": "L'estone Tsahkna lega i teatri bellici e prevede un 2027 critico al Doha Forum. Indica la direzione degli investimenti difesa in Europa e la domanda industriale per sistemi aerospaziali e cyber.",
+     "fonte": "Euronews",
+     "link": "https://it.euronews.com/2026/12/10/tsahkna-a-euronews-guerre-russia-iran-collegate-2027-forse-piu-pericoloso",
+     "ora": "2026-12-10T19:15:53+01:00"
+    },
+    {
+     "titolo": "Canada has been quietly building its first ever foreign spy service, Carney says",
+     "titolo_it": "Canada crea il suo primo servizio spie estero",
+     "riassunto": "Il Canada (unico G7 senza) sta costruendo un servizio d'intelligence estero dedicato, affiancando Five Eyes. Segnala crescita del settore sicurezza/difesa e possibili sbocchi per profili tecnici con clearance.",
+     "fonte": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
+     "ora": "2026-12-10T18:01:01+00:00"
+    }
+   ]
+  }
+ ],
+ "fonti_giu": [
+  "ESA: HTTPError"
+ ]
+}
