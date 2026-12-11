@@ -1,0 +1,183 @@
+{
+ "giorno": "2026-12-11",
+ "creato": "2026-12-11T21:59:46+00:00",
+ "in_breve": [
+  "Leonardo può salire al 29,9% di Avio rafforzando la filiera spaziale italiana senza lanciare un'Opa concorrente.",
+  "Claude Duet è disponibile per tutti come agente autonomo che lavora 24 ore su 24.",
+  "Una violazione dei dati ha colpito 500.000 passeggeri Ryanair sollevando questioni sulla sicurezza informatica nel settore aereo."
+ ],
+ "modello": "meta/muse-ember-1.1:free, nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free, nvidia/nemotron-3-ultra-550b-a55b:free, nvidia/nemotron-3.5-lightning:free",
+ "argomenti": [
+  {
+   "id": "aero",
+   "nome": "Aerospazio",
+   "notizie": [
+    {
+     "titolo": "Leonardo può salire al 29,9% di Avio ed esclude un’Opa concorrente a quella di Iceye",
+     "titolo_it": "",
+     "riassunto": "Leonardo può salire al 29,9% di Avio ed esclude un'Opa concorrente a quella di Iceye. Conta perché Avio è un attore chiave dello spazio italiano e una quota maggiore di Leonardo rende più difficile per Iceye completare l'acquisizione.",
+     "fonte": "Industria Italiana",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB2dmNMSzFob2lHNjE0SWlobFhjVlVDQ1pIR3FlWE1MWGxrTXEwWUNTQUxqUVd4QUZQTDNJVEwxSTRwdlRFcHNIalRVU1Z1M0QzbTd2OHRlTFdWZUZQSjlLSVZTbk9HdlFoeE81YlI5aDZNempNZ09QMWhRYw?oc=5",
+     "ora": "2026-12-11T16:50:47+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "nome": "AI e tecnologia",
+   "notizie": [
+    {
+     "titolo": "Claude Duet da oggi per tutti (o quasi), l'agente 24/7 di Anthropic",
+     "titolo_it": "",
+     "riassunto": "Anthropic ha reso disponibile Claude Duet, un agente basato su Claude che può operare 24/7 per gli utenti, offrendo uno strumento pratico per sperimentare assistenti IA avanzati.",
+     "fonte": "Punto Informatico",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5FLVQ0dm5wLXhrQ2I1ZXhDc2FKWTc1Q1NoTmhIcFNpd0FGQkF5bmMydUIxRUNhcVVEQ015NXJ2eTdIQ21acWFiTVhLNDlBemg2eXZyOVpQVlpremw3bHNZN1NEQm9uYTZvaURlUVpSRi05a1RiN2tIZHEwRG1fZw?oc=5",
+     "ora": "2026-12-11T17:21:29+00:00"
+    },
+    {
+     "titolo": "Anthropic alza l’allerta sui rischi dell’AI ma lancia Claude Duet",
+     "titolo_it": "",
+     "riassunto": "Nonostante le preoccupazioni sui rischi dell'IA, Anthropic ha lanciato Claude Duet, sottolineando l'importanza della sicurezza e della trasparenza nelle tecnologie emergenti.",
+     "fonte": "Fortune Italia",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZHJJUF82Wjd1VE9RaVl6SnNOTG9EUzA1SldROXBmcXV2aHdzeW5PWl85akdjdE9ObzNmQWdTblhXd1RRQnhhQ2xGMW95bzc1SmtqaG9Ud3E4YVYzNlBBWWRpa0NnZUNaZmtFYW1Hb0ZXd1dTZG10clBlX3lKLTJJb0NUNFhXcl9rcjd0eUE0RjhWRFVWazZhVWdHaDNjZ2U2NGhNNw?oc=5",
+     "ora": "2026-12-11T12:00:58+00:00"
+    },
+    {
+     "titolo": "Anthropic e OpenAI rispondono all'Ufficio dell'IA dell'Unione europea",
+     "titolo_it": "",
+     "riassunto": "Anthropic e OpenAI hanno risposto alle richieste dell'Ufficio dell'IA dell'Unione europea, dimostrando il loro impegno verso la normativa europea.",
+     "fonte": "MarketScreener Italia",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSno4aVNPLXRJS3Z1VTFkMlZDTEJWRzdYYmh5X29oNldYUkFxenJ2WlE1bzh4dm01eGFZRmhMWFRpOEM4aHktRFF0WU5qVG45dWJnTlNTckxkZURtOEozbVBsLXR6VFdmVHZzcHZtUE5SMm1YU3VPTWQ3NVNLNEl0TERVQmpvRXJUOWdlUGNYTHhNQ25xZzhFbzkydlBjLTY1UXVpS2ZfM0lRUTBCZGpyUHhTemRyNDVaMUUybGN3Skdldw?oc=5",
+     "ora": "2026-12-11T13:17:32+00:00"
+    },
+    {
+     "titolo": "Intelligenza artificiale, studio Anthropic-Stanford: l’IA potrebbe superare le capacità cognitive umane entro il 2028",
+     "titolo_it": "",
+     "riassunto": "Uno studio di Anthropic e Stanford prevede che entro il 2028 l'IA potrà superare le capacità cognitive umane, indicando futuri traguardi tecnologici.",
+     "fonte": "Agenparl",
+     "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRE1JWEMxTGV5TE5NQnNmU3VidzA4bnV0Q0pJME5uSHMzMmw1eUE0Y19pU2xLQkNTNmxLTG9kTnNKQ3dSZzZpTEgyWUhzcUJxaWFwdXZPVDBoSHNjNUJSeW5NbTNhc2dVRG5pdzZjY2dCbTM1VVhCM2R0TERaX1FndER2U2hENEVSZnl4eTBvNWZKZWNXempDM1NPUjJOUEg4cVRYYmkxX0NhajZTaFVrUkhYdGhxTnhiUUE5S19SME9ZRVJ3NmRLTHVJTlZxUGFia3Y1b09GN0p4NVRRWlpZ?oc=5",
+     "ora": "2026-12-11T21:36:13+00:00"
+    },
+    {
+     "titolo": "OpenAI lancia il suo più recente modello di ragionamento di frontiera",
+     "titolo_it": "",
+     "riassunto": "OpenAI ha presentato il suo più recente modello di ragionamento di frontiera, progettato per risolvere problemi complessi con maggiore efficienza.",
+     "fonte": "MarketScreener Italia",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMmZ3b2FpS1NzUlJuV0tVblRsaVU1REhESkJHZE1nU1hKZGZMN2NYbFpESmlSZzh6dWxsWk12Qmhfamd3UElMNG9jMGM4d0VCU090ajk3MWxRNVBlS09XOS1JNGdqdmRjVW1xYTF3VEttVmd5VG02b2htMExEM0JuZ1BJaG8yTVo3MkNaX3ppVzNOUWdBS3d3X1dBMmc4QmFlYzZBRXVYUElBUGktalJ2R2xrZGlodTZabkg0R05icHFaZw?oc=5",
+     "ora": "2026-12-11T19:58:15+00:00"
+    },
+    {
+     "titolo": "Dario Amodei è la persona dell’anno per Time. Un ritratto del ceo di Anthropic tentato da Claude e Calypso",
+     "titolo_it": "",
+     "riassunto": "Dario Amodei, amministratore delegato di Anthropic, è stato nominato Persona dell'Anno da Time, evidenziando il suo ruolo chiave nel settore dell'intelligenza artificiale.",
+     "fonte": "Milano Finanza",
+     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWWFWbUtKMTlSWm43MTlRRm9SY2tQVy1qak9zV3lCbXhQa0tXT2Q1WFNXaFM3cktiNUR4RlVWUWxpalIwdjh0dU5TM2hBZGNfeU5qWUhpbUFLbWdfZFhOSnpyR0JQcDJ4U2h0bTA3cGdxM0hlX2hTTTEwZE1nQjkxSnJnRldaeENRanp2cUZrbk1SaDE0Wk5EWHpySEl1ckZ0cTRPdnI1TjJwWXFtZ1N6N0ZqaE9ILUI0ZHl3N3QxbVVtZTFxbzdYS0RvTm9OVFR5NzZKYnlhbENNN1ZDaFEzVVJyLXE?oc=5",
+     "ora": "2026-12-11T19:50:00+00:00"
+    },
+    {
+     "titolo": "OpenAI svela GPT-6.3 Astra, capace di lavorare da solo per più di un giorno",
+     "titolo_it": "",
+     "riassunto": "OpenAI ha svelato GPT-6.3 Astra, capace di lavorare in modo autonomo per oltre un giorno, mostrando progressi verso agenti intelligenti autonomi.",
+     "fonte": "MarketScreener Italia",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdWpYOUZZYU0xNnBILWpTcDlxX1FoTnA1QjljQ21UUXBQNi1Sc3prdF9UX1dhMGlzdlNVblp6dDRzbXFDbjJkV1FSRXRjTGxSRE15WmxRb3Jha3M2aXF0MjJoREFha0RnNUlaWmxnbmhGU1V6cFZId3lQMjhNSEFnVVg3c09vTmk5amhSb1dKQlRCUDBlWTdkOWotQ2FtUG5ndWQwYXNJWnpSZTV4cVEtM0ZHVVVCZDFicExsQlBXTFN4S1l6UjZkMQ?oc=5",
+     "ora": "2026-12-11T20:11:16+00:00"
+    },
+    {
+     "titolo": "Intelligenza artificiale più capace degli umani entro il 2028: lo scenario tracciato da Anthropic",
+     "titolo_it": "",
+     "riassunto": "Anthropic descrive uno scenario in cui l'IA supererà le capacità cognitive umane entro il 2028, offrendo una visione di lungo periodo sulle potenziali applicazioni.",
+     "fonte": "ticino politica",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVGRESzFRSlhEMmdyOER6WTBmWDhhN0tYNzBKdTdUUVZtQzYyaDJSQmpWdVBfMjVNeW5mY3NERGExRi10X3FqUmhVeHE3ZWZrdmg0VlpWRDl4YlUtZ2hpU081VXZDZnRzNkVrWmNRZ0w1V2k1Ti15V0lKM09MZlRxeEh2SkZtV0VwbWdGcGZVbnNMVzhIUTdXMGpqMDNiWlM2TzgyRtIBqgFBVV95cUxNeXc4cEU5eWFUUWRMYlRsdXdTTkx4bklBdWpqeG1oZWZtWENreW41NVo0LW5UWXh2TFpGRVVBc25FUHB5RDI5OEtGS2JJdjdITi05OFdXSDl0QmNZLUoyVXhaZU9UdUNodmZoeHk1ZG1WRE1FQ0Y1WURCVHRrbG13SU5ZS195amU4UGtDZWM1bGNYUHd5d1JGYnNuUllGXzJTR0paOG5uNWhQZw?oc=5",
+     "ora": "2026-12-11T18:47:24+00:00"
+    }
+   ]
+  },
+  {
+   "id": "lavoro",
+   "nome": "Università e lavoro",
+   "notizie": [
+    {
+     "titolo": "Barilla, nuove assunzioni e un investimento da 100 milioni per il polo di Foggia: opportunità di lavoro e stage",
+     "titolo_it": "",
+     "riassunto": "La Sapienza porta i suoi laboratori tecnologici nelle scuole per promuovere l'orientamento e ridurre il divario di genere nel tech. Utile per uno studente magistrale per conoscere le iniziative universitarie di outreach e possibili collaborazioni future.",
+     "fonte": "Ti Consiglio",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdExrUlNtekI5TUkzTjRFZHdXUGttS2gweVZzZEpFbmlnT1puM0RCbDFVXzJLcEV1VUE5dGZLU0VPaUR3RmJlSkl4aExGLXhIOWs4N19YQ1M2NVJaMnRkOVZCeXBOQWFSWThuY19FdGNXY0ozRnpjNUlWdkVrWDJ6Tjh1THFkQlRVZkxJbUZR?oc=5",
+     "ora": "2026-12-10T08:30:59+00:00"
+    },
+    {
+     "titolo": "Stage di formazione territoriale: convocazioni per lunedì 14 dicembre 2026",
+     "titolo_it": "",
+     "riassunto": "Capgemini assume oltre 200 ingegneri in Italia su AI e cloud con contratti a tempo indeterminato. Offre opportunità concrete nel settore tecnologico per chi cerca lavoro stabile nel campo dell'intelligenza artificiale.",
+     "fonte": "FIGC",
+     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPaTRMb3BmY3VQQTFBMlRrWFhvTnA5d2xwa3VzTXlsLTF0TTFkNFlzelZ5UEp3MnhBZkw0WHllcTJnaXoxQUVnX1hvUDNIdmE1ZS1CNUtwWG5VUFNVUGxHakRZTFhqcG42MTdWVlF2aGdZSm9kNmR1UlVSaC1iSmxPdXljUTAwR1l1c3BwNnJ6eWFGbTNkTlJ6QkZBS3NuOFJ4eUE2ZkExd2JjOWdTZERHNEhxZUpuMlZqdVdBZUJsdkxnU3JtdDN2OHJrNExDVFhmVl8xVC1ZNFg3U2gxZDhLaWpqN3RiaVB5QTFGal9UeTZPem1SV01ucXR4WHhrY00?oc=5",
+     "ora": "2026-12-11T18:18:36+00:00"
+    },
+    {
+     "titolo": "In Sicilia è pronta la riforma del Corpo Forestale, l'assessore Savarino: \"E ora via a nuove assunzioni\"",
+     "titolo_it": "",
+     "riassunto": "ENEA assume ingegneri, ricercatori e tecnici per la nuova fabbrica vicino Roma, posizioni legate a innovazione e tecnologie avanzate. Rilevante per chi cerca impieghi nel settore high-tech a pochi chilometri dall'università Sapienza.",
+     "fonte": "LO_SPECIALE »",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVTNybTA5M1Z2TjRadTFtVmZ0S0dZcEtBcWVmbElidE1nMWpEaDZxTEgtN0JuZ1I3eGZ6OUJqS2tMRW00RTVaWUZ0NTJYVGpGdklXXzNiWGpjWjBqRFJYc0RaNEpvUjFLcXAxekFvZE1vQ3hxbnEyLXhSVkxhb1BmbW5FTFY0MDNQdDdNUmZKQ0RDX25iOWlBMUZNY1lRN0Q4Nl9kaXg0ZmpYTjdhUXFPdnNfSDF6dTJIRkJlZmxWQl9UaW5NazI3TGdXVlNRTjhaeDRLUHdGejBDY3FCYnc?oc=5",
+     "ora": "2026-12-11T15:18:47+00:00"
+    },
+    {
+     "titolo": "Il futuro della tecnologia è al maschile? La Sapienza porta i laboratori nelle scuole",
+     "titolo_it": "",
+     "riassunto": "Primo collegamento diretto IoT tra satelliti in orbita grazie al contributo di Sapienza nel progetto CORAL. Un traguardo per l'ingegneria spaziale italiana e segnale delle competenze atenee nella progettazione di costellazioni.",
+     "fonte": "HuffPost Italia",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdUFxUUVhT3M5SW1DUlhEdFdNaV9DcFRfX09wVEsyQklxLVJ0TnhtaTAyeEtMN1BzblRSVGZ5Wk1Ba3gzS0xHRmhQbjRKVElyUXhUWGVHOEUyb1NDVnRBTUdxaElvYTlnaFNTdnZoc1llRHR4REtCZGY5LXlLaFhXanN6cWQ5QkF6dVpHZ2xwc3ZYSnNTNWNjYkRDc08wcWN1WkNIcWhIOHFZS0FjM29Yc0k2RzFfOWY3TTFORnRneGJoZDd6MTNrdmI4SmI5dFo0V25HNE1fa0lhd0RZbG00QWFJUUd4dHFaTi1z?oc=5",
+     "ora": "2026-12-11T10:16:00+00:00"
+    },
+    {
+     "titolo": "Capgemini assume in Italia tra AI, cloud e ingegneria: disponibili oltre 200 posti di lavoro a tempo indeterminato",
+     "titolo_it": "",
+     "riassunto": "Leonardo annuncia 300 assunzioni e 160 milioni di investimenti in Campania, segnale di crescita del polo aerospaziale del Sud. Utile per chi cerca stage o lavoro nel settore difesa e aerospace meridionale.",
+     "fonte": "Ti Consiglio",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONTNHNUZZZS10VlBTWmZrT0xwb0haNHZ1OFpUemxZUDN4VFh0b2dWaWlXZmJZVTVwblBoRFNzOWhuQTRvWjM5WmpVZ0loOGJWM1lBWkliazRYS1pmdm5kTlNHaVY4ajBhYXFuOHJ3TVh6aW96NFdBZ19OZE90Uk5VUklIZElhZzFvdXE3eW5iVnRqUDhGZHhMTUVUdS1WcFFWcFY5TWt2QnY?oc=5",
+     "ora": "2026-12-11T09:20:23+00:00"
+    },
+    {
+     "titolo": "ENEA Suprema: assunzioni di ingegneri, ricercatori e tecnici per la nuova fabbrica vicino Roma",
+     "titolo_it": "",
+     "riassunto": "Leonardo ristruttura in una sola divisione per difesa terrestre e navale, coinvolgendo 7 stabilimenti e 4mila dipendenti. Cambiamento strategico che impatta il mercato del lavoro aerospaziale e difesa in Italia.",
+     "fonte": "Ti Consiglio",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUVlNVHE5NjhNcEVHN3NTSkdfem5IZDdKZXBNRlNRMXZlRGhnR3Y1MjFpZ1VlRHhtcVE3Q1pYTG1jRlhNV2ZVMUc1RTJ4SkZKUzdLQXJueFZxZ3BiSWZFd1FEQTVoVlJYa05LYW16dEF5Mk1Hd1NxV01fUERCLVVibnVsejBRSlpGYWN6aXV3U2lpNUQ3bjR0YUIxcVR5QQ?oc=5",
+     "ora": "2026-12-11T08:50:01+00:00"
+    },
+    {
+     "titolo": "Primo collegamento diretto “Internet-of-Things” tra satelliti in orbita: il contributo di Sapienza al progetto CORAL",
+     "titolo_it": "",
+     "riassunto": "L'Aeronautica Militare testa sistemi reali con Cyber Eagle per la resilienza informatica, evidenziando l'importanza della cybersicurezza nei sistemi di volo. Rilevante per chi interesse sicurezza del volo e protezione dei dati aerospaziali.",
+     "fonte": "Sapienza Università di Roma",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWG12MEp6RnhranB4aTd0UmZheGtOM3ZOZVVtcUcwTXBuQTcxeEpBNXJubkdqaktfLTUyXzdVMHB2OS1fWS1TbjllbFNPNUxud2JFOEpGU3VqZmYtc19Oc0U3MUtHY2ZFamNNNzVWak9ZcnFPdFJCeXM1UXNmWkVzNjlpU0JRdEo4T2tsRFVqSV81WjM2VjliMFZWa011X2F1M1Q5SGMtcDlpVjlTbWsyTDhZUlFnRWZKanNVZjF1U29FZ3NWWWc?oc=5",
+     "ora": "2026-12-11T08:38:55+00:00"
+    }
+   ]
+  },
+  {
+   "id": "mondo",
+   "nome": "Attualità",
+   "notizie": [
+    {
+     "titolo": "Violazione dei dati per Ryanair, interessati 500.000 passeggeri",
+     "titolo_it": "",
+     "riassunto": "Una violazione dei dati ha compromesso la piattaforma di pagamenti di Ryanair, esponendo le informazioni di 500.000 passeggeri. È rilevante perché mostra le vulnerabilità informatiche nei sistemi di pagamento delle compagnie aeree, un aspetto critico per la sicurezza e la gestione operativa del settore aerospaziale.",
+     "fonte": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/11/violazione-dei-dati-per-ryanair-interessati-500.000-passeggeri_44ed9eec-edbe-4617-9e73-23b2256dbe79.html",
+     "ora": "2026-12-11T21:55:54+01:00"
+    },
+    {
+     "titolo": "Norvegia, ministro Esteri Eide parla con Lavrov, Oslo lancia allerta su sabotaggi russi",
+     "titolo_it": "",
+     "riassunto": "Il ministro degli Esteri norvegese ha conversato con Lavrov e Oslo ha attivato un’allerta per possibili sabotaggi russi. Questa notizia è importante per chi opera nell’aerospazio perché segnala minacce di sicurezza che potrebbero influire su aeroporti e procedure di volo.",
+     "fonte": "Euronews",
+     "link": "https://it.euronews.com/2026/12/11/norvegia-ministro-esteri-eide-parla-con-lavrov-oslo-lancia-allerta-su-sabotaggi-russi",
+     "ora": "2026-12-11T21:22:04+01:00"
+    }
+   ]
+  }
+ ],
+ "fonti_giu": [
+  "ESA: HTTPError"
+ ]
+}
