@@ -1,0 +1,235 @@
+{
+ "giorno": "2026-12-14",
+ "creato": "2026-12-14T22:44:36+00:00",
+ "in_breve": [],
+ "modello": null,
+ "argomenti": [
+  {
+   "id": "aero",
+   "nome": "Aerospazio",
+   "notizie": [
+    {
+     "titolo": "L’Italia blinda lo spazio ma il mercato crede a un accordo Leonardo-Iceye su Avio",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Milano Finanza",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONjF4ZGFqUzN1a3VmMHJ4dUlaTXZnYnhxeEFIOUpxUkY5M1BiS2pkb0N4Q1BpSE9nZm8tUkJYeGVxUmU1SkIyckhCQjlpUUNxdGF3aDFIRUZSSENkOTdWM3RRZWhsRGZtdnFnVU5NV05xWVlDV3pCSjJmOXVXQkdnQ2pkcEhoYTh6Qm9jSHQ0bno0dDJrN3hhYVMwSXk5b1Rod0kzelhFZV9OTTZtM2RseGZ2Y2U4NWlsaVpPdE90R01RMExSeFZubzNOd1Mwc1E?oc=5",
+     "ora": "2026-12-14T19:00:00+00:00"
+    },
+    {
+     "titolo": "EASA Clears Path for Elixir Return to Flight",
+     "titolo_it": "",
+     "riassunto": "Aircraft grounded following a fatal accident in October can return to service in Europe after undergoing inspections and modifications.",
+     "fonte": "AVweb",
+     "link": "https://avweb.com/aviation-news/easa-clears-path-elixir-return-to-flight/",
+     "ora": "2026-12-14T18:25:22+00:00"
+    },
+    {
+     "titolo": "Avio: Leonardo spenderà 200 milioni per tornare alla quota che aveva un anno fa",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Agenzia Nova",
+     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUmhLc1ExaGlndjBwaVRmRjBGX0lHQkg4bUtmRHpDaDh3U3JfTy11TndPNW84Z2VpdTVBb0J4WnJ6bVlMUkhmbU9TY2t6R0NyMTNFZmdkTUVUSzBvRDNTejh4dHowZzM3clRPWDVUY0dtc2JrazV0SW9qT0JNbjRkYkx4LU9MVms0dzFqOUVaSFNPSWl2SHlxbjdnLVlvOUNDa2VPRmhxMjBMdEk?oc=5",
+     "ora": "2026-12-14T17:22:53+00:00"
+    },
+    {
+     "titolo": "How Much Boeing's 6,300-Airplane Backlog Depends On Wichita, Kansas",
+     "titolo_it": "",
+     "riassunto": "Boeing's ability to clear its backlog depends on a ramp up of high-quality Wichita-built fuselages, with engines a more critical bottleneck.",
+     "fonte": "Simple Flying",
+     "link": "https://simpleflying.com/how-much-boeings-6300-airplane-backlog-depends-on-wichita-kansas/",
+     "ora": "2026-12-14T22:00:19+00:00"
+    },
+    {
+     "titolo": "NASA Invites Media to Boeing’s Starliner Launch",
+     "titolo_it": "",
+     "riassunto": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called Starliner-1. The mission will evaluate the system’s technical…",
+     "fonte": "NASA",
+     "link": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+     "ora": "2026-12-14T21:57:22+00:00"
+    },
+    {
+     "titolo": "Archer, Korean Air Set Sights on Autonomous Flight",
+     "titolo_it": "",
+     "riassunto": "The agreement follows Archer’s acquisition of three Boeing subsidiaries earlier this month.",
+     "fonte": "AVweb",
+     "link": "https://avweb.com/aviation-news/archer-korean-air-autonomous-flight-deal/",
+     "ora": "2026-12-14T21:25:30+00:00"
+    },
+    {
+     "titolo": "Somali Airlines flies again after 35 years",
+     "titolo_it": "",
+     "riassunto": "Somali Airlines flew 164 passengers from Mogadishu to Nairobi in an Airbus A320 on December 13, 2026, its…",
+     "fonte": "AeroTime",
+     "link": "https://www.aerotime.aero/articles/somali-airlines-first-flight-35-years-nairobi",
+     "ora": "2026-12-14T21:14:35+00:00"
+    },
+    {
+     "titolo": "Delta Air Lines Expands Its Rare 44-Seat First Class Airbus A321neo To Detroit",
+     "titolo_it": "",
+     "riassunto": "Delta is expanding its unusual premium-heavy Airbus A321neo network following the commercial success of its enlarged first class cabin.",
+     "fonte": "Simple Flying",
+     "link": "https://simpleflying.com/delta-air-lines-expands-rare-44-seat-first-class-airbus-a321neo-detroit/",
+     "ora": "2026-12-14T21:04:23+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "nome": "AI e tecnologia",
+   "notizie": [
+    {
+     "titolo": "Google riprogetta il suo agente Gemini per competere con Meta e OpenAI",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "MarketScreener Italia",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZmRJdUltbHU0YUpIWUxOVVg3ejFLMDIwRzFtT0dBLS1NX2xjWHZ5bDJtclBPQ1VNYTRXZlBIRGV3SUNsYUpsUmNyMkdhbUgycVJ6RG90aVlXNjd1WVBTM0lyTXJyekZaUDVZemVuSy00bFBOaEFkOXpzcWl1OXc5RGFvQy1ZOXYwaFYtMDhTTzVjMFowd3lPamZMMDlRNzU5SURvT2tmNDlqcEtLYkM1SkROLTdzWG1LWmhnTVhWT1FLM1E?oc=5",
+     "ora": "2026-12-14T17:20:50+00:00"
+    },
+    {
+     "titolo": "Anthropic lancia Auto, l’instradatore di modelli in versione beta per Claude Enterprise",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Unite.AI",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNR2NZNGZXZXludWZmQVJvUGVuVnR4Q25JT0lFZnI3R2VEZVJpNkF3R0x2UXg2MHlsR3p1Qm9sNmRTbUxaYmp3eV96cVFSMW5mQ3hKbGVPSUxUeVloZ09qMGxKTVFLZnBHVmxNUEdlU1JmSXRldEU0dW1pTS1zRGJoUzE3TnNWR1dmMmpfV2VLVWFUNHdXYWc?oc=5",
+     "ora": "2026-12-14T17:24:05+00:00"
+    },
+    {
+     "titolo": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+     "titolo_it": "",
+     "riassunto": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […]",
+     "fonte": "The Verge",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+     "ora": "2026-12-14T14:00:00-05:00"
+    },
+    {
+     "titolo": "Gemini Agent",
+     "titolo_it": "",
+     "riassunto": "Article URL: https://gemini.google/overview/agent/ Comments URL: https://news.ycombinator.com/item?id=50893169 Points: 322 # Comments: 173",
+     "fonte": "Hacker News",
+     "link": "https://gemini.google/overview/agent/",
+     "ora": "2026-12-14T17:12:31+00:00"
+    },
+    {
+     "titolo": "Gemini AI is getting a Muse-like agentic makeover",
+     "titolo_it": "",
+     "riassunto": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the impressive Gemini Spark earlier this year, that was initially gated behind Google's AI Ultra plan, and […]",
+     "fonte": "The Verge",
+     "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+     "ora": "2026-12-14T12:00:00-05:00"
+    },
+    {
+     "titolo": "Skydive",
+     "titolo_it": "",
+     "riassunto": "Article URL: https://openai.com/index/meet-skydive/ Comments URL: https://news.ycombinator.com/item?id=50895017 Points: 761 # Comments: 727",
+     "fonte": "Hacker News",
+     "link": "https://openai.com/index/meet-skydive/",
+     "ora": "2026-12-14T19:02:44+00:00"
+    },
+    {
+     "titolo": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+     "titolo_it": "",
+     "riassunto": "It's only been generally available for about 48 hours, but it's quickly becoming apparent that one of the most impressive capabilities of OpenAI's new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling. I'll share some of my own experiments and dig into how it achieved these results. 2D animated AI…",
+     "fonte": "Simon Willison",
+     "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+     "ora": "2026-12-13T22:16:51+00:00"
+    }
+   ]
+  },
+  {
+   "id": "lavoro",
+   "nome": "Università e lavoro",
+   "notizie": [
+    {
+     "titolo": "Barilla, nuove assunzioni e un investimento da 100 milioni per il polo di Foggia: opportunità di lavoro e stage",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Ti Consiglio",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdExrUlNtekI5TUkzTjRFZHdXUGttS2gweVZzZEpFbmlnT1puM0RCbDFVXzJLcEV1VUE5dGZLU0VPaUR3RmJlSkl4aExGLXhIOWs4N19YQ1M2NVJaMnRkOVZCeXBOQWFSWThuY19FdGNXY0ozRnpjNUlWdkVrWDJ6Tjh1THFkQlRVZkxJbUZR?oc=5",
+     "ora": "2026-12-10T08:30:59+00:00"
+    },
+    {
+     "titolo": "Come funziona la rappresentanza studentesca alla Sapienza: organi, seggi e poteri",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "UniversiNet Magazine",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOa0hFQnNEaGJfT1djY1oyM0UxV0x6NlIzLXdPcGFDLUY5VXpWN2JCTXV2RnB5OTZvbjNFZ1NHWlU5dFgxVnpoSk9WVnZxbFR0OHNxWnNRakgzS3g1dmhoM0VDQnBlX3dJejZxa19oNUw3U1dPVGlVQmVueW1YaVppNE9yRnA3RTN3MHVTdUlfak9WNjdH?oc=5",
+     "ora": "2026-12-14T21:12:14+00:00"
+    },
+    {
+     "titolo": "Stage di formazione territoriale: convocazioni per lunedì 14 dicembre 2026",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "FIGC",
+     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPaTRMb3BmY3VQQTFBMlRrWFhvTnA5d2xwa3VzTXlsLTF0TTFkNFlzelZ5UEp3MnhBZkw0WHllcTJnaXoxQUVnX1hvUDNIdmE1ZS1CNUtwWG5VUFNVUGxHakRZTFhqcG42MTdWVlF2aGdZSm9kNmR1UlVSaC1iSmxPdXljUTAwR1l1c3BwNnJ6eWFGbTNkTlJ6QkZBS3NuOFJ4eUE2ZkExd2JjOWdTZERHNEhxZUpuMlZqdVdBZUJsdkxnU3JtdDN2OHJrNExDVFhmVl8xVC1ZNFg3U2gxZDhLaWpqN3RiaVB5QTFGal9UeTZPem1SV01ucXR4WHhrY00?oc=5",
+     "ora": "2026-12-14T14:01:33+00:00"
+    },
+    {
+     "titolo": "SPQR Team della Sapienza vince il premio Sport e cultura di Asi",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Sapienza Università di Roma",
+     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORnh5VGx2Y21LdWdnYm9ydmlielVCZHhUWHBHTW9Mbi1WeEhocjUtRDBIbmE3RVY4cVJwMGpJdVV3ZEJvM2pKbThxeV9pLXVIWVlpV2xRNGJ3RWFvb1JGMXJWelpVSTFIT1pVWVUxZWJjQzZhQkpGVmIzRXp3cDVkMEJPWXpKZUp5SUxJWXFjYkJFbF9CR2dHajhwZzdHUVU?oc=5",
+     "ora": "2026-12-14T09:18:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "mondo",
+   "nome": "Attualità",
+   "notizie": [
+    {
+     "titolo": "Teenager pleads not guilty to murder of chef in New York subway attack",
+     "titolo_it": "",
+     "riassunto": "Naizaya Gaddist will be tried as an adult in a criminal court, while the other two suspects, aged 13 and 15, will face the charges in a family court for the fatal attack.",
+     "fonte": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss",
+     "ora": "2026-12-14T22:25:15+00:00"
+    },
+    {
+     "titolo": "Morocco appoints first ambassador to Israel after Eisenkot becomes PM",
+     "titolo_it": "",
+     "riassunto": "King Mohammed VI expresses hope that the new Israeli PM, who has Moroccan Jewish roots, would mend ties with the Arab world.",
+     "fonte": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/c820q7g14q55o?at_medium=RSS&at_campaign=rss",
+     "ora": "2026-12-14T22:17:46+00:00"
+    },
+    {
+     "titolo": "Serie A: la Juventus cade di nuovo, impresa del Monza e lo Stadium fischia",
+     "titolo_it": "",
+     "riassunto": "I bianconeri si fanno rimontare da 1-0 a 1-2. L'Atalanta di Sarri non si ferma più, 3-0 al Genoa",
+     "fonte": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/14/serie-a-la-juventus-cade-di-nuovo-impresa-del-monza-e-lo-stadium-fischia_9ca52bd4-cb5c-421c-8149-b3cf0bdcd550.html",
+     "ora": "2026-12-14T23:04:06+01:00"
+    },
+    {
+     "titolo": "Conte e Schlein non rompono, ma ancora manca l'intesa",
+     "titolo_it": "",
+     "riassunto": "C'è volontà di andare avanti insieme .\"Difesa, protezione\", le parole scartate su Kiev",
+     "fonte": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/14/conte-e-schlein-non-rompono-ma-ancora-manca-lintesa_dd46973d-0644-4d0d-947a-0818fad54596.html",
+     "ora": "2026-12-14T22:41:12+01:00"
+    },
+    {
+     "titolo": "Putin attacca le sanzioni e riscrive la guerra, Meloni: \"Ora faccia la pace\"",
+     "titolo_it": "",
+     "riassunto": "Al G20 di Miami Putin difende la guerra in Ucraina e accusa le sanzioni occidentali di danneggiare l'Europa. Meloni, Macron e Merz chiedono a Mosca di fermare le ostilità",
+     "fonte": "Euronews",
+     "link": "https://it.euronews.com/2026/12/14/putin-attacca-le-sanzioni-e-riscrive-la-guerra-meloni-ora-faccia-la-pace",
+     "ora": "2026-12-14T22:02:47+01:00"
+    },
+    {
+     "titolo": "Auto, l'Ue stringe sul Made in Europe: il 75% dei componenti dovrà essere europeo",
+     "titolo_it": "",
+     "riassunto": "L'Ue avanza con il piano Made in Europe: componenti auto prodotti in Europa, più vincoli agli investimenti cinesi e accesso selettivo agli appalti pubblici",
+     "fonte": "Euronews",
+     "link": "https://it.euronews.com/2026/12/14/auto-lue-stringe-sul-made-in-europe-il-75-dei-componenti-dovra-essere-europeo",
+     "ora": "2026-12-14T21:38:36+01:00"
+    }
+   ]
+  }
+ ],
+ "fonti_giu": [
+  "ESA: HTTPError"
+ ]
+}
