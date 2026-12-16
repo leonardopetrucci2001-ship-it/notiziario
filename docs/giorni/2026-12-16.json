@@ -1,0 +1,232 @@
+{
+ "giorno": "2026-12-16",
+ "creato": "2026-12-16T01:14:53+00:00",
+ "in_breve": [
+  "La Sapienza ha realizzato il primo collegamento IoT diretto tra satelliti in orbita per il progetto CORAL.",
+  "Anthropic ha smantellato una rete che usava Claude per reclutare personale per l’esercito russo.",
+  "Leonardo assumerà 300 persone in Campania con 160 milioni di investimenti per il futuro aerospaziale del Sud."
+ ],
+ "modello": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free, nvidia/nemotron-3.5-lightning:free, nvidia/nemotron-3.5-super-vl:free, recursive/flint-v1.1:free",
+ "argomenti": [
+  {
+   "id": "aero",
+   "nome": "Aerospazio",
+   "notizie": [
+    {
+     "titolo": "First of Europe's major air traffic control system manufacturers approved under the new EU ATM/ANS equipment framework",
+     "titolo_it": "Prima azienda europea di grandi produttori di sistemi ATM/ANS approvata secondo il nuovo quadro UE per attrezzature ATM/ANS",
+     "riassunto": "EASA ha approvato Indra come organizzazione di progettazione e produzione per sistemi ATM/ANS, ampliando la presenza europea nella gestione del traffico aereo e migliorando la sicurezza e l'efficienza dei cieli europei.",
+     "fonte": "EASA",
+     "link": "https://www.easa.europa.eu/newsroom-and-events/press-releases/first-europes-major-air-traffic-control-system-manufacturers-approved-under-new-eu-atmans-equipment",
+     "ora": "2026-12-15T00:00:00+02:00"
+    },
+    {
+     "titolo": "Iceye-Avio, accordo con ruolo più forte di Leonardo favorirà autonomia spaziale Europa - Urso",
+     "titolo_it": "",
+     "riassunto": "Leonardo rafforza il ruolo nell'accordo Iceye-Avio, favorendo una maggiore autonomia spaziale europea grazie a tecnologie satellitari SAR.",
+     "fonte": "MarketScreener Italia",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUXMzektKVjY0cTZKYXpqcVJZRWlkVUpRQTk4NE84U1VVUmVCdVZCcEhPck1xQzB5X09iMGx2VlB3YVRfTUk1emY0Y1lzNkNvdjRRZ0lkRnpsNjVxbkNWVDBFYkhGbHc1Zzdtd3UtZFZ0Mk9ZVlo5S253VUFaSm9FeUN6dnl0STU0ZE5aNzhlaDdpWDlZa05rM0c4MzBWODcwSTFwcjM0X2JPbzRaN21tMVBXc181dGVlS0NmUmFGemFIcHlYdlNnSDFtUlpoUy00akgzTkItT3gyUTBPanc?oc=5",
+     "ora": "2026-12-15T12:57:53+00:00"
+    },
+    {
+     "titolo": "Southwest Takes Delivery Of First Boeing 737 MAX 7 After 7-Year Wait",
+     "titolo_it": "Airbus potenzia impianto US A350 del 50% per arrivare a 12 aeromobili al mese con oltre 200 M$ di investimento",
+     "riassunto": "Airbus sta investendo oltre 200 milioni di dollari per ampliare l'impianto statunitense di produzione dell'A350, portando la produzione mensile a 12 aeromobili e creando posti di lavoro, un segnale di crescita per l'industria aerospaziale.",
+     "fonte": "Simple Flying",
+     "link": "https://simpleflying.com/southwest-delivery-1st-boeing-737-max-7-7-year-wait/",
+     "ora": "2026-12-16T00:16:14+00:00"
+    },
+    {
+     "titolo": "Airbus To Grow US A350 Plant 50% To 12 Aircraft Monthly With $200M+ Investment",
+     "titolo_it": "El Al Boeing 787 urta a JFK un jet Delta Connection, feriti tre",
+     "riassunto": "Un incidente a JFK ha visto un Boeing 787 di El Al collidere con un jet regionale Delta Connection, causando ferite minori a tre persone, e sottolinea l'importanza della sicurezza e dei fattori umani nei voli commerciali.",
+     "fonte": "Simple Flying",
+     "link": "https://simpleflying.com/airbus-growus-a350-plant-50pc-12-aircraft-monthly-200m-investment/",
+     "ora": "2026-12-15T22:41:33+00:00"
+    },
+    {
+     "titolo": "Southwest Airlines Confirms World's 1st Boeing 737 MAX 7 Flights: Launch Date & Map",
+     "titolo_it": "Matera sede della Conferenza ESA 2028, il Cluster Lucano dell’Aerospazio: «Premiata l’eccellenza del territorio",
+     "riassunto": "La Conferenza ESA 2028 si terrà a Matera, dove il Cluster Lucano dell’Aerospazio sarà premiato per l’eccellenza del territorio, offrendo opportunità di networking e visibilità per professionisti e studenti del settore.",
+     "fonte": "Simple Flying",
+     "link": "https://simpleflying.com/southwest-launches-worlds-1st-boeing-737-max-7-flights/",
+     "ora": "2026-12-15T20:35:27+00:00"
+    },
+    {
+     "titolo": "Mearelli \"Enac in prima fila per garantire a tutti diritto a mobilità\"",
+     "titolo_it": "Dalla crisi dell’auto al boom di aerospazio e difesa: Marsiaj racconta i progetti di Confindustria per accompagnare le aziende di automotive e meccanica in questa trasformazione che può valere diversi miliardi di pil in…",
+     "riassunto": "Confindustria sta promuovendo progetti che guidano le aziende automotive e meccaniche verso l’aerospazio e la difesa, un’opportunità di trasformazione che potrebbe generare miliardi di euro di valore aggiunto e nuovi impieghi.",
+     "fonte": "Il Sole 24 ORE",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR01tRDJYajhpYkZYd29Xdk56M24wR01OZkEybGhhbk9qWUVyWkJ4a2VYWFFwc3MyMDRPWEFtS1B5cThrcEtLUmJqdGRfZnpOQzhPdnh0V192SmNtVFFmeDl3TV90andBNHBfX2JsMjlxcDU0Y1R4M0pYc1Z4cm5JWUQzVmhLSTdPSVFfVTBmTGprQ3ZwUEE3bGdXQ29VRE80d3g0RGVPSWtrX2VxbzZxUmV5U0I?oc=5",
+     "ora": "2026-12-15T16:19:15+00:00"
+    },
+    {
+     "titolo": "Leonardo punta al 29,9% di Avio, Mariani: \"A noi interessa rimanere\". Trattativa per acquisire una Pmi dei piccoli droni",
+     "titolo_it": "",
+     "riassunto": "Leonardo punta a detenere il 29,9% di Avio e a comprare una piccola azienda specializzata in droni, dimostrando l’interesse a consolidare la propria presenza nel mercato dei sistemi aerospaziali e dei droni.",
+     "fonte": "FIRSTonline",
+     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNV2lOVGw0bFRJbXRqdFlvOE9DdUs4alpJQ1c2MEpvY09zSHE1SENRX2ZVUHg3TXpsZ0s3ZzdGcUNiOUxkVnBuNW5kTU5ubFZDVDcySkhBZlRXNXRlWWZIUUhDN3pYZ0RUNHhSaGI4Nk1oTnNnTkdJNVN0VXZ0bjhwN0o4NEkyVjVCa2hoQlBxTXh3MzVycXNfMnJUWklfQmt0d2F0SG1qb1NCTldrc2UwWjUwVEVWZG5PbXZVOEY2Y2dFOXhUc2pzcWF2dHlRV0VMRkg0LWV6MWl0RFU?oc=5",
+     "ora": "2026-12-15T15:51:29+00:00"
+    },
+    {
+     "titolo": "Avio, il governo avvia l'esame con il Golden Power: Leonardo punta a un ruolo stabile nell'azionariato",
+     "titolo_it": "",
+     "riassunto": "Il governo ha avviato l’esame del Golden Power su Avio, mentre Leonardo punta a mantenere un ruolo stabile nel capitale, una mossa che influisce sulla stabilità occupazionale e sulle prospettive di carriera nel settore aerospaziale italiano.",
+     "fonte": "Traderlink",
+     "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNREZKQ2FEWmZ2SXVzVW5IOU0tMGFEX2p0VE1DZFlnUFZ3NEhwdEZXZnc4aW5raXhzQVlXNmRMQ3pMOE8yeWlUZTNFRUFiRWF2WmNjVncwcF9VZTRaaWdTTEptYTgtRy1BY0Q3RFptY3p1alQ2TkxxcE92N2liYmdub0hFTDVRMDBvcjVQb0Z0aVh6RlFQb2JlMXRBUDJlV05NVFliaExvb1VkbWd4N19BbHUyejlWNkZ6VkJ1SWFubGszT2JvSUprRjN2RTRMWjNyNWFVUVUydjlOeU1nVWFfVko1bVhuNG1hei0zMDFyRnpEd3NUemVGVVV3?oc=5",
+     "ora": "2026-12-15T14:30:28+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "nome": "AI e tecnologia",
+   "notizie": [
+    {
+     "titolo": "Anthropic smantella una rete che usava Claude per reclutare personale per l’esercito russo",
+     "titolo_it": "",
+     "riassunto": "Anthropic smantella una rete che usava Claude per reclutare personale per l’esercito russo. La notizia riguarda l’uso di modelli AI per scopi di reclutamento militare e la sicurezza.",
+     "fonte": "Unite.AI",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOME9QTVRtblphWXV3NDluQWNWbGxGczJSUjl3NHRCRE5hWERYNXFGMktGb050d01fdVdSUTBNYmhRcnotcERJUXItRldVUW1iSnUtbTFXOW1MVDJ4cEpEdGlOZUN1VnNkdlhiSmNPVGdNQWoxM09UVExaWG1fVHVvUVVIdzh2OFJ3SXBscWYzOFdWdnB1N241LWRmNE5iZw?oc=5",
+     "ora": "2026-12-15T17:29:03+00:00"
+    },
+    {
+     "titolo": "Anthropic avverte: l'IA impara in fretta e può sfuggire di mano",
+     "titolo_it": "",
+     "riassunto": "Anthropic avverte che l’IA impara in fretta e può sfuggire di mano. È un avviso sulla sicurezza e sul controllo dei modelli avanzati.",
+     "fonte": "La Nuova Bussola Quotidiana",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYl93MTFuMWtLN0VZSjVqS056YlEwVVVFSUF0SU14bDd6VWQwZUlrcHhDbEc5U0VtUHhVcTJqM0JraGFDZTJCR2Vocy00MXJBR0RCaExZY05hWFFmU3k2TlVKMlNBQ2tSc2lKcFdkaF9FckV3QVZVcHFuZU4wblN2WmtXLURJN3o5QW15SFNB?oc=5",
+     "ora": "2026-12-15T23:04:32+00:00"
+    },
+    {
+     "titolo": "Anthropic, l’indice su Claude diventa mensile: che cosa misura davvero",
+     "titolo_it": "",
+     "riassunto": "L’indice su Claude diventa mensile e misura cosa fa realmente il modello. Serve per capire l’impatto e le prestazioni dei modelli Claude.",
+     "fonte": "DiariodelWeb.it",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeUI2ZXkwNWtfQU1yYnRmcThxdk1ERExaNEJGZERMMEZITi02dnBvSTVOY0hMMFEtNjhtSFFRd1djbFdwUTRWbC1aSF83OFFFcC1nU2xvM0VJbmxNb0s5c0dBTjhEeUw3RXZIZGM3NFhCaXRnb1lZSWpsZzR3UHZOd0pmYTlMNjBLdzJJQk05S1BBSHROc3VCVUpCLUFweWRvd2k1LUdLYVNIUQ?oc=5",
+     "ora": "2026-12-15T22:41:15+00:00"
+    },
+    {
+     "titolo": "Il capo di Anthropic ammette: \"Non sappiamo bene cosa accada dentro i nostri modelli\"",
+     "titolo_it": "",
+     "riassunto": "Il capo di Anthropic ammette che non sa bene cosa accade dentro i modelli. È un segnale sulla ricerca di interpretabilità e controllo dei modelli.",
+     "fonte": "SM Servicematica",
+     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV3g0d0JtcFYtZDF4UW5iZkgtMlY1Nks5YXdRMnhxMVNkOFhBYjhsSnBWNnpVUDRiQ2FYZklLaGFHNWlCMG9Ta1o1cnI1WFlDWGQzZC16VFJWU2MtUnZZenJTT0N3SjE2bGpPMmZNMmhZVURrQ1ZqbW00b21sWnhpeE9DeDhaaHRQYXB6UjVzTHBYOTZJYkxzX1BHSmtPTkMzd25SQ2RZYnZ0MlpLenc?oc=5",
+     "ora": "2026-12-15T14:49:48+00:00"
+    },
+    {
+     "titolo": "Anthropic rende Salesforce in Claude generalmente disponibile",
+     "titolo_it": "",
+     "riassunto": "Anthropic rende Salesforce in Claude generalmente disponibile. Mostra come i modelli Claude vengono distribuiti in applicazioni aziendali.",
+     "fonte": "Unite.AI",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQc3MyR2VSYVJBeEE2cndaWjlmSE9EYTV6aU1zbFlaUTFhRUJOUnRCMUtMLWtmdlpBZ1haQ0RKSEdjZHdQOFlTWmlNelZJcnJSSDZDQWhoTWlNX2d0QU4waTliNThTeHI4N0tHMkxQS1B6YXU5Vlg0em1ValdqT0dDanJFQmNVMzFEcEx0QUNBTQ?oc=5",
+     "ora": "2026-12-15T18:28:03+00:00"
+    },
+    {
+     "titolo": "Kyndryl lancia un servizio di sicurezza potenziato dall'intelligenza artificiale basato su Claude Mythos di Anthropic",
+     "titolo_it": "",
+     "riassunto": "Kyndryl lancia un servizio di sicurezza potenziato dall’intelligenza artificiale basato su Claude Mythos di Anthropic. Collega AI e sicurezza informatica, utile per chi lavora in ambito tecnico.",
+     "fonte": "MarketScreener Italia",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVWFZZy1xSXZXNkNfUlJoZ1U5bEM0QW4yaXVBWE8wQmlsQ3hBOE84TjhMY1R2WWVjSGxSZTByNmlPN25lUHNyektUdWFvRXROWXhNX0tQSU5kbVk3cGI0YW1xNVRKWDdSZUtYdWRSSW8xYjJWWGZzc05HT2RiTkRSOHktVVdVNkRjb2JaQ3ZGYW1lTVkwYWRyd21XNjNGaENTR1MzT2hlaXNZOURVM0hBSThBem52ZGdVU0tCeGJzc05tMnVxS3JxSVJLRzVIcEVQWjROTTNwSkhyUmdkRGxxQlF1UmxUc2UtcHJr?oc=5",
+     "ora": "2026-12-15T14:56:20+00:00"
+    },
+    {
+     "titolo": "Google ridisegna Gemini Agent e sfida Meta e OpenAI nella corsa agli assistenti AI",
+     "titolo_it": "",
+     "riassunto": "Google ridisegna Gemini Agent e sfida Meta e OpenAI nella corsa agli assistenti AI. Mostra la competizione tra i principali player nell’area degli agenti AI.",
+     "fonte": "Youmark",
+     "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPd1hHc3JIV1k3b0JhalM0T2ViT2pfbGlXVE9WVWFVR012dGpvM3BTQTd3SUJ0M2liM1UtZ2NOMm52XzI1bWZYa0pXU0FpeEpPQVE4a1VxcUQwSVpvN2pRUmh5eVpBSDQ3ZmU1bGE3SndBalAwUEhEWUR6eGo5N0V2N2RCUXh5V0xMbmpQTW5ndVlwZWs2YlU0VnphOGJESUNVQTUtbQ?oc=5",
+     "ora": "2026-12-15T16:44:55+00:00"
+    },
+    {
+     "titolo": "DeepSeek V4.1 Flash sfida OpenAI e Anthropic: arrivano gli agenti AI open weight che controllano il computer",
+     "titolo_it": "",
+     "riassunto": "DeepSeek V4.1 Flash sfida OpenAI e Anthropic arrivando con agenti AI open weight che controllano il computer. Espone l’uso di modelli open source per agenti autonomi.",
+     "fonte": "Red Hot Cyber",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbjFKVE1XRzVWZmt4OTVJSENUYTZlZXh0LUxDYmpBSFc2RjVlZWJwSHg2OHVhSnRLVWlvVlFjMWU3S3IycmdXRnFMLVZFeHB6ZE1jTzdERzRWaTNFZHF0UXZoeWVnRm1Fak11anRoa0JEdVNFclZxRy1Vb2hqZkJtalJOTUJEbjBVQ29UVkNobFpBcGFDVHVEY3RzR2RMRDNWOFhYVGxXVkQ2QUMzWHRySm9nWHAyX1hJSWFGRW0yd1ZyMXY1TGFPa3VmY3dwV2RyVUtMSVVzYW8?oc=5",
+     "ora": "2026-12-15T16:20:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "lavoro",
+   "nome": "Università e lavoro",
+   "notizie": [
+    {
+     "titolo": "Primo collegamento diretto “Internet-of-Things” tra satelliti in orbita: il contributo di Sapienza al progetto CORAL",
+     "titolo_it": "",
+     "riassunto": "Sapienza ha partecipato al primo collegamento diretto IoT tra satelliti in orbita nel progetto CORAL. Conta perché conferma il ruolo dell'ateneo nelle tecnologie spaziali e offre spunti per tesi e stage.",
+     "fonte": "Sapienza Università di Roma",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWG12MEp6RnhranB4aTd0UmZheGtOM3ZOZVVtcUcwTXBuQTcxeEpBNXJubkdqaktfLTUyXzdVMHB2OS1fWS1TbjllbFNPNUxud2JFOEpGU3VqZmYtc19Oc0U3MUtHY2ZFamNNNzVWak9ZcnFPdFJCeXM1UXNmWkVzNjlpU0JRdEo4T2tsRFVqSV81WjM2VjliMFZWa011X2F1M1Q5SGMtcDlpVjlTbWsyTDhZUlFnRWZKanNVZjF1U29FZ3NWWWc?oc=5",
+     "ora": "2026-12-11T08:38:55+00:00"
+    },
+    {
+     "titolo": "Missione BepiColombo: anche Sapienza in orbita attorno a Mercurio",
+     "titolo_it": "",
+     "riassunto": "Sapienza è coinvolta nella missione BepiColombo in orbita attorno a Mercurio. Conta perché è un esempio concreto di partecipazione universitaria all'esplorazione dello spazio profondo.",
+     "fonte": "Sapienza Università di Roma",
+     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWTBMUjkxMHBEaENDd1dQUW9NbXRIU0xlQnpmWHQ3NGpiQ3BHOWF5Nlk1OHZGa3gyVFBQSUJCck9HZG56MWRRVURmMi1ZZF90ekxlUnRTbW94Q01oUnJmRi1vVklEZXNOTmplcG5EMHA0bzl2UjJ5eE1PS3kyTkV2Y3d2eklIazBPZHFDNFA2M3p2UEphZFEyRWJn?oc=5",
+     "ora": "2026-12-11T08:00:00+00:00"
+    },
+    {
+     "titolo": "L’altamurano Francesco Farella premiato alla Sapienza di Roma per il suo progetto di aereo supersonico",
+     "titolo_it": "",
+     "riassunto": "Uno studente è stato premiato alla Sapienza per un progetto di aereo supersonico. Conta perché lega l'ateneo all'innovazione aeronautica e può essere un modello per progetti simili.",
+     "fonte": "AltamuraLive.it",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcUhKd2k1ZzBPei0zQlY4Z1owM1psR2ZpUng3Y3doR0thX2dUTHNocDY3S1RhUU0wMmpveGJzT0gyajBpSlBBS29VTmh5SGVXTjJadXQ0cW5uakRzT1lpTW16cXdDeFRJNXNoZW1MWmx2c3duenBUeG54UFRBbG9yOEpNcnI3Z2NIdER3THpBQ2NpZmVEOEpZanVKWENWQkdhQmdLd1o2NGlPaVZYdWN4UTZ3ZHNuRllfVGU0ZnNQNnV1Z3pNNWVVa2NZeWxxRF8tcFFj?oc=5",
+     "ora": "2026-12-15T10:18:43+00:00"
+    },
+    {
+     "titolo": "Macrì (Leonardo): \"\"Al Sud futuro estremamente positivo, in Campania 160 milioni e 300 assunzioni",
+     "titolo_it": "",
+     "riassunto": "Leonardo investe 160 milioni e prevede 300 assunzioni in Campania. Conta perché è una delle principali aziende aerospaziali italiane e offre posti di lavoro per ingegneri.",
+     "fonte": "eg news",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjVpTDZsQTlhQ2ExT3daY3B2N1dUazdkRVZzakJ5M2l0WFVReGhRdjljZnNaWlFublhOb01yZGJpbjNFVUk1eHVpQmI2LU9VQ3BuX0RCTkh5bmZiNFlib183WUdJb21hWml0UmZWbTJ4czM3RVhpa1h1YURTdmV1MGdxLU9tbExEaEJyM3pLVExJTWtCSjR2ZVBPR1ItaWxpZHNveExfVy1GUGtsbFdEYlhMcnI?oc=5",
+     "ora": "2026-12-10T08:00:15+00:00"
+    },
+    {
+     "titolo": "Capgemini assume in Italia tra AI, cloud e ingegneria: disponibili oltre 200 posti di lavoro a tempo indeterminato",
+     "titolo_it": "",
+     "riassunto": "Capgemini assume oltre 200 persone in Italia tra intelligenza artificiale, cloud e ingegneria. Conta perché combina ingegneria e AI, competenze utili anche nel settore aerospaziale.",
+     "fonte": "Ti Consiglio",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONTNHNUZZZS10VlBTWmZrT0xwb0haNHZ1OFpUemxZUDN4VFh0b2dWaWlXZmJZVTVwblBoRFNzOWhuQTRvWjM5WmpVZ0loOGJWM1lBWkliazRYS1pmdm5kTlNHaVY4ajBhYXFuOHJ3TVh6aW96NFdBZ19OZE90Uk5VUklIZElhZzFvdXE3eW5iVnRqUDhGZHhMTUVUdS1WcFFWcFY5TWt2QnY?oc=5",
+     "ora": "2026-12-11T09:20:23+00:00"
+    },
+    {
+     "titolo": "Top 500, «La rivoluzione Ia ridisegna la mappa delle competenze»",
+     "titolo_it": "",
+     "riassunto": "L'intelligenza artificiale sta ridisegnando le competenze richieste dal mercato del lavoro. Conta perché aiuta a capire quali abilità sviluppare per trovare impiego nel settore tecnologico.",
+     "fonte": "Il Mattino",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOV1Z4VGdhVTc2X3ByWkRFdE02UEFyd3BfcjhreUhVTTlxV0laU242UVJrU1BMYVQ4R0tacXVNeVNaMmRLUkhPakpwRFFmTHhheGRqZUJYTWpfT3hjRTFYTjZtcEF6RDhZdWFLWjM0c05yc2NxMDZ5RUZfaVFycXE5b3B0MmJyUmVkRF9uNE5VUnVKT0xCbHo5MGczUHA5X0hiejZfY0VsMDJkX3M1ZnJMZdIBtgFBVV95cUxPeG4xdVAyNGZSX3RPakJlXzBBbmNlejhfMDR3VlNzd0pNYXl6bDNWd1E3X19mNTRXYk5rSkdJR2JlSllmdDE3MUpEUlRySE9vRlJEeW9yTVRRRFRCMjB1cW9CMDl0NTFrdmFnTVdrbWNucVB5c2tpU2NiTXYzV0U0NGN0RG9vcXdSTllmTVVZemx6ZXAzeTk1Q09SczJibU5FcVdsQUJfMVEtZzRVeGVfM1RLeUEzZw?oc=5",
+     "ora": "2026-12-15T22:48:02+00:00"
+    }
+   ]
+  },
+  {
+   "id": "mondo",
+   "nome": "Attualità",
+   "notizie": [
+    {
+     "titolo": "Trump scarica Zelensky: 'Non vuole l'accordo, deve dimettersi'",
+     "titolo_it": "",
+     "riassunto": "Meloni al G20 di Miami attacca Putin sui bombardamenti in Ucraina, conferma gli aiuti a Kiev e annuncia una moratoria sull'intelligenza artificiale nei settori delicati. La notizia è rilevante per l'interesse dello studente sull'IA e sui suoi applicazioni in campi sensibili.",
+     "fonte": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/16/trump-scarica-zelensky-non-vuole-laccordo-deve-dimettersi-_e4938f85-80bc-4843-9f91-d9fda72e50ca.html",
+     "ora": "2026-12-16T02:02:48+01:00"
+    },
+    {
+     "titolo": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
+     "titolo_it": "",
+     "riassunto": "Nvidia perde oltre il 3% a Wall Street e la capitalizzazione si dimezza dai massimi storici, cancellando circa 2.900 miliardi. L'azienda di Jensen Huang è centrale nello sviluppo dei modelli AI, rendendo la notizia utile per chi segue l'evoluzione dei modelli linguistici.",
+     "fonte": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss",
+     "ora": "2026-12-16T00:25:42+00:00"
+    }
+   ]
+  }
+ ],
+ "fonti_giu": [
+  "ESA: HTTPError",
+  "NASA: HTTPError"
+ ]
+}
