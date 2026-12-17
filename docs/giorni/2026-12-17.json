@@ -1,0 +1,231 @@
+{
+ "giorno": "2026-12-17",
+ "creato": "2026-12-17T11:42:34+00:00",
+ "in_breve": [
+  "Avio valuta un Golden Power sull’offerta di Iceye e CONSOB sospende i termini dell’OPA, indicando dinamiche nel settore aerospaziale.",
+  "ENAV studia l’IA per gestire droni e aerotaxi, ma sottolinea che l’IA generativa è ancora troppo costosa.",
+  "Il ex convento di Roio a Sapienza riapre per l’ingegneria, offrendo nuovi uffici, laboratori e docenti."
+ ],
+ "modello": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free, z-ai/glm-5.3:free",
+ "argomenti": [
+  {
+   "id": "aero",
+   "nome": "Aerospazio",
+   "notizie": [
+    {
+     "titolo": "Avio, il governo valuta il Golden Power sull'offerta da 2 miliardi di Iceye",
+     "titolo_it": "",
+     "riassunto": "Il governo sta valutando l'esercizio del golden power sull'offerta da circa 2 miliardi di euro con cui la finlandese Iceye punta a prendere il controllo di Avio. La decisione può imporre condizioni o bloccare l'operazione, e quindi definire il futuro della società italiana che costruisce il vettore Vega.",
+     "fonte": "Traderlink",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYkdsSnppY25OSHhVazNNTjBsQTVVQnJRdTBHOGpQSTgzbUpQMDlxVzhhUTA1SWR0bEJHRjRvUE82ZEx2T3pkYms2d3g4ekllbENqbm9KREp4cGw4dElXM01KcXA4MTlNQU15Z3hCaUVadmpIdzFXQzVpaGZkM0haUnktSGJKWXAxLVZaMGNjMUJMM3lpSEtVbW9fQkVpc3FUemNVWmFURGVmaE01dWsxWTZqb3k0YWN1a2QzMm9ybUwtWUpEMWphOTRxblM3S0IzU0JRbm9pUQ?oc=5",
+     "ora": "2026-12-16T15:52:23+00:00"
+    },
+    {
+     "titolo": "Avio, CONSOB sospende i termini istruttori sull’OPA di ICEYE",
+     "titolo_it": "",
+     "riassunto": "La Consob ha sospeso per 15 giorni i termini dell'istruttoria sull'opa di Iceye su Avio, chiedendo informazioni supplementari. Il rinvio rallenta l'operazione e indica che il regolatore vuole più elementi prima di dare il via libera.",
+     "fonte": "ANSA",
+     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcVZuX0NhS3pHVWR6M3lxRVdVM3B3ZDF3WXFhUkk5Tk83MjF3NGRpZU0yY2N4aXQyNk5EUFctYWxwa0pJNVNJdjZyS09SV1p4b1lKcDg1Nkp1eVdraXpPSF9pWG1IS2FhS3hXZ3JiUGl6cFFXVXRqcU11aExwNUVyUXhubDB6azduZFpMR1RjcTRKSWVodmZLRlBiU09rYWFyeXd2TXFnUQ?oc=5",
+     "ora": "2026-12-16T16:04:53+00:00"
+    },
+    {
+     "titolo": "*** Avio: Urso, azienda strategica, bene Leonardo su aumento quota",
+     "titolo_it": "",
+     "riassunto": "Il ministro Urso ha definito Avio azienda strategica per il paese e ha apprezzato l'aumento della quota di Leonardo nel capitale della società. Conta perché rafforza il peso del socio pubblico italiano proprio mentre è sul tavolo l'offerta di Iceye.",
+     "fonte": "Il Sole 24 ORE",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIRzlRTi1tRnRMcG5OVFl6UjlQNjlBTWRVUjZpWE92T3JUMVowWXZsYUp5a2pFVE9nRThQZXNSUkRpeUphaUdndUI3NUxlREdveVppYVJUUUlRSTd2NEY5TnBkZFlmWUk2WGh5ZFN5QkNuT3c?oc=5",
+     "ora": "2026-12-17T09:51:29+00:00"
+    },
+    {
+     "titolo": "Droni e aerotaxi, ENAV studia l'IA per gestirli insieme. Ma sull'IA generativa: «È troppo e costa anche troppo»",
+     "titolo_it": "",
+     "riassunto": "ENAV studia come usare l'intelligenza artificiale per gestire insieme droni e aerotaxi nello spazio aereo, ma sull'IA generativa il giudizio è critico: è eccessiva e costa troppo. Per chi segue ATM e IA indica dove andranno gli investimenti e quale tecnologia verrà davvero adottata.",
+     "fonte": "Quadricottero News",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUjZMMnFQVFcwbkNVcV9YM2tEZjFwMEFUYmxlQnRKOF9WVk9CSVlZSGVDX3NwamZxNnhJX0hTWDA5emxaZUpfTzNCcFhFcW15VVh1a1Z6bmRtSGwyOHNFUmJYWkJFWFRSajN6R3hBNnlhbmlyRWMyWncxOUcyMzVQY1VoZ0JJQU5DcU4zXzE3QjJxanJ3TW9ZVUVlRmswQTBVb0VTZzQ1Q1loaV93eHUzSWtZaHVCYVRf?oc=5",
+     "ora": "2026-12-17T10:01:00+00:00"
+    },
+    {
+     "titolo": "Aerospazio: Avio e OMS Industries creano una nuova società a Colleferro (Roma) per le lavorazioni di precisione",
+     "titolo_it": "",
+     "riassunto": "Avio e OMS Industries hanno creato una nuova società a Colleferro, in provincia di Roma, dedicata alle lavorazioni meccaniche di precisione per aerospazio e difesa. Conta perché amplia la filiera dei lanciatori nell'area dello stabilimento Avio, con possibili opportunità di lavoro qualificato.",
+     "fonte": "AGEEI",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOLU41QWc2aGQ1c3VyVUotNExDN1R2cXBFOTI1V2ZhaHU4Z05nVkxUd1pQWmFiampSUlE0NUJsMFBxUDEyVTV3cmd4aWRNNU5wR09aNFU3LTMxYUU1N1c1T0dzRnlScFRabFY5Y0NUdFUxWWg4SEl5VHJZMXN3cGFaLVYtMFU4aERRek43Vm9vaTFaTml0RHV0cnE3TTdoeHlVcS1IRTFyamdIUmZvb196UTF4enFiblBxeC0tQmg1OFQ0Z3Fh?oc=5",
+     "ora": "2026-12-17T10:48:00+00:00"
+    },
+    {
+     "titolo": "Spazio: ESA affida a Thales Alenia Space lo studio di HERAS, sistema per le tlc sicure nelle regioni polari",
+     "titolo_it": "",
+     "riassunto": "L'ESA ha affidato a Thales Alenia Space lo studio di HERAS, un sistema satellitare per le comunicazioni sicure nelle regioni polari. Il contratto conferma il ruolo di primo piano dell'industria spaziale italiana nei programmi europei di connettività sicura.",
+     "fonte": "AGEEI",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOc1VubXJVbXBUZnItSHdmNUlfSE9pTk5mY2dPaG9GRkdPWkRRNlF2SXQ4MlNCUEJpYXlvWnZnZ3I5TlFQTFVtUDFSRUhMTmltVlYySExrWHlfakVEelBRSkl2bG9RNThqNW1sSHlQUWNVcHlqcnZBXzZvRjA0QU4xOTBJS1pMUkRfZlVUbmM3dHdXQUt0WUR2NjZQSGtmb054aG9ZR2pMUTYxZFBMZ1lDTUZyTmllRElINFV2VDRfc18?oc=5",
+     "ora": "2026-12-17T11:00:00+00:00"
+    },
+    {
+     "titolo": "Droni, l'ENAC risponde alle critiche: «Confermo i ritardi». L'EASA: «L'approccio rimane lo stesso»",
+     "titolo_it": "",
+     "riassunto": "ENAC ha risposto alle critiche confermando i ritardi nella regolamentazione dei droni, mentre EASA ha ribadito che il proprio approccio resta lo stesso. La notizia mostra l'incertezza normativa che continua a pesare sullo sviluppo del settore drone in Italia e in Europa.",
+     "fonte": "Quadricottero News",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdGJWcGZRdkFwRVd2cWQ3RU5hT2NlYTItS2E5Z195ZDBsMnNzdzJ3cFZCdmlUSUtPR0VLZDRzbTUzWHIxNTJoZDMydWIzNktoSjNFb3FTZ0lsRUNJbG9HdUoyOVRFNFVtOXVRakNJa212Mjhoc0RjaFd0bDN5QmdjWmRoMTFLWFR2QnMzUTJEcnY3anRQSmxXQ2IxNk1tWXhuUFdCU2ZmeFZhZw?oc=5",
+     "ora": "2026-12-16T17:17:00+00:00"
+    },
+    {
+     "titolo": "Terra’s Parting Shot",
+     "titolo_it": "Terra, l'ultimo scatto del satellite NASA",
+     "riassunto": "Il satellite Terra della NASA ha trasmesso l'ultima immagine del delta del Mississippi, chiudendo quasi 27 anni di osservazioni di terre, oceani e atmosfera. Chiude una delle missioni di osservazione della Terra più longeve, punto di riferimento per la scienza del clima.",
+     "fonte": "NASA",
+     "link": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
+     "ora": "2026-12-17T05:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "nome": "AI e tecnologia",
+   "notizie": [
+    {
+     "titolo": "Dopo MCP arriva MHS: Anthropic e Arm vogliono dare agli agenti AI il controllo dell'hardware",
+     "titolo_it": "After MCP arriva MHS: Anthropic e Arm vogliono dare agli agenti AI il controllo dell'hardware",
+     "riassunto": "Anthropic e Arm presentano MHS, un sistema che permette agli agenti AI di controllare direttamente l’hardware, migliorando l’autonomia e la sicurezza dei sistemi aerospaziali.",
+     "fonte": "IlSoftware.it",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSGYwOElxcFltTXNVa3hFdVVzbFRIZngzaTM2WnJ5Z3pWTEhjcUNqUUt1U2RPYUFaSjJ0bzdUY2dKOWVOZks0RHR1NVczXzltZkRqVkVDb0ltM1RsYlBwczNnb2JKdWRSUDh3ejB5X3NkODdqTzZlVlZEVE96NGl4T3NBNEVEZw?oc=5",
+     "ora": "2026-12-17T09:55:23+00:00"
+    },
+    {
+     "titolo": "AI 2026: modelli, CVE, agenti e scadenze tecniche del 2027",
+     "titolo_it": "",
+     "riassunto": "Il report AI 2026 prevede l’évoluzione dei modelli, le vulnerabilità CVE e l’arrivo di agenti più avanzati entro il 2027, indicando scadenze tecniche cruciali per lo sviluppo di soluzioni aerospaziali.",
+     "fonte": "AI4Business",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbEZJbWJGT0dNb19CSWpnazNsc2s2WlI3T2l4YjF1dEdtV1gxY3JRaHBlLWdkSWwwbGtqMzhTWHZ0cG9NdU9zOG1LYndfdlBOQVNZS3B6cWVleFNQZmtTcWU1N3FHWXBob3k5NGhOT0VjRHNNUmNQTTRSYjdrNElTT2pZTkwzX3hrcy1vZ1RTdUUwYmlCX3NRZmd1Wk5tWFpva0FEOUdvUDlFSFlCNi05YmtOX2FMb1lrTUR5VnpHUmg1Zw?oc=5",
+     "ora": "2026-12-17T09:53:31+00:00"
+    },
+    {
+     "titolo": "OpenAI thinks AI agents need to get simpler",
+     "titolo_it": "OpenAI: gli agenti AI devono semplificarsi",
+     "riassunto": "OpenAI afferma che gli agenti AI devono diventare più semplici per essere più affidabili e facili da integrare nei processi operativi, un aspetto rilevante per le applicazioni aeronautiche.",
+     "fonte": "The Verge",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+     "ora": "2026-12-16T11:33:19-05:00"
+    },
+    {
+     "titolo": "Intelligenza artificiale e lavoro: perché nel 2027 le aziende dovranno costruire una memoria condivisa per i propri agenti AI",
+     "titolo_it": "",
+     "riassunto": "Entro il 2027 le aziende dovranno costruire una memoria condivisa per i propri agenti AI, consentendo una collaborazione più fluida e sicura tra sistemi automatizzati e operatori umani.",
+     "fonte": "Arena Digitale",
+     "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNSWNicGlwQXFiODJLcXFJX1NRUDhPT0RiSDkyQUFHc1VmNGpHLXMza25WQkwyVzA0TW9FM09JWXJLVWxucnpjaEl2cl9Pc1VDeWo3TkExTEZZNHhuVUl4TUFzMVZ0a2VVRjZVZk5IUmJlakMwTC1lVXR6cWFXM1RCMFNSRW1NZF95QzFuWW9Dc1cyRXFkNU5aODdBcXpyNzZBNC1wUTR2WE5JcXpRa0JVQnNBM0NIZV94OUJNVGlLOFhUb2pNOXpDc05JWG5ORWMwM3M4V3R4dEpSWXlvWk9EYzJEMVpZVE5zaXlKeHJlazdSb1k?oc=5",
+     "ora": "2026-12-17T11:09:03+00:00"
+    },
+    {
+     "titolo": "Basta registrazioni per ogni plugin, Sign in with Claude semplifica l’accesso a 22 servizi",
+     "titolo_it": "",
+     "riassunto": "Claude introduce ‘Sign in with Claude’, che semplifica l’accesso a 22 servizi, facilitando l’adozione di assistenti AI nei contesti professionali e operativi.",
+     "fonte": "TuttoTech.net",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOHZVWlF1Rk50WWFHODMyTDZLUDlqb0lMY3l3V2ttcWNjbWJsWjhNRC02ZjVBNUpCNjlVRm1FRDlLcFBZUExKZXU5WE5rblhMRENEMzdQNzJxTlQ5QzNxM050QlItUTNZcWxGekJITnNJYzBfYldtOE05STJnU2p0TkJyWTRPTk14V2lsbW1JRzhiZURIYkpOaVBmQktfWGVxSVFhQWNER1E3aUdnc3dZ?oc=5",
+     "ora": "2026-12-17T10:07:37+00:00"
+    },
+    {
+     "titolo": "Quali sono i Modelli AI più potenti: la classifica 2026",
+     "titolo_it": "",
+     "riassunto": "La classifica 2026 dei modelli AI più potenti evidenzia i leader di settore, aiutando a scegliere gli strumenti più adatti per analisi dati e simulazioni aerospaziali.",
+     "fonte": "la Repubblica",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPX3Uza1dlNU95ZG1IakQza1k0MlRJRE9TMlBGWTFUV3dRWFhGMk1MSnJzRW8zZjhoajdjYl83WURVZ2lUM1VITzd0UzVRWkVTTHVMVXpac3kyUlN4UWpGSVZ0cUx6NVhGRW1aVzZWOEpWYlRucWRmaENFMFpnNm5qbFQzTE9MTlNCR0xwSTFIeWh1eEVmTkNSNXRWaGtTXzA2NnZXN2s2QzZ4SkF5UVZ5czhPX05PRWFsaVE?oc=5",
+     "ora": "2026-12-17T09:38:55+00:00"
+    },
+    {
+     "titolo": "Claude arriva su Outlook: riassume le email e impara come scrivere le risposte. Sfida diretta a Copilot",
+     "titolo_it": "",
+     "riassunto": "Claude ora si integra in Outlook, riassumendo le email e imparando a scrivere risposte, offrendo un supporto pratico per la gestione delle comunicazioni in ambito aeronautico.",
+     "fonte": "DDay.it",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONGFhOUhuVjQzZjNMOVBXcmlra0hFNXZfdTZaXy1XNTdwUjliS0pnTnVRdjUwODQ0aS0zZGVGUVladXJzWWFscnFtclFJa0gtZmEyeUptbjFudzNrTmFRRVk0SzFkdjdoYzVseTZoOVM4U0ZyLXNfTHFWOG14M2w3VzI1NUdBVXpnM1dXbUlvSTVmdmJlU1ZzVzJtczA2bm5idHhublRqQy04UXd0Q3BjSXlCOElPcS1PQmlnc09weG5sRlF1NVlYR1k5NDk0SV95TjNr?oc=5",
+     "ora": "2026-12-17T09:25:00+00:00"
+    },
+    {
+     "titolo": "Gemini perde l'esclusiva su Android: arrivano ChatGPT e Claude?",
+     "titolo_it": "Gemini Titanium: modello Google per la sicurezza informatica",
+     "riassunto": "Gemini Titanium è il nuovo modello Google dedicato alla sicurezza informatica, utile per proteggere sistemi aerospaziali da minacce informatiche.",
+     "fonte": "Punto Informatico",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSm01YThKNXlRSk9OMDRveVpEbWlvMmYyaE9RS0ZJNDdISlNFZ0RTOGVmRzZCZGhHQkZiOXFGRDd0cWVCQWRaTkduNDRnMWpGTVJGTXVTTHk0Q29yVlNYYS1kbXNnQ1pqQ0ZoTVBNbC0yTVV5U3g0LUNWN1ZaWEhlLVROVG9kVDJMSWJMaTA0eGFBZw?oc=5",
+     "ora": "2026-12-17T11:24:34+00:00"
+    }
+   ]
+  },
+  {
+   "id": "lavoro",
+   "nome": "Università e lavoro",
+   "notizie": [
+    {
+     "titolo": "Ingegneria aeronautica e Coppa America. Il mito “Sai Ambrosini”",
+     "titolo_it": "",
+     "riassunto": "L’articolo parla del mito “Sai Ambrosini” legato all’ingegneria aeronautica e alla Coppa America, mostrando come la disciplina si intrecci con eventi sportivi di alto profilo. È utile per capire le intersezioni tra aeronautica e contesti culturali.",
+     "fonte": "La Nazione",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdFVQMjJEdlo2UTBGcmtDcWlZcHJXRExFbExFV2FjWktibUNrVkR3czRLYmlzbHdrS1VMTVh0WWoxWTRRcEc2bVRWc0M4SzRhWmdQWnA2Z3NnMXVOdFJjRDJCVnU2N2hZRlIwWjhCZlpPSWZUdWJYTWxQYUowdUxJZW5PcmowSWRjUWdCYnRlVTc?oc=5",
+     "ora": "2026-12-16T05:25:38+00:00"
+    },
+    {
+     "titolo": "Roio, l’ex convento riapre per Ingegneria: ospiterà uffici, laboratori e cento docenti",
+     "titolo_it": "",
+     "riassunto": "L’ex convento di Roio è stato trasformato in sede per l’ingegneria, con uffici, laboratori e circa cento docenti, offrendo nuove risorse per gli studenti. Migliora le infrastrutture universitarie a supporto della ricerca e dell’insegnamento.",
+     "fonte": "Abruzzo24ore",
+     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOd0poaDdadFVrMUo4bElQVTNaZUs2ZTNHVldKUzNuaTNoVkZiRGhEZExJSGxIYTlndkFld3hzeXJ3U3VlUUg3Tk5EaE9CN0Qtdm1zY1JGenZLMDNEbGtLRERxMFdOYk1mNzRjNzlhMmRFeTI4LUVPVnZYZE03bHJtTjEtTWNIWm9KMXRwQlpNak9idXp2QWNkOHBvUzlYc0Fqc0dhcUdMR216dEl6Ri1EcF9uT1Z4YlpjR3ppbGJUUDd4RXBQV3c?oc=5",
+     "ora": "2026-12-15T12:32:00+00:00"
+    },
+    {
+     "titolo": "L’altamurano Francesco Farella premiato alla Sapienza di Roma per il suo progetto di aereo supersonico",
+     "titolo_it": "",
+     "riassunto": "Francesco Farella è stato premiato alla Sapienza per il progetto di un aereo supersonico, evidenziando innovazione nel settore aerospaziale. Rappresenta un esempio concreto di attività di ricerca rilevante per chi mira a carriere in aeronautica.",
+     "fonte": "AltamuraLive.it",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcUhKd2k1ZzBPei0zQlY4Z1owM1psR2ZpUng3Y3doR0thX2dUTHNocDY3S1RhUU0wMmpveGJzT0gyajBpSlBBS29VTmh5SGVXTjJadXQ0cW5uakRzT1lpTW16cXdDeFRJNXNoZW1MWmx2c3duenBUeG54UFRBbG9yOEpNcnI3Z2NIdER3THpBQ2NpZmVEOEpZanVKWENWQkdhQmdLd1o2NGlPaVZYdWN4UTZ3ZHNuRllfVGU0ZnNQNnV1Z3pNNWVVa2NZeWxxRF8tcFFj?oc=5",
+     "ora": "2026-12-15T10:18:43+00:00"
+    },
+    {
+     "titolo": "AVIONEWS ha intervistato Domitilla Benigni, ceo e coo di Elt Group",
+     "titolo_it": "AVIONEWS intervista Domitilla Benigni, CEO e COO di Elt Group",
+     "riassunto": "AVIONEWS ha intervistato Domitilla Benigni, amministratore delegato e chief operating officer di Elt Group, azienda del settore aeronautico. L’intervista fornisce prospettive dirette dal management, utili per stage e networking nel settore.",
+     "fonte": "AVIONEWS",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPclFURnNTdWh1dU90Qm1McUJMdnhLaEZjeS1PNFFZUm5QdW91ZEtNUlNJSHNaRTFHSk4xcFd1UHIxSDQzQS1QUU9RV3lydURIOTFtVXJkRm13aEZjbFV4TmRUcVhYcmRhR3dlNkgtMkhidExhdWpNZ3dMUW5JcENQSkJ5aUtpUlBYR0ZpUkd5VllxNm5LSnQ4YTQ0bk8zZS1EWjVsbEZjcXVUdGFTN0Zr?oc=5",
+     "ora": "2026-12-17T09:30:00+00:00"
+    },
+    {
+     "titolo": "Giornata nazionale spazio, \"Premio Luigi Broglio\" a Montecitorio",
+     "titolo_it": "",
+     "riassunto": "Il Premio Luigi Broglio è stato assegnato in occasione della Giornata nazionale dello spazio, sottolineando il contributo al settore aerospaziale. È un evento che celebra le achievements aerospaziali, utile per tenersi aggiornati.",
+     "fonte": "AVIONEWS",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRHlpd3BCZVhUR0hDVnJJR0hhTFh0eUwyY0EyVVdKa2RLSjlhNjdla0VwOE9lVEU5SmdqQkdoNGsycTQzeFBXQXNoZ1pvNE5hYzZyU2QwSjBQdXU4SWMwa3ZWbGhfX25xOUJ1alVSVHVqQ28taGJlVEtPUGUzZzFVNU0yX1dWenVab3lES1JrN1VMYk5pcDA5Q2ZDSXVNLTVsTGFDb0hWMmFwZw?oc=5",
+     "ora": "2026-12-16T16:10:46+00:00"
+    },
+    {
+     "titolo": "Come funziona la rappresentanza studentesca alla Sapienza: organi, seggi e poteri",
+     "titolo_it": "",
+     "riassunto": "La rappresentanza studentesca alla Sapienza è composta da organi, seggi e poteri che influenzano le decisioni universitarie. Conoscere questi meccanismi è importante per partecipare attivamente alla vita accademica e influenzare politiche che riguardano gli studenti di ingegneria.",
+     "fonte": "UniversiNet Magazine",
+     "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOa0hFQnNEaGJfT1djY1oyM0UxV0x6NlIzLXdPcGFDLUY5VXpWN2JCTXV2RnB5OTZvbjNFZ1NHWlU5dFgxVnpoSk9WVnZxbFR0OHNxWnNRakgzS3g1dmhoM0VDQnBlX3dJejZxa19oNUw3U1dPVGlVQmVueW1YaVppNE9yRnA3RTN3MHVTdUlfak9WNjdH?oc=5",
+     "ora": "2026-12-14T21:12:14+00:00"
+    }
+   ]
+  },
+  {
+   "id": "mondo",
+   "nome": "Attualità",
+   "notizie": [
+    {
+     "titolo": "La spesa mondiale per la difesa al record di 2.887 miliardi, l'industria italiana accelera",
+     "titolo_it": "",
+     "riassunto": "Un report di Mediobanca certifica il record della spesa mondiale per la difesa a 2.887 miliardi, con i ricavi delle multinazionali del settore in crescita a doppia cifra. Conta perché la difesa traina l'industria aerospaziale italiana, il comparto dove si cercano stage e lavoro.",
+     "fonte": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/17/la-spesa-mondiale-per-la-difesa-record-2.887-miliardi-lindustria-italiana-accelera_d9012735-bb7c-49c1-a7e7-759428fc81ca.html",
+     "ora": "2026-12-17T11:23:12+01:00"
+    },
+    {
+     "titolo": "Samsung porta a 123,6 miliardi l'investimento sui chip in Texas, negli USA, oltre il triplo",
+     "titolo_it": "",
+     "riassunto": "Samsung porta a 123,6 miliardi l'investimento sulla produzione di chip in Texas, oltre il triplo del piano precedente, spinta dalla domanda esplosiva di IA e dagli incentivi di Washington. Conta perché mostra quanto capitale sta finendo nell'infrastruttura di calcolo su cui si basano i modelli linguistici e l'IA in generale.",
+     "fonte": "Euronews",
+     "link": "https://it.euronews.com/2026/12/17/samsung-porta-a-1236-miliardi-linvestimento-sui-chip-in-texas-negli-usa-oltre-il-triplo",
+     "ora": "2026-12-17T11:23:56+01:00"
+    }
+   ]
+  }
+ ],
+ "fonti_giu": [
+  "ESA: HTTPError"
+ ]
+}
