@@ -1,0 +1,243 @@
+{
+ "giorno": "2026-12-18",
+ "creato": "2026-12-18T11:22:25+00:00",
+ "in_breve": [],
+ "modello": null,
+ "argomenti": [
+  {
+   "id": "aero",
+   "nome": "Aerospazio",
+   "notizie": [
+    {
+     "titolo": "Droni, alle 17 chiude la cassa dell'ENAC: bloccati per quasi un mese i pagamenti per gli esami A1/A3, A2 e STS",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Quadricottero News",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVmdrZDQxRjdfbmxOUUxoOGxtOG9oVDN2S0dCMmpoTUVENTFORExoYVZjVFJCVUtwQUVfZ1h4c0xwSF9QdVViNXhJd3E3d09WX1c1SWNIb2RSZWJfa0c0MmRQTnZBXzVCY21MNHM2NC1SdE5wYTBTaFNfU1RKWVl5UDdRMFkyR2Z1TU5xZg?oc=5",
+     "ora": "2026-12-18T10:42:00+00:00"
+    },
+    {
+     "titolo": "Enac e Sacal siglano l’intesa: 239 milioni per gli scali della Calabria",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Travel Quotidiano",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE82SkZtN29vZjBGS0ZZTzVrd2NKLWZpQWRvNWxYSTJlVlBtTVgtQWRGaU1rYnZwcWlMWktQdjR2cGxrMUtaLWw0MTZEXzE3S2w0dGxRWmE0dzJOLXNnX0xMWDJ4NTNKLVZiXzFXYWh4LTQ?oc=5",
+     "ora": "2026-12-18T08:25:00+00:00"
+    },
+    {
+     "titolo": "Qantas Debuts Airbus A321XLR On 8-Hour Route In 6 Weeks [See Map]",
+     "titolo_it": "",
+     "riassunto": "It'll be the carrier's first international service on the new aircraft...",
+     "fonte": "Simple Flying",
+     "link": "https://simpleflying.com/qantas-debuts-airbus-a321xlr-on-8-hour-route-in-6-weeks/",
+     "ora": "2026-12-18T11:00:18+00:00"
+    },
+    {
+     "titolo": "The Supplier Collapse, Wiring Problems & Clearance Bottleneck Behind Boeing's 2 Late Air Force Ones",
+     "titolo_it": "",
+     "riassunto": "Boeing's fixed-price deal left it covering over $3 billion in overruns, and the first jet now hinges on certification work that is barely approved.",
+     "fonte": "Simple Flying",
+     "link": "https://simpleflying.com/supplier-collapse-wiring-problems-clearance-bottlenects-boeing-2-late-air-force-ones/",
+     "ora": "2026-12-18T01:00:17+00:00"
+    },
+    {
+     "titolo": "EASA publishes report analysing book and claim approaches for sustainable aviation fuel in the EU",
+     "titolo_it": "",
+     "riassunto": "The first two years of implementation of the ReFuelEU Aviation Regulation have seen significant progress in expanding the availability and supply of sustainable aviation fuel (SAF) across the EU. At the same time, early implementation has highlighted a number of market and regulatory challenges, such as the mismatch…",
+     "fonte": "EASA",
+     "link": "https://www.easa.europa.eu/newsroom-and-events/news/easa-publishes-report-analysing-book-and-claim-approaches-sustainable-aviation-fuel-eu",
+     "ora": "2026-12-18T00:00:00+02:00"
+    },
+    {
+     "titolo": "New EASA Ground Handling web pages now available",
+     "titolo_it": "",
+     "riassunto": "EASA has launched a new domain, Ground Handling, on its website. With the full applicability of the European Union's Ground Handling Regulations less than 15 months away, this new domain offers a single access point to key information for ground handling organisations (GHOs), aircraft and aerodrome operators, and…",
+     "fonte": "EASA",
+     "link": "https://www.easa.europa.eu/newsroom-and-events/news/new-easa-ground-handling-web-pages-now-available",
+     "ora": "2026-12-18T00:00:00+02:00"
+    },
+    {
+     "titolo": "US Congress passes landmark safety bill requiring ADS-B In by end of 2031",
+     "titolo_it": "",
+     "riassunto": "The US Congress has passed aviation safety legislation that would require aircraft operating in airspace in which ADS-B…",
+     "fonte": "AeroTime",
+     "link": "https://www.aerotime.aero/articles/us-congress-passes-rotor-act-ads-b-in-mandate",
+     "ora": "2026-12-17T19:50:38+00:00"
+    },
+    {
+     "titolo": "Van’s Launches Avionics Division",
+     "titolo_it": "",
+     "riassunto": "Factory-assembled Garmin panels and wiring harnesses are available for the RV-10 and RV-12iS, with the RV-14 to follow in 2027.",
+     "fonte": "AVweb",
+     "link": "https://avweb.com/aviation-news/vans-launches-avionics-division/",
+     "ora": "2026-12-17T19:40:32+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "nome": "AI e tecnologia",
+   "notizie": [
+    {
+     "titolo": "Perplexity for Engineering, agenti AI multimodello per lo sviluppo software",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "01net",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaTIyUU03cFpfQ1F2X3dLeWdiSS10emsxNDFxb1FnUWJEazlYN1ZlckNod3FUTm5PQ2RiNmZ2SVBoc0Y3LVVkdU9iVmFiZHVsNVZTNFpyTHJBOTJIQTEwNEVGRXJMdFd5MnhYU0M5NWRoelZxSHZKclpUNXoyMUczWGdn?oc=5",
+     "ora": "2026-12-18T11:00:03+00:00"
+    },
+    {
+     "titolo": "Polemiche su OpenAI, ultimo modello sarebbe usato per leggere labiale e scoprire pin",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "ANSA",
+     "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQZWpQelA4UEVfTVNhM0E0LXdQVjhwSWg4aDZRMzRydU9VaE5yZ2xrY3hDX05LbnRSbC0xTXpDUTY5Zi15ak5Cc1JnTU8tbzh0cWxPQ21WMzNaVDlTVjVQaHdTYlpkN0IyaVY2dm9uUEJ4bGJJaHFvYVBrX3NpdFdFajlFNlk0clFXV2ZBa3VxeV9UZWVTeDdDOEdsd2lhUmhDU1pwTHVvc0R1MlJOUkdkT0ZrQTVURGdfM2hpTDNfaU5xTnNicWRjQ0g5X083WG96dWR6Y1l0V3Y4ZEotcTdiLWlRUnpkZEpIQ1RlZ3ZJRThNTDBvQWhWSndXdmN6SEF1Mi1zZFFpS3ZhSlE3WXByMTQ4TUllakMxTFHSAZ8CQVVfeXFMT01ZQ0JiOXJkREI5NUt4OWJfaVZrbDB5SE1IbVFpU2I0UGJ2MXIzZDh5QklKUTU4VXlnYlNreHJfNExTNHZyZWlUUzByeXJEQ2hldnYydUlNUlBxYmVaVDZUc056dkh5VUU0M3p4UlBua1lZQS1kXzBlUVZsMkx3S21LWjVmcFF4bUJaLWJYeTZlZldRaEFRY25lRDI3dFRMVGo1RUFQNDVqcEJEUGdtal9MUXpLT3otZkdxSnBLSVlZWlRPMGhKMEJZSHJFUnJOZ29MS29sQmt3c2hRYWljU2Z6NGU5UmFoYmR5SmlrM29uemZFbmgyM1dReV85QXVRMmR2Smp4ZnFsVjdrdXZxdVVQRmRHckIxdHI4VUl6MWs?oc=5",
+     "ora": "2026-12-18T10:37:00+00:00"
+    },
+    {
+     "titolo": "llm-openai-via-codex 0.1a1",
+     "titolo_it": "",
+     "riassunto": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm",
+     "fonte": "Simon Willison",
+     "link": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+     "ora": "2026-12-18T07:10:13+00:00"
+    },
+    {
+     "titolo": "The shocking methane math of the data center boom",
+     "titolo_it": "",
+     "riassunto": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI plan…",
+     "fonte": "MIT Technology Review",
+     "link": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+     "ora": "2026-12-18T10:00:00+00:00"
+    },
+    {
+     "titolo": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+     "titolo_it": "",
+     "riassunto": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you…",
+     "fonte": "The Verge",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+     "ora": "2026-12-17T13:53:08-05:00"
+    },
+    {
+     "titolo": "Claude Conjectures",
+     "titolo_it": "",
+     "riassunto": "Article URL: https://www.anthropic.com/conjectures Comments URL: https://news.ycombinator.com/item?id=50938868 Points: 602 # Comments: 355",
+     "fonte": "Hacker News",
+     "link": "https://www.anthropic.com/conjectures",
+     "ora": "2026-12-17T17:05:34+00:00"
+    }
+   ]
+  },
+  {
+   "id": "lavoro",
+   "nome": "Università e lavoro",
+   "notizie": [
+    {
+     "titolo": "GLS Sales Graduate Program per laureati e laureandi, stage da 1.000 euro al mese in 5 regioni",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Ti Consiglio",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPX0FGaXQ0R2laOFQzV3B2ejcyNVRhYXdsVm51Y1l3czJnbjJoNGhLNE1qWTBaNXVrcDFuZVl1YVpSNk5Bc1ZoZzhxTGc0NjhYd29mWmhONXNlM3pkdHJFaU80T0t1bG1hRTczaE4ySEdkdVh4NUxXZ2Vyd1JHRzliS3lIcUFpOTRsOFN1WHZpeWx4dw?oc=5",
+     "ora": "2026-12-18T08:00:26+00:00"
+    },
+    {
+     "titolo": "Più droni per un solo carico appeso, senza parlarsi tra loro: la Sapienza ci prova, per ora in simulazione",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Quadricottero News",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdVEwX0hVLXI2YmJWbldlTTlNY25BLWt1N3lfOU5QdEhzdWZWV0VwZUMtTHdlQ0F2LWRDR0ZTUldLTE5peW9hMmVuX3g2OGhYMjZTdkd1U1liOThMck04NmNLd1pUdFNGQ2N1OFhKTjFYNGJFdUx5LW5GRGVFTnNyQzVOWVUxUTNMR0VCZWhhR2djZXhZQnZuQXBTSGFzMXBYZDM1TGlPTnBBN0g3Z2dWb2NOQzlnQkhDUFRiMDRPU2dnTmVk?oc=5",
+     "ora": "2026-12-18T11:05:00+00:00"
+    },
+    {
+     "titolo": "Ex Ilva, Arvedi in pole position per l’acquisizione: piano da 5.200 assunzioni",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "PRP Channel",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOV2N1NGJZYWQwS09GVmh0cEZkTXUwRkNjbFlaNU93dlN3THkwc3F5c2FCaFo3VnlHWG9PVERyaXFBYVk2NWtEVnVWb0pBLUpCVDFvZVVpMzVQaGJKSm5TNG01WVhWTkNReUdzSFhQSjNacXozOXBUcTBMS1FTRGJaQ3VWbWVWamgtUThRRXBGb0hrZVZlbGJOaVJ3N2p6LXh3MkpEN0pB?oc=5",
+     "ora": "2026-12-18T08:04:00+00:00"
+    },
+    {
+     "titolo": "Ingegneria aeronautica e Coppa America. Il mito “Sai Ambrosini”",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "La Nazione",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdFVQMjJEdlo2UTBGcmtDcWlZcHJXRExFbExFV2FjWktibUNrVkR3czRLYmlzbHdrS1VMTVh0WWoxWTRRcEc2bVRWc0M4SzRhWmdQWnA2Z3NnMXVOdFJjRDJCVnU2N2hZRlIwWjhCZlpPSWZUdWJYTWxQYUowdUxJZW5PcmowSWRjUWdCYnRlVTc?oc=5",
+     "ora": "2026-12-16T05:25:38+00:00"
+    },
+    {
+     "titolo": "New vacancy published: Production Organisation Expert",
+     "titolo_it": "",
+     "riassunto": "The following new vacancy notice have been published on our Careers portal: Title: Production Organisation ExpertClosing Date: 28/01/2027 at 23:59 CET Visit our Careers portal to view all job openings, learn about our benefits and more.",
+     "fonte": "EASA",
+     "link": "https://www.easa.europa.eu/newsroom-and-events/news/new-vacancy-published-production-organisation-expert",
+     "ora": "2026-12-17T00:00:00+02:00"
+    },
+    {
+     "titolo": "New vacancy published: IT Officer - Artificial Intelligence",
+     "titolo_it": "",
+     "riassunto": "The following new vacancy notice have been published on our Careers portal: Title: IT Officer - Artificial IntelligenceClosing Date: 28/01/2027 at 23:59 CET Visit our Careers portal to view all job openings, learn about our benefits and more.",
+     "fonte": "EASA",
+     "link": "https://www.easa.europa.eu/newsroom-and-events/news/new-vacancy-published-it-officer-artificial-intelligence",
+     "ora": "2026-12-17T00:00:00+02:00"
+    }
+   ]
+  },
+  {
+   "id": "mondo",
+   "nome": "Attualità",
+   "notizie": [
+    {
+     "titolo": "'Il ponte di Crimea nuovamente attaccato, bloccato il traffico'",
+     "titolo_it": "",
+     "riassunto": "Nuovamente attaccato dalle forze ucraine. Putin ha condannato i raid, affermando che è 'un'infrastruttura puramente civile'",
+     "fonte": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/18/il-ponte-di-crimea-nuovamente-attaccato-bloccato-il-traffico_3735fd68-487e-46b5-be80-1263e8b8b695.html",
+     "ora": "2026-12-18T12:20:49+01:00"
+    },
+    {
+     "titolo": "L'impatto dell'IA sulla matematica è la scoperta dell'anno per Science",
+     "titolo_it": "",
+     "riassunto": "\"Ma serve l'uomo per trasformare i progressi in bene comune\"",
+     "fonte": "ANSA",
+     "link": "https://www.ansa.it/canale_scienza/notizie/fisica_matematica/2026/12/18/limpatto-dellia-sulla-matematica-e-la-scoperta-dellanno-per-science-_071735d3-c5ed-4aa3-b441-6ef7151fa80b.html",
+     "ora": "2026-12-18T12:10:23+01:00"
+    },
+    {
+     "titolo": "Disney e Marvel nel mirino: polemiche per la scena post-credit a pagamento",
+     "titolo_it": "",
+     "riassunto": "I fan che pagano per vedere 'Avengers: Doomsday' sul grande schermo dovrebbero sapere che al momento nei cinema sono in programmazione due diverse versioni del film...",
+     "fonte": "Euronews",
+     "link": "https://it.euronews.com/2026/12/18/disney-e-marvel-nel-mirino-polemiche-per-la-scena-post-credit-a-pagamento",
+     "ora": "2026-12-18T12:06:04+01:00"
+    },
+    {
+     "titolo": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+     "titolo_it": "",
+     "riassunto": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
+     "fonte": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+     "ora": "2026-12-18T10:55:10+00:00"
+    },
+    {
+     "titolo": "Francia sostiene la transizione energetica del Kazakistan dai combustibili fossili",
+     "titolo_it": "",
+     "riassunto": "Le aziende francesi sostengono la transizione verde del Kazakistan con progetti nelle rinnovabili, nell’industria e nei trasporti, mentre il Paese punta alla neutralità carbonica entro il 2060.",
+     "fonte": "Euronews",
+     "link": "https://it.euronews.com/2026/12/18/francia-sostiene-la-transizione-energetica-del-kazakistan-dai-combustibili-fossili",
+     "ora": "2026-12-18T11:53:44+01:00"
+    },
+    {
+     "titolo": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+     "titolo_it": "",
+     "riassunto": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+     "fonte": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+     "ora": "2026-12-18T10:44:25+00:00"
+    }
+   ]
+  }
+ ],
+ "fonti_giu": [
+  "ESA: HTTPError"
+ ]
+}
