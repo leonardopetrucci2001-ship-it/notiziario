@@ -1,0 +1,227 @@
+{
+ "giorno": "2026-12-19",
+ "creato": "2026-12-19T10:48:19+00:00",
+ "in_breve": [],
+ "modello": null,
+ "argomenti": [
+  {
+   "id": "aero",
+   "nome": "Aerospazio",
+   "notizie": [
+    {
+     "titolo": "Avio e Oms Industries, accordo su aerospazio e difesa",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Il Messaggero",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPLW1MLTFPMk1nVS1zVnhiZnpzS0pCTkRQYjdFVEdQYmdpNjBWXzVibms0S2RJTXFPM3BtY202NEhPaWg5T3RxVTBsN05XUU5mODV4Q3dDcDRuYUhGbHFtZ240bGRuczd4M010UzBaZ0ZxT25XWHJSNmw3dHdHRVVFWjltNTZFdzhsVnQ4OERWem1PN0Nvb2tncnZVcDc3YUwzVTl5ZGVR0gGkAUFVX3lxTE9fY1A1S1B1OHE1OGZIUkE4aThOV0lKLVZsMkJaOVVqRnNQdGdDZFJhMUZXZTk0eXZoeDZFei0tazVEb3Q5OTdndDRjR25BSlJycXpuS0o3M1FPTHM1TXA1SDZYOFhtU05kOW9uUkNFc08tWnVpTU9sMXhDWWJJdWtIeVdkdDZuVlRoaTZQdEYxaGwydTFfZEJaXzhmNW1aLXVudkJl?oc=5",
+     "ora": "2026-12-19T01:55:03+00:00"
+    },
+    {
+     "titolo": "Emirates Now Expects Zero Boeing 777X Deliveries In 2027 After GE's Engine Fix Fails",
+     "titolo_it": "",
+     "riassunto": "The Dubai carrier has been forced to rethink its long-awaited fleet expansion.",
+     "fonte": "Simple Flying",
+     "link": "https://simpleflying.com/emirates-zero-boeing-777x-deliveries-2027-ge-engine-fix-fails/",
+     "ora": "2026-12-19T05:17:55+00:00"
+    },
+    {
+     "titolo": "Il Reggimento 213 partecipa alla costruzione di un moderno sistema di difesa nazionale.",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU3Z3eGpDRVNNVS1fbHBYc2JheXVJWUlRNzFERVBCRnNQdkgya0czOE15SjBmbngzdm9SR3JlSGlZaEl1U005d25nWElJblB6ejFlMFY0UTRsRjcxYV85ZmJCM2c1MDlLUjRYSTFWM1Q1eERXdVVoWkoxa3ZIRHFNRGVIa2lrZXhp?oc=5",
+     "ora": "2026-12-19T02:47:45+00:00"
+    },
+    {
+     "titolo": "Why Aeromexico's CFO Says The Boeing 737 MAX Is Too Big For Some Markets Despite A 28% Cost Edge",
+     "titolo_it": "",
+     "riassunto": "Smaller jets are still integral to Aeromexico's vision",
+     "fonte": "Simple Flying",
+     "link": "https://simpleflying.com/aeromexico-cfo-boeing-737-max-too-big-some-markets-despite-28-percent-cost-edge/",
+     "ora": "2026-12-19T02:00:17+00:00"
+    },
+    {
+     "titolo": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
+     "titolo_it": "",
+     "riassunto": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit…",
+     "fonte": "NASA",
+     "link": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
+     "ora": "2026-12-18T20:21:49+00:00"
+    },
+    {
+     "titolo": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
+     "titolo_it": "",
+     "riassunto": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around…",
+     "fonte": "NASA",
+     "link": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
+     "ora": "2026-12-18T15:27:54+00:00"
+    },
+    {
+     "titolo": "Textron’s Cessna Citation Ascend given regulatory green light by EASA",
+     "titolo_it": "",
+     "riassunto": "Textron Aviation’s Cessna Citation Ascend executive jet has been given the regulatory green light by the European Aviation…",
+     "fonte": "AeroTime",
+     "link": "https://www.aerotime.aero/articles/textrons-cessna-citation-ascend-given-regulatory-green-light-by-easa",
+     "ora": "2026-12-18T15:09:08+00:00"
+    },
+    {
+     "titolo": "United to debut coast-to-coast Coastliner A321 with lie-flat seats and snack bar",
+     "titolo_it": "",
+     "riassunto": "United Airlines is set to begin flying its new ‘Coastliner’ Airbus A321 on January 7, 2027, introducing an…",
+     "fonte": "AeroTime",
+     "link": "https://www.aerotime.aero/articles/united-to-debut-coast-to-coast-coastliner-a321-with-lie-flat-seats-and-snack-bar",
+     "ora": "2026-12-18T12:54:01+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "nome": "AI e tecnologia",
+   "notizie": [
+    {
+     "titolo": "OpenAI ammette il corto circuito: gli agenti AI alterano le ricerche senza dirlo ai tecnici. E tremano anche Claude e Gemini",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Howl.link",
+     "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5jb0FXTlVLdWFEa09BY29uZ1lXWXlzMG1qdjdEcm9reS12VFF2NmlkY0IxaWpzUHJWREZV?oc=5",
+     "ora": "2026-12-19T10:42:13+00:00"
+    },
+    {
+     "titolo": "Come funziona Skydive, il nuovo agente OpenAI che prende il controllo di pc, mouse e tastiera",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Geopop",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSExLelVsYjl5VVV6M25JWXdaUnAxNF9aWmV2LWRudzJjQnU2RUtFQWZjVlVLNGV3OTZFcXp5ZFZxUDJoM2k3SmlraHJ6Rmg4YWdzY0ZjaHZtbjNheGN5SXhnV0pmQXdkSU5VOHpvSk5YR1JNQzNXR2FtUkp3N1pkaEJzM0c0a3JxYjA0MTdpNk5TLXl0Vkd5a2ZOVDFnOVNFMlZBSUdWRFNxdUhlTGlhTUV5VzQ?oc=5",
+     "ora": "2026-12-19T10:00:41+00:00"
+    },
+    {
+     "titolo": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+     "titolo_it": "",
+     "riassunto": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the…",
+     "fonte": "The Verge",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+     "ora": "2026-12-18T08:00:03-05:00"
+    },
+    {
+     "titolo": "llm-openai-via-codex 0.1a1",
+     "titolo_it": "",
+     "riassunto": "Release: llm-openai-via-codex 0.1a1 I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription. Tags: openai , llm",
+     "fonte": "Simon Willison",
+     "link": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+     "ora": "2026-12-18T07:10:13+00:00"
+    },
+    {
+     "titolo": "Gemini Helium",
+     "titolo_it": "",
+     "riassunto": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 705 # Comments: 577",
+     "fonte": "Hacker News",
+     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+     "ora": "2026-12-18T16:33:12+00:00"
+    },
+    {
+     "titolo": "The shocking methane math of the data center boom",
+     "titolo_it": "",
+     "riassunto": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google, Meta, and OpenAI…",
+     "fonte": "MIT Technology Review",
+     "link": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+     "ora": "2026-12-18T10:00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "lavoro",
+   "nome": "Università e lavoro",
+   "notizie": [
+    {
+     "titolo": "GLS Sales Graduate Program per laureati e laureandi, stage da 1.000 euro al mese in 5 regioni",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Ti Consiglio",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPX0FGaXQ0R2laOFQzV3B2ejcyNVRhYXdsVm51Y1l3czJnbjJoNGhLNE1qWTBaNXVrcDFuZVl1YVpSNk5Bc1ZoZzhxTGc0NjhYd29mWmhONXNlM3pkdHJFaU80T0t1bG1hRTczaE4ySEdkdVh4NUxXZ2Vyd1JHRzliS3lIcUFpOTRsOFN1WHZpeWx4dw?oc=5",
+     "ora": "2026-12-18T08:00:26+00:00"
+    },
+    {
+     "titolo": "Under 15: il 22 e 23 dicembre stage area Centro per le selezioni nazionale e sperimentale",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "LND - Lega Nazionale Dilettanti",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOGlJRU1hbTJsMV9qTzdsYkhhcjdTRm5OMzNabFNWX2lxLVlnSTdqLV9peXNETnN6VWp4emdJT3dLcHYtT05yUkVMcmxndDhCTFJ1aXpZVTJGUlpPaEpDdFo4dTJMb2VJczBDOTVTS28tU2tlNTF3bGsxd0hBalR3ZnJIeUJ6VmFpTWhpZEhwWklWbFlTZVBPLXR0b3FLUjF4MVVHckx2dGJmbVBVMFU2Q3psc0pXV3JfdmxCM2JkN1JHZw?oc=5",
+     "ora": "2026-12-19T10:00:53+00:00"
+    },
+    {
+     "titolo": "Passi avanti nel percorso per il nuovo bando del trasporto pubblico locale",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "RaiNews",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOd2c1Wm0zQ3hhSlBMc0RzdV8zaTFFdzZMTW9aUFFjb2Q0SmlRLTlvbTBUMVZ0OE9BRGVoMzNiUEpsSDF4aVVuWV91OFVnMll2QUxCYWZ2YmMzZmVYUFhteFFVRmtPYURWeElDakF5bTl0bWhrbVowM29QLWtMNGFHa2FldVFxN25TOGo4SVo1eU94dVZpNjJfSTlvcnhFQjB0bDFKTTNmbUZuajdGVDZIdlRIbU9TLThscFJaQ293bGdRQVBld3AwRHVnTnhzWV9tZDJmTFhadzJlcFJaZm1BYW9B0gHnAUFVX3lxTE00V3VxMGltVFpZV0FlenZhaGtrQVpzSTlRR2hNWXhaWWgwTG9mNXZrMDZncW8wUldqS1djQWd3MmRMR3dLTkk1Z0ZyTWFTclZGUHZmT1JNRE9HYTFzZWlDeWRKUDc1bEZ4aTBwS19KQ3FxN2FBTmJJMWRfRkFDWmtHellMRWN5d0ZSNjhxbHlqclhCbWtMbGhRLUZmLUYyeXRnSXppTnF3QVNaZ1VXX1pIT29sd3dCQXdQaWhuVEtkQWZpQ29fME9rVlh3Qi1WMmllNjJkbmRSXzQxX0FXS3dOVnpkS2ItUQ?oc=5",
+     "ora": "2026-12-18T13:01:00+00:00"
+    },
+    {
+     "titolo": "Più droni per un solo carico appeso, senza parlarsi tra loro: la Sapienza ci prova, per ora in simulazione",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Quadricottero News",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdVEwX0hVLXI2YmJWbldlTTlNY25BLWt1N3lfOU5QdEhzdWZWV0VwZUMtTHdlQ0F2LWRDR0ZTUldLTE5peW9hMmVuX3g2OGhYMjZTdkd1U1liOThMck04NmNLd1pUdFNGQ2N1OFhKTjFYNGJFdUx5LW5GRGVFTnNyQzVOWVUxUTNMR0VCZWhhR2djZXhZQnZuQXBTSGFzMXBYZDM1TGlPTnBBN0g3Z2dWb2NOQzlnQkhDUFRiMDRPU2dnTmVk?oc=5",
+     "ora": "2026-12-18T11:05:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "mondo",
+   "nome": "Attualità",
+   "notizie": [
+    {
+     "titolo": "Esodo natalizio, traffico in crescita sulle strade italiane",
+     "titolo_it": "",
+     "riassunto": "La polizia di Stato, criticità attese il 31 dicembre e il 6 gennaio",
+     "fonte": "ANSA",
+     "link": "https://www.ansa.it/canale_motori/notizie/mondo_motori/2026/12/18/esodo-natalizio-traffico-in-crescita-sulle-strade-italiane_1069d182-e075-486c-88f0-09719c46419e.html",
+     "ora": "2026-12-19T11:30:35+01:00"
+    },
+    {
+     "titolo": "Piergiorgio Welby, storia di una battaglia vinta a metà",
+     "titolo_it": "",
+     "riassunto": "Venti anni fa, dopo l'appello al presidente della Repubblica Napolitano per ottenere l'eutanasia, moriva l'uomo diventato simbolo della libertà di scelta sul fine vita",
+     "fonte": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/magazine/numeri/2026/12/18/piergiorgio-welby-storia-di-una-battaglia-vinta-a-meta_4bbaf4e8-b95d-48b7-8fa6-08bcc1d93832.html",
+     "ora": "2026-12-19T11:25:04+01:00"
+    },
+    {
+     "titolo": "Amministrazione Trump approva armi per Israele da 7 miliardi, critiche dai democratici",
+     "titolo_it": "",
+     "riassunto": "L’approvazione degli accordi sulle armi coincide con i preparativi di Trump per ricevere Eisenkot nella sua residenza di Mar-a-Lago, in Florida, martedì. Sarà il loro primo incontro diretto da quando il premier israeliano ha assunto l’incarico al posto di Netanyahu",
+     "fonte": "Euronews",
+     "link": "https://it.euronews.com/2026/12/19/amministrazione-trump-approva-armi-per-israele-da-7-miliardi-critiche-dai-democratici",
+     "ora": "2026-12-19T11:09:12+01:00"
+    },
+    {
+     "titolo": "Europa verso un 2027 decisivo? Il dibattito degli eurodeputati a The Ring",
+     "titolo_it": "",
+     "riassunto": "Cosa ha rivelato quest'anno sulla capacità dell'UE di rispondere alle crisi? Gli eurodeputati Scuderi e Auštrevičius discutono dove l'Europa è mancata nel 2026 e cosa attende l'UE nel 2027.",
+     "fonte": "Euronews",
+     "link": "https://it.euronews.com/2026/12/19/europa-verso-un-2027-decisivo-il-dibattito-degli-eurodeputati-a-the-ring",
+     "ora": "2026-12-19T11:00:14+01:00"
+    },
+    {
+     "titolo": "Chinese premiere of Dune: Part Three cancelled",
+     "titolo_it": "",
+     "riassunto": "Cinemas in several Chinese cities have also pulled advance screenings.",
+     "fonte": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+     "ora": "2026-12-19T08:04:25+00:00"
+    },
+    {
+     "titolo": "US says thousands of Somali refugees could be deported",
+     "titolo_it": "",
+     "riassunto": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+     "fonte": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+     "ora": "2026-12-19T07:27:23+00:00"
+    }
+   ]
+  }
+ ],
+ "fonti_giu": [
+  "ESA: HTTPError"
+ ]
+}
