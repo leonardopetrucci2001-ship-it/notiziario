@@ -1,0 +1,207 @@
+{
+ "giorno": "2026-12-20",
+ "creato": "2026-12-20T10:52:04+00:00",
+ "in_breve": [
+  "L'FAA ha vietato i decolli dell'A220 nella nebbia congelata per aumentare la sicurezza del volo. / The FAA has banned A220 takeoffs in frozen fog to improve flight safety.",
+  "Anthropic sta rallentando l'ultimo modello di Claude per evitare che favorisca la Cina. / Anthropic is slowing down the latest Claude model to avoid favouring China.",
+  "In Italia mancano le regole sui droni, ma la Sapienza simula droni per carichi multipli. / Drone rules are still missing in Italy, yet Sapienza simulates drones for multiple loads."
+ ],
+ "modello": "liquid/lfm-3-1.7b:free, nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free, nvidia/nemotron-3.5-lightning:free, prime-intellect/intellect-4:free, z-ai/glm-5.3:free",
+ "argomenti": [
+  {
+   "id": "aero",
+   "nome": "Aerospazio",
+   "notizie": [
+    {
+     "titolo": "The FAA Findings That Made It Decide To Ban Airbus A220 Takeoffs In Frozen Fog",
+     "titolo_it": "FAA vieta i decolli dell'A220 nella nebbia congelata",
+     "riassunto": "La FAA ha vietato i decolli degli Airbus A220 in condizioni di nebbia congelata dopo aver concluso che il rischio di un esito catastrofico è troppo alto, pur senza incidenti già verificatisi. È un esempio rilevante di azione regolamentare in sicurezza del volo basata sulla prevenzione del rischio.",
+     "fonte": "Simple Flying",
+     "link": "https://simpleflying.com/faa-findings-decide-ban-airbus-a220-takeoffs-frozen-fog/",
+     "ora": "2026-12-20T05:00:17+00:00"
+    },
+    {
+     "titolo": "New York-Bound Delta Airbus A330 Diverts To Dallas After Bleed Air Faults Hit Both Engines",
+     "titolo_it": "A330 Delta devia a Dallas per guasti all'aria bleed su entrambi i motori",
+     "riassunto": "Un A330 della Delta diretto a New York ha deviato a Dallas dopo guasti all'aria bleed su entrambi i motori, con i passeggeri arrivati a destinazione con oltre 11 ore di ritardo su un aereo sostitutivo. Un guasto simultaneo ai sistemi bleed di due motori è raro e interessante per chi studia l'affidabilità dei sistemi.",
+     "fonte": "Simple Flying",
+     "link": "https://simpleflying.com/delta-airbus-airbus-a330-diverts-dallas-bleed-air-faults-engines/",
+     "ora": "2026-12-20T03:29:55+00:00"
+    },
+    {
+     "titolo": "Avio, il razzo di Piazza Affari dai multipli vertiginosi fa rotta sulla Finlandia?",
+     "titolo_it": "",
+     "riassunto": "ItalyPost descrive Avio come il razzo di Piazza Affari, con multipli di borsa molto alti, e si chiede se l'azienda faccia rotta sulla Finlandia. Avio è il principale produttore italiano di lanciatori e le sue mosse strategiche riguardano da vicino l'industria spaziale italiana.",
+     "fonte": "ItalyPost",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQmZxVjlJbUVObTBYX24ycV9iZG5KQ0FzX2xSc1Nsb2d6N3NGZzltUFBNRkFUaXdRanY4b1d4aEM5WC1VNHZ5RXlkUWVmdzhPX21RWDZ4TXZFWFFvVHl1aFowM25xRHM4MllMRUc3UUdYdVdLb0w2Q205aDNZd2VYRW50UXdGUGlKMzBoZzZ0MEdYakh1NTN4YlpNYUxXZWR3cWFfME1iZG9PX1BHSTBieVdnaU95WUJ1U1VyUWloR2l2X2EtZ3Izaw?oc=5",
+     "ora": "2026-12-19T19:00:03+00:00"
+    },
+    {
+     "titolo": "Delta A321neo Diverts After Pilots Report Overspeed In Severe Turbulence Over The Atlantic",
+     "titolo_it": "A321neo Delta rientra per overspeed in forte turbolenza sull'Atlantico",
+     "riassunto": "I piloti di un A321neo della Delta hanno riportato oscillazioni di velocità di 30 nodi in forte turbolenza sopra l'Atlantico e hanno deciso di rientrare negli Stati Uniti. È un caso concreto di fattori umani e di decisione dell'equipaggio davanti a dati strumentali anomali.",
+     "fonte": "Simple Flying",
+     "link": "https://simpleflying.com/delta-airbus-a321neo-diverts-overspeed-severe-turbulence-atlantic/",
+     "ora": "2026-12-20T09:05:05+00:00"
+    },
+    {
+     "titolo": "L'effetto annuncio nei cieli regolati: quanto costa (e a chi serve) il «modello De Biasio» in Enav",
+     "titolo_it": "",
+     "riassunto": "AVIONEWS analizza il modello De Biasio in ENav, cioè l'effetto degli annunci nella gestione dei cieli regolati, chiedendosi quanto costa e a chi serve. Utile per chi segue la governance del controllo del traffico aereo italiano, un settore di interesse anche professionale.",
+     "fonte": "AVIONEWS",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcTd3VUpNSFE5MGlkTG1ucnBDb3J3NWp0MWFEakVfQlpFTS11cGRZZjU3Ym15UkhKMmJXMEloUG9zRkJocnplOGlOTTFhRWhsMEZXUmFNSFpBUVN5SVBSMWxTeHViZWdHdFhwT3lNb2M4ZWdjSkNqU3Q5UjMydEt0MFQxOXZCNDZQWE9JNjI4THNZZHE5ejB4THBTTi1GdjZORDdLNDdNVl83bnRJb01BRTkxQ0xrdXA4UnozZmpoN2RnUkZRdTI5dHJxamhScVVP?oc=5",
+     "ora": "2026-12-19T17:17:13+00:00"
+    },
+    {
+     "titolo": "Air Canada completes the Boeing Dreamliner pack with first 787-10 arrival",
+     "titolo_it": "Air Canada riceve il primo 787-10 e completa la famiglia Dreamliner",
+     "riassunto": "Air Canada ha ricevuto il suo primo Boeing 787-10, completando la famiglia Dreamliner ed entrando nel gruppo ristretto delle compagnie con tutte e tre le varianti. È un indicatore delle consegne widebody in corso nel mercato nordamericano.",
+     "fonte": "AeroTime",
+     "link": "https://www.aerotime.aero/articles/air-canada-boeing-dreamliner-first-787-10-arrival",
+     "ora": "2026-12-20T10:00:58+00:00"
+    },
+    {
+     "titolo": "Francia, incendio in un'importante azienda aeronautica e della difesa: rogo domato",
+     "titolo_it": "",
+     "riassunto": "Un incendio scoppiato in un'importante azienda aeronautica e della difesa in Francia è stato domato. Da monitorare per possibili ripercussioni sulla filiera aerospaziale europea.",
+     "fonte": "Il Sole 24 ORE",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSEZERE9JZW12MjJOdFFhTWg1TXlMRU5HQnRvd1ZwbldUM0Jrb0NtV3R6N0JLbEpKXzBNS1psX1FSSVExY25HZ2tEY011eDV0eUlELXluY0dyRU1Uelo4aHFaZkpQeE14Q0Z3aFR1eG5YWHBrWGNuejdSVWk2QmpPbUZGUzdlUmJuVVB6bkZTazF4WjY5TVZvTG41T0lSWHRJS0QtSkZrbHhwMmljcmJDN3pqSHo0S1c0by03Snl2ZzhJblU?oc=5",
+     "ora": "2026-12-19T13:07:20+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "nome": "AI e tecnologia",
+   "notizie": [
+    {
+     "titolo": "Anthropic frena l’ultimo modello di Claude per non favorire la Cina",
+     "titolo_it": "",
+     "riassunto": "Anthropic introduce restrizioni sulle capacità di sviluppo di Claude per mitigare il rischio di perdere il controllo umano sull'intelligenza artificiale. La notizia è rilevante per lo studente perché tocca temi di sicurezza AI e fattori umani, collegabili a sicurezza del volo e sistemi autonomi.",
+     "fonte": "La Voce di New York",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd0w3Qlo4Snc2OFJ2T3QxT1pXNDJ5aWttNWxCME0tYlBGMWEtSG84SUc2ZGQ4bVFKYzFnd3ZKdW9Fb0dIaTdZUlphUjBqVThMaTBNaV80SlczQ2FMQldidmZxVkFhRjJqUlY5em5UR1BZdC1QaXNSTko2WjJsNWJ1ZzZtXy16V1NnR3BRdnQyYksyMXg2Y29mOWthdV9sUlBlN3d4dFB2aG5fMldEWDJLcQ?oc=5",
+     "ora": "2026-12-19T18:43:53+00:00"
+    },
+    {
+     "titolo": "Gemini Helium è davvero una rivoluzione? Cosa cambia con il nuovo modello di Google",
+     "titolo_it": "",
+     "riassunto": "L'attenzione del mercato si sposta verso l'infrastruttura IA seguendo la traiettoria di SpaceX, con Anthropic al centro, segnalando dove fluiscono investimenti e talenti nell'incrocio tra spazio e intelligenza artificiale. È utile per capire le tendenze del settore e le future opportunità di stage e lavoro.",
+     "fonte": "Libero",
+     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNS1FMWUVLODRWZTVpdGNKVEJxUTluSGU1d095RnFMRUFUMTZJSHQxOVlTUlkweUpKLUlENlc1SE14ZHpiV19BM0ZVNFN6V2FFMmFxbGxZYXhqZkR6aF91V3NCNXMxQUtwNGZSOGh3aDdMNk91aERlWExDTVZnZ0gxd09ZWHlka0VZeUszLXRxRVpIa0ZpdUNFV3o5RdIBoAFBVV95cUxNWEpLa2EyVUJENU40SGcyQ3g1SGVZejFwekhvMG5QLW52aGpWMUtycnN0bmlRbURheXNuVnZ0SXFsMGphbnhXN21KWWFOZm1RR3dWc01ldkNYaWsxTHB5Wi1KNkR3Y3dKNnJnbE5aa0ZDazBxV1B5dFdOLU0zOEZSOHN4X1NZb0NYamhMVkRnRkw1Z3JaUjkwczNNSFZ6TTFw?oc=5",
+     "ora": "2026-12-20T09:30:00+00:00"
+    },
+    {
+     "titolo": "OpenAI pubblica una dimostrazione generata da un modello della congettura sul rango di BSD",
+     "titolo_it": "",
+     "riassunto": "Anthropic organizza un Agents Forum il 9 febbraio a New York, riunendo sviluppatori ed esperti per discutere degli agenti IA e delle loro applicazioni. L'evento offre spunti di networking e visione sulle tecnologie AI emergenti, utili per chi cerca opportunità nel settore.",
+     "fonte": "Unite.AI",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNnlUVE5wY1NhY20yWVFRN1gtMVJxQzlFNzUwOXd5ZGNSUzVBZHUtTmVRenVWVkhTNXBpdVVYQmhzSW0wQ2pCZ0Vjb3VsVnI4ZC0zMm9hb08yRGUzQTZaQ0l4R2hLYm1ES0x3bXdfN1Z5MmR6T3JuYzZqVnlqX3F6YXBjRUhUNjhyNUo5WFpB?oc=5",
+     "ora": "2026-12-20T02:05:11+00:00"
+    },
+    {
+     "titolo": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+     "titolo_it": "",
+     "riassunto": "Viene analizzato il nuovo modello Gemini Helium di Google, valutandone capacità e differenze rispetto a modelli esistenti come Claude. Mantiene il lettore informato sul panorama competitivo dei large language modelli, rilevante per il contesto tecnologico attorno a Claude.",
+     "fonte": "Hacker News",
+     "link": "https://news.ycombinator.com/item?id=50968353",
+     "ora": "2026-12-19T18:29:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "lavoro",
+   "nome": "Università e lavoro",
+   "notizie": [
+    {
+     "titolo": "Macrì (Leonardo): \"\"Al Sud futuro estremamente positivo, in Campania 160 milioni e 300 assunzioni",
+     "titolo_it": "Leonardo: 160 milioni e 300 assunzioni",
+     "riassunto": "Leonardo annuncia 160 milioni di investimento in Campania e 300 assunzioni, creando opportunità di lavoro nel settore aerospaziale.",
+     "fonte": "eg news",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjVpTDZsQTlhQ2ExT3daY3B2N1dUazdkRVZzakJ5M2l0WFVReGhRdjljZnNaWlFublhOb01yZGJpbjNFVUk1eHVpQmI2LU9VQ3BuX0RCTkh5bmZiNFlib183WUdJb21hWml0UmZWbTJ4czM3RVhpa1h1YURTdmV1MGdxLU9tbExEaEJyM3pLVExJTWtCSjR2ZVBPR1ItaWxpZHNveExfVy1GUGtsbFdEYlhMcnI?oc=5",
+     "ora": "2026-12-18T16:30:44+00:00"
+    },
+    {
+     "titolo": "Più droni per un solo carico appeso, senza parlarsi tra loro: la Sapienza ci prova, per ora in simulazione",
+     "titolo_it": "Sapienza simula droni per carico multiplo",
+     "riassunto": "La Sapienza sta simulando droni capaci di trasportare un unico carico, migliorando l'efficienza delle operazioni UAV.",
+     "fonte": "Quadricottero News",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdVEwX0hVLXI2YmJWbldlTTlNY25BLWt1N3lfOU5QdEhzdWZWV0VwZUMtTHdlQ0F2LWRDR0ZTUldLTE5peW9hMmVuX3g2OGhYMjZTdkd1U1liOThMck04NmNLd1pUdFNGQ2N1OFhKTjFYNGJFdUx5LW5GRGVFTnNyQzVOWVUxUTNMR0VCZWhhR2djZXhZQnZuQXBTSGFzMXBYZDM1TGlPTnBBN0g3Z2dWb2NOQzlnQkhDUFRiMDRPU2dnTmVk?oc=5",
+     "ora": "2026-12-18T11:05:00+00:00"
+    },
+    {
+     "titolo": "L’altamurano Francesco Farella premiato alla Sapienza di Roma per il suo progetto di aereo supersonico",
+     "titolo_it": "Premiato Francesco Farella per progetto aereo supersonico",
+     "riassunto": "Francesco Farella ha ricevuto un premio alla Sapienza per il suo progetto di aereo supersonico, dimostrando innovazione in ingegneria aeronautica.",
+     "fonte": "AltamuraLive.it",
+     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcUhKd2k1ZzBPei0zQlY4Z1owM1psR2ZpUng3Y3doR0thX2dUTHNocDY3S1RhUU0wMmpveGJzT0gyajBpSlBBS29VTmh5SGVXTjJadXQ0cW5uakRzT1lpTW16cXdDeFRJNXNoZW1MWmx2c3duenBUeG54UFRBbG9yOEpNcnI3Z2NIdER3THpBQ2NpZmVEOEpZanVKWENWQkdhQmdLd1o2NGlPaVZYdWN4UTZ3ZHNuRllfVGU0ZnNQNnV1Z3pNNWVVa2NZeWxxRF8tcFFj?oc=5",
+     "ora": "2026-12-15T10:18:43+00:00"
+    },
+    {
+     "titolo": "In Italia i droni sono pronti, mancano regole, decreti e contratti",
+     "titolo_it": "Mancano regole per i droni in Italia",
+     "riassunto": "In Italia i droni sono tecnicamente pronti ma servono norme, decreti e contratti per il loro utilizzo.",
+     "fonte": "Quadricottero News",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcmJYU3ZEMEp6a1hsOHhKeTdoTlBZeWx1bXA5Z19ncVhBZU5EVm9ZM3ZmZ212ODFMSHVyMUFDUnk2ZjltWUhzQmZVa05fM2F1b3dRRzdjeXlaaTZRZ3oxUlY0WmxxZlZ4MXNfWEd5YkpvX1Jpa0loblpVMlRpcnhGN2tPTUxTTWM?oc=5",
+     "ora": "2026-12-19T09:19:00+00:00"
+    },
+    {
+     "titolo": "Tirocini CERN di Ginevra 2027: Opportunità di Stage a Breve Termine",
+     "titolo_it": "Stage CERN Ginevra 2027",
+     "riassunto": "Il CERN offre stage a breve termine a Ginevra nel 2027, offrendo esperienza di ricerca e sviluppo anche in ambito AI.",
+     "fonte": "Concorsando.it",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE80aFBfdUhUM2M3SDNUVWZNUVZDTDl1TGlWVVg1aFFnTGU2R0Q2aTZ0cmNTOFJScTg4UnRkX3VtQkVXVnVqWWNpRWZ2eE5XaVp1c1IyOVpybVhRVmxCX1FyYTBDTU80UXI3?oc=5",
+     "ora": "2026-12-16T08:00:00+00:00"
+    },
+    {
+     "titolo": "Ingegneria aeronautica e Coppa America. Il mito “Sai Ambrosini”",
+     "titolo_it": "Mito Ambrosini e ingegneria aeronautica",
+     "riassunto": "Un articolo collega l’ingegneria aeronautica al mito di Sai Ambrosini, evidenziando aspetti culturali e tecnici del settore.",
+     "fonte": "La Nazione",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdFVQMjJEdlo2UTBGcmtDcWlZcHJXRExFbExFV2FjWktibUNrVkR3czRLYmlzbHdrS1VMTVh0WWoxWTRRcEc2bVRWc0M4SzRhWmdQWnA2Z3NnMXVOdFJjRDJCVnU2N2hZRlIwWjhCZlpPSWZUdWJYTWxQYUowdUxJZW5PcmowSWRjUWdCYnRlVTc?oc=5",
+     "ora": "2026-12-16T05:25:38+00:00"
+    }
+   ]
+  },
+  {
+   "id": "mondo",
+   "nome": "Attualità",
+   "notizie": [
+    {
+     "titolo": "Le sponde dell'atlantico sempre più lontane",
+     "titolo_it": "",
+     "riassunto": "Il G20 di Miami è descritto come la pietra tombale delle relazioni tra Europa e Stati Uniti, con le due sponde dell'Atlantico sempre più lontane. Per l'industria aerospaziale europea conta perché una frattura con Washington pesa su difesa, forniture e opportunità di lavoro nel settore in Italia e in Europa.",
+     "fonte": "ANSA",
+     "link": "https://www.ansa.it/sito/podcast/la_scelta_del_direttore/2026/12/18/le-sponde-dellatlantico-sempre-piu-lontane_1666109c-6c19-4f7d-9c7a-39be7775a296.html",
+     "ora": "2026-12-20T10:40:44+01:00"
+    },
+    {
+     "titolo": "Mosca: 'Nuovo attacco ucraino al ponte di Kerch in Crimea'. Tre morti a Zaporizhzhia nei raid russi",
+     "titolo_it": "",
+     "riassunto": "Mosca denuncia un nuovo attacco ucraino al ponte di Kerch in Crimea con oltre 200 tra droni e missili, il traffico ferroviario è di nuovo sospeso, e raid russi su Zaporizhzhia causano tre morti. La guerra dei droni su larga scala guida gli investimenti europei nella difesa aerospaziale, con ricadute dirette su industria e lavoro nel settore.",
+     "fonte": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/20/mosca-nuovo-attacco-ucraino-al-ponte-di-kerch-in-crimea.-tre-morti-a-zaporizhzhia_ca74d820-52a3-4a4c-9aef-e4a6f02d7e35.html",
+     "ora": "2026-12-20T11:38:18+01:00"
+    },
+    {
+     "titolo": "Servizi USA: Russia dietro l'esplosione mortale in fabbrica serba di esplosivi",
+     "titolo_it": "",
+     "riassunto": "I servizi USA attribuiscono alla Russia l'esplosione mortale in una fabbrica serba di esplosivi, mentre Belgrado definisce inaccettabili speculazioni e retorica politica sulla sofferenza umana. Per l'Europa è un caso di guerra ibrida che riguarda la sicurezza degli impianti industriali e della difesa.",
+     "fonte": "Euronews",
+     "link": "https://it.euronews.com/2026/12/20/servizi-usa-russia-dietro-lesplosione-mortale-in-fabbrica-serba-di-esplosivi",
+     "ora": "2026-12-20T08:09:03+01:00"
+    },
+    {
+     "titolo": "Guterres lascia l'ONU: un decennio di progressi e fallimenti sul clima",
+     "titolo_it": "",
+     "riassunto": "António Guterres lascia l'ONU dopo un decennio in cui è finita la benzina con piombo ed è cresciuto il boom delle rinnovabili, mentre la lotta alla plastica si è fermata. Il bilancio climatico conta per l'aviazione, chiamata a decarbonizzare tra carburanti sostenibili e regole sulle emissioni.",
+     "fonte": "Euronews",
+     "link": "https://it.euronews.com/2026/12/20/guterres-lascia-lonu-un-decennio-di-progressi-e-fallimenti-sul-clima",
+     "ora": "2026-12-20T07:02:27+01:00"
+    }
+   ]
+  }
+ ],
+ "fonti_giu": [
+  "ESA: HTTPError"
+ ]
+}
