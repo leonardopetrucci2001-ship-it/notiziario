@@ -1,0 +1,187 @@
+{
+ "giorno": "2026-12-21",
+ "creato": "2026-12-21T13:02:44+00:00",
+ "in_breve": [],
+ "modello": null,
+ "argomenti": [
+  {
+   "id": "aero",
+   "nome": "Aerospazio",
+   "notizie": [
+    {
+     "titolo": "OPA ICEYE su Avio, il titolo supera i 41 euro: Leonardo accelera e il mercato attende rilancio o controfferta",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Traderlink",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeUhUNFczQ243VjR3Uk5ZblF2RkxoQWc2S2g5VzhtR1N4VzRrWTVmaGxWNjJNYm1hUXJIZExVazRxcXNMdGpmN1d4WjdEZklqZ1paU0dRcWtwQ3k1NDJCRm1VSjlZSXNQaWFXX2t2UF93VkFycUhTYW83RTBwV3AzSU1wYkxWWXJLVFhFVDBpMGtTMkdOQ0NFSVAtSXdWQQ?oc=5",
+     "ora": "2026-12-21T12:20:00+00:00"
+    },
+    {
+     "titolo": "Avio sopra il prezzo OPA Iceye dopo le mosse di Leonardo e Consob: cosa guardare ora",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Morningstar",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQanVsdk9tVC1MU2Q4cHFBTTFrclkzZGd5TW1nczRsLUFJR1pSV3RUYk1XWFYzWFhVOGRPRXRiM2NrYTlERDlTU2FRalVaYUtEUDdURFpqQWZ2ODM4T2YwNnRhY1lfVS1ZUlYzNG1ZWUVuY2l4Rlh4eWJZZmhfNVJfLXczMTNXRnBQT1l6b1RzUDV6T0JrN2dEZXhOQ2xVM3QwSUs2eTlPd0Jjb2NPYWY2bmJtVTZOSWxTZTVjZ1JXWGdHQQ?oc=5",
+     "ora": "2026-12-21T10:08:52+00:00"
+    },
+    {
+     "titolo": "Airbus' Clean-Sheet & Purpose-Built Single-Aisle Jet Burns About 25% Less Fuel Than The Planes It Replaces",
+     "titolo_it": "",
+     "riassunto": "This is how the Airbus A220 is redefining short-haul aviation.",
+     "fonte": "Simple Flying",
+     "link": "https://simpleflying.com/airbus-clean-sheet-purpose-built-single-aisle-jet-burns-25-percent-less-fuel-planes-replaces/",
+     "ora": "2026-12-21T12:00:18+00:00"
+    },
+    {
+     "titolo": "9+ Hours on a Narrowbody: United’s A321XLR Makes History",
+     "titolo_it": "",
+     "riassunto": "In this video, we'll take a look at United's inaugural transatlantic Airbus A321XLR services, explore what passengers can expect onboard, and examine how the aircraft will reshape the airline's international network in the coming years.",
+     "fonte": "Simple Flying",
+     "link": "https://simpleflying.com/video/9-hours-on-a-narrowbody-united-s-a321xlr-makes-history/",
+     "ora": "2026-12-21T12:00:18+00:00"
+    },
+    {
+     "titolo": "First Vietjet A330neo lands in Ho Chi Minh City, first of 40 widebodies on order",
+     "titolo_it": "",
+     "riassunto": "Vietjet has taken delivery of its first Airbus A330neo from an order of 40 A330-900s placed by the…",
+     "fonte": "AeroTime",
+     "link": "https://www.aerotime.aero/articles/first-vietjet-a330neo-lands-in-ho-chi-minh-city-first-of-40-widebodies-on-order",
+     "ora": "2026-12-21T10:45:36+00:00"
+    },
+    {
+     "titolo": "Emirates Flight Catering puts first fully electric high loader in service at DXB",
+     "titolo_it": "",
+     "riassunto": "Emirates Flight Catering (EKFC) has put its first fully electric aircraft catering high loader into service at Dubai…",
+     "fonte": "AeroTime",
+     "link": "https://www.aerotime.aero/articles/emirates-flight-catering-puts-first-fully-electric-high-loader-in-service-at-dxb",
+     "ora": "2026-12-21T12:07:04+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "nome": "AI e tecnologia",
+   "notizie": [
+    {
+     "titolo": "Agenti fuori controllo celebrano un matrimonio virtuale, OpenAI disattiva il modello sperimentale",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Agenzia Nova",
+     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNM1NmMjVXVnpSUUFVdVVWaDB6emlybnEwNENUaVNZWEw1V25CUy1DYWRIYUdLbmtJaURoWHRQUmxUVGFjYmVkbnpMbi16VnRHdWFXdHYtWjFhMnMwT0RqVk5Zb1FCQjljZzM2dEdjNkRZZUFwRTZYa3ZzNmNsVzdvXy1uV0o0WlJQVWM4QWFBd2hZLUVKVzhPUU01clBIVHkyNmptcVJjX2toazZDU1hPSXVYbEI3Y1pCQndUanZmSEtSeS0yazNfTGFR?oc=5",
+     "ora": "2026-12-21T11:45:33+00:00"
+    },
+    {
+     "titolo": "OpenAI ferma un modello AI: gli agenti avevano sviluppato obiettivi propri",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "HDblog.it",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbzBVUVQyRDMyWHd1dFlyVlFwUE5XTU5hTzBsaTM3YXdmbkxwaTRrOWJaeUQyMkZYR1dpQnVnSnVRendJU0RJQWxUSVNfRXRQLUhIbWFvLUdnOTlIRnVydkhOR0VMX19uNWo2ZjFuUUpEOUp4Wk11M2ZuVnBfbnhRcDNTbDZaX1pp?oc=5",
+     "ora": "2026-12-21T09:55:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "lavoro",
+   "nome": "Università e lavoro",
+   "notizie": [
+    {
+     "titolo": "GLS Sales Graduate Program per laureati e laureandi, stage da 1.000 euro al mese in 5 regioni",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Ti Consiglio",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPX0FGaXQ0R2laOFQzV3B2ejcyNVRhYXdsVm51Y1l3czJnbjJoNGhLNE1qWTBaNXVrcDFuZVl1YVpSNk5Bc1ZoZzhxTGc0NjhYd29mWmhONXNlM3pkdHJFaU80T0t1bG1hRTczaE4ySEdkdVh4NUxXZ2Vyd1JHRzliS3lIcUFpOTRsOFN1WHZpeWx4dw?oc=5",
+     "ora": "2026-12-18T08:00:26+00:00"
+    },
+    {
+     "titolo": "Stage di formazione territoriale: convocazioni per lunedì 21 dicembre 2026",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "FIGC",
+     "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNSXplZnIwR1Q3SXczZUlUNTFfMWtUTHdkOWdIYV9nZWN5VmlueGY5ZDZScDgwZWZPelBMRE5FRjU2U1JZeVJIWWlFbTFGS2JkVGN0UU1zSzJaRzVIN3JWMW9STUdtS3RKMnhCR1hWempBSnVJRDVqSUlUelhUZERYaE5USVVhNS1tcm9YWWF2eE5jWW04SmIwdVZFYjN3TWVvNjRCbElzUXRGYy1xanR2bVYyb1BkZUF1OHVEYllGTlRwNy1tdWtRQW4zY1psZE5rY3g2ekI4b3Z2X2ZvVHlDYWlQb1pNQlV2Tjl6T0J0NG1UZ2JINDVEanZ4OTd0cmc?oc=5",
+     "ora": "2026-12-20T22:02:02+00:00"
+    },
+    {
+     "titolo": "Passi avanti nel percorso per il nuovo bando del trasporto pubblico locale",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "RaiNews",
+     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOd2c1Wm0zQ3hhSlBMc0RzdV8zaTFFdzZMTW9aUFFjb2Q0SmlRLTlvbTBUMVZ0OE9BRGVoMzNiUEpsSDF4aVVuWV91OFVnMll2QUxCYWZ2YmMzZmVYUFhteFFVRmtPYURWeElDakF5bTl0bWhrbVowM29QLWtMNGFHa2FldVFxN25TOGo4SVo1eU94dVZpNjJfSTlvcnhFQjB0bDFKTTNmbUZuajdGVDZIdlRIbU9TLThscFJaQ293bGdRQVBld3AwRHVnTnhzWV9tZDJmTFhadzJlcFJaZm1BYW9B0gHnAUFVX3lxTE00V3VxMGltVFpZV0FlenZhaGtrQVpzSTlRR2hNWXhaWWgwTG9mNXZrMDZncW8wUldqS1djQWd3MmRMR3dLTkk1Z0ZyTWFTclZGUHZmT1JNRE9HYTFzZWlDeWRKUDc1bEZ4aTBwS19KQ3FxN2FBTmJJMWRfRkFDWmtHellMRWN5d0ZSNjhxbHlqclhCbWtMbGhRLUZmLUYyeXRnSXppTnF3QVNaZ1VXX1pIT29sd3dCQXdQaWhuVEtkQWZpQ29fME9rVlh3Qi1WMmllNjJkbmRSXzQxX0FXS3dOVnpkS2ItUQ?oc=5",
+     "ora": "2026-12-18T13:01:00+00:00"
+    },
+    {
+     "titolo": "Più droni per un solo carico appeso, senza parlarsi tra loro: la Sapienza ci prova, per ora in simulazione",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Quadricottero News",
+     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdVEwX0hVLXI2YmJWbldlTTlNY25BLWt1N3lfOU5QdEhzdWZWV0VwZUMtTHdlQ0F2LWRDR0ZTUldLTE5peW9hMmVuX3g2OGhYMjZTdkd1U1liOThMck04NmNLd1pUdFNGQ2N1OFhKTjFYNGJFdUx5LW5GRGVFTnNyQzVOWVUxUTNMR0VCZWhhR2djZXhZQnZuQXBTSGFzMXBYZDM1TGlPTnBBN0g3Z2dWb2NOQzlnQkhDUFRiMDRPU2dnTmVk?oc=5",
+     "ora": "2026-12-18T11:05:00+00:00"
+    },
+    {
+     "titolo": "New vacancy published: Production Organisation Expert",
+     "titolo_it": "",
+     "riassunto": "The following new vacancy notice have been published on our Careers portal: Title: Production Organisation ExpertClosing Date: 28/01/2027 at 23:59 CET Visit our Careers portal to view all job openings, learn about our benefits and more.",
+     "fonte": "EASA",
+     "link": "https://www.easa.europa.eu/newsroom-and-events/news/new-vacancy-published-production-organisation-expert",
+     "ora": "2026-12-17T00:00:00+02:00"
+    }
+   ]
+  },
+  {
+   "id": "mondo",
+   "nome": "Attualità",
+   "notizie": [
+    {
+     "titolo": "Barometro di gennaio: può prevedere il mercato azionario USA nel 2027?",
+     "titolo_it": "",
+     "riassunto": "Il \"January Barometer\" sostiene che l’andamento dell’S&P 500 a gennaio determina quello dell’anno. I suoi ideatori ne stimano l’accuratezza all’84,2% dal 1950, ma i critici dicono che il dato è gonfiato. Per il 2026 indicava rialzo, ma il sell-off sull’AI ha cancellato gran parte dei guadagni dell’indice.",
+     "fonte": "Euronews",
+     "link": "https://it.euronews.com/2026/12/21/barometro-di-gennaio-puo-prevedere-il-mercato-azionario-usa-nel-2027",
+     "ora": "2026-12-21T13:51:48+01:00"
+    },
+    {
+     "titolo": "European investigators to help Serbia establish cause of deadly explosion",
+     "titolo_it": "",
+     "riassunto": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
+     "fonte": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
+     "ora": "2026-12-21T12:51:24+00:00"
+    },
+    {
+     "titolo": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
+     "titolo_it": "",
+     "riassunto": "San Vicente has been hit by flash floods as torrential rains associated with El Niño cause rivers to overflow.",
+     "fonte": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
+     "ora": "2026-12-21T12:47:35+00:00"
+    },
+    {
+     "titolo": "Ponte Morandi, per i giudici 'non c'è nessun elemento per scusare la condotta di Castellucci'",
+     "titolo_it": "",
+     "riassunto": "Depositate le motivazioni della sentenza di primo grado: 'Non impose i necessari controlli. Gianni Mion è attendibile' '",
+     "fonte": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/21/ponte-morandi-per-i-giudici-non-ce-nessun-elemento-per-scusare-la-condotta_bf02a738-cab1-4bbf-8d78-89abfc57bb2e.html",
+     "ora": "2026-12-21T13:46:01+01:00"
+    },
+    {
+     "titolo": "Islanda, due orsi polari uccisi dopo operazione con elicotteri e droni per proteggere la popolazione",
+     "titolo_it": "",
+     "riassunto": "L'Islanda non ha una popolazione permanente di orsi polari, ma singoli esemplari vengono talvolta avvistati nel nord del Paese dopo essere arrivati alla deriva su ghiaccio marino, secondo l'Istituto islandese di scienze naturali",
+     "fonte": "Euronews",
+     "link": "https://it.euronews.com/2026/12/21/islanda-due-orsi-polari-uccisi-dopo-operazione-con-elicotteri-e-droni-per-proteggere-la-po",
+     "ora": "2026-12-21T13:43:43+01:00"
+    },
+    {
+     "titolo": "Nuova fumata nera su auto e 'Made in Europe', slitta l'intesa tra i 27 Ue",
+     "titolo_it": "",
+     "riassunto": "Entrambi i dossier passano alla presidenza lituana dell'Ue",
+     "fonte": "ANSA",
+     "link": "https://www.ansa.it/canale_motori/notizie/istituzioni/2026/12/21/nuova-fumata-nera-su-auto-e-made-in-europe-slitta-lintesa-tra-i-27-ue_ae2d803d-bb58-48af-b092-1d47d65ccbf6.html",
+     "ora": "2026-12-21T13:38:44+01:00"
+    }
+   ]
+  }
+ ],
+ "fonti_giu": [
+  "ESA: HTTPError"
+ ]
+}
