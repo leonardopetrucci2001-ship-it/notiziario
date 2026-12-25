@@ -1,0 +1,247 @@
+{
+ "giorno": "2026-12-25",
+ "creato": "2026-12-25T12:16:34+00:00",
+ "in_breve": [
+  "Leonardo assume 300 persone in Campania.",
+  "Avio partecipa alla nuova competizione spaziale italiana.",
+  "Anthropic vuole imporre restrizioni al modello Opus."
+ ],
+ "modello": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free, nvidia/nemotron-3.5-lightning:free, nvidia/nemotron-3.5-super-vl:free",
+ "argomenti": [
+  {
+   "id": "aero",
+   "nome": "Aerospazio",
+   "notizie": [
+    {
+     "titolo": "Here’s How Much Bigger The Boeing 777X Is Compared To The Airbus A350",
+     "titolo_it": "Boeing 777X vs Airbus A350: dimensioni a confronto",
+     "riassunto": "Il Boeing 777X risulta più grande dell'Airbus A350, ma presenta ancora alcuni aspetti da risolvere. Rilevante per il confronto tra i prossimi aeromobili wide-body.",
+     "fonte": "Simple Flying",
+     "link": "https://simpleflying.com/boeing-777x-airbus-a350-bigger/",
+     "ora": "2026-12-24T22:30:17+00:00"
+    },
+    {
+     "titolo": "Sciopero aerei 15 gennaio 2027: ENAV, Techno Sky, scali coinvolti, fasce ENAC e rimborsi",
+     "titolo_it": "",
+     "riassunto": "Sciopero del 15 gennaio 2027 coinvolge ENAV, Techno Sky e diversi scali, con fasce ENAC e rimborsi per i passeggeri. Importante per chi segue l'ATM e l'operatività aeroportuale in Italia.",
+     "fonte": "missionline",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTmNheTFGQ3pidFBPQlBFdHlYUFF6OFpaeVJ2WFQxNS1uSTJfaEI4UHJJVklHRGJORERTWGRmazN3X3g0aTRkVEF5UDhvSkgxYzhfeUNCNG8zNW5IY1JYT0hBbXdZT0JPbElvMkY4aXZ3dFUxdWNpaEk4UlR6M1VLNl9PYUxZT2NIZUpRbnY3b0ZoVGdVNGc?oc=5",
+     "ora": "2026-12-24T18:59:10+00:00"
+    },
+    {
+     "titolo": "The Boeing 787 Dreamliner Was Introduced 15 Years Ago, But It Is Still Opening Up New Global Routes For Airlines",
+     "titolo_it": "Boeing 787 Dreamliner: 15 anni e nuove rotte globali",
+     "riassunto": "Il Boeing 787 Dreamliner compie 15 anni e continua ad aprire nuove rotte globali per le compagnie aeree. Esempio di successo industriale e impatto operativo nel settore aeronautico moderno.",
+     "fonte": "Simple Flying",
+     "link": "https://simpleflying.com/787-dreamliner-introduced-15-years-ago-still-opening-new-global-routes-airlines/",
+     "ora": "2026-12-25T00:00:17+00:00"
+    },
+    {
+     "titolo": "Dalla Luna ad Avio: la partita italiana nella nuova competizione spaziale",
+     "titolo_it": "",
+     "riassunto": "Dalla Luna ad Avio: la partita italiana nella nuova competizione spaziale. Interessante per chi segue l'industria spaziale italiana ed europee e le opportunità di carriera.",
+     "fonte": "Agenzia Nova",
+     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQWJSMjlaaHJLWF8ybTRpN2pYQl9aZG5rLXVRTl9JRGRnWXJvX0RubjF0QmppYURkcUgwTGUyNXNLdENYN01VZS1ZVDJRamk4LWFlYUl4OGJNd3BHVWxiNUc1TldSMHpmdEtHU0RBRW5BLS1LZVhjOFA3cjVKX0NWZnMxNlVzazRvOXBxVEpneWZkZ3NPY3VsYlpnOFNoQ3VLTjc4cy1GdTJwdw?oc=5",
+     "ora": "2026-12-24T23:00:33+00:00"
+    },
+    {
+     "titolo": "ENAC, torna Zaccheo? Il totonomi per la presidenza",
+     "titolo_it": "",
+     "riassunto": "Si discute della possibile riconferma o nuovo nome alla presidenza ENAC, con il nome di Zaccheo al centro del totonomi. Rilevante per chi cerca opportunità nel settore regolatorio e della gestione aeroportuale in Italia.",
+     "fonte": "Policy Maker",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMm5rbDBXT00xQnlXVHVzdHZMSE1vak1UcVBqdmg5dnVaU0ZZNGJidEF2YV9lQmtGNTJQY2JtNU80TlBYbkhsRkFQYlYwU1FjdjhLYzQxeVVBcnJKdWtyVEVJcm9GeEJKSVY5VmZSNm4tN1drVHlDNUlzQWNVcFo0UEFKaGY4bXRJd1Z0YXJicw?oc=5",
+     "ora": "2026-12-24T15:48:58+00:00"
+    },
+    {
+     "titolo": "Is It True That The McDonnell Douglas MD-11’s Tail Engine Makes It Difficult To Fly?",
+     "titolo_it": "McDonnell Douglas MD-11: il motore al timone rende difficile il volo?",
+     "riassunto": "Il motore posteriore del MD-11 non rende l'aereo più difficile da pilotare, ma scelte ingegneristiche ne hanno migliorato l'efficienza. Offre uno spunto tecnico su progettazione aeronautica e fattori umani di volo.",
+     "fonte": "Simple Flying",
+     "link": "https://simpleflying.com/mcdonnell-douglas-md-11s-tail-engine-difficult-fly/",
+     "ora": "2026-12-25T10:09:56+00:00"
+    },
+    {
+     "titolo": "50 American Airlines Passengers Give Up Seats On Shanghai Flight After Offers Hit $8,000",
+     "titolo_it": "50 passeggeri American Airlines rinunciano al posto su volo Shanghai per offerte da 8.000 dollari",
+     "riassunto": "50 passeggeri American Airlines rinunciano al posto su un volo per Shanghai dopo offerte fino a 8.000 dollari, ma subiscono ulteriori ritardi per la Cina. Evidenzia problematiche operative, gestione overbooking e affidabilità dei collegamenti intercontinentali.",
+     "fonte": "Simple Flying",
+     "link": "https://simpleflying.com/american-airlines-50-passengers-seats-shanghai-flight-8000/",
+     "ora": "2026-12-25T09:00:17+00:00"
+    },
+    {
+     "titolo": "Top 10 Busiest US Transatlantic Routes In 2027",
+     "titolo_it": "Top 10 rotte transatlantiche USA più trafficate nel 2027",
+     "riassunto": "Le rotte transatlantiche USA più trafficate nel 2027 sono guidate da New York, mentre Heathrow è destinazione in nove casi su dieci. Panoramica delle principali direttrici di traffico aereo internazionale e tendenze di domanda.",
+     "fonte": "Simple Flying",
+     "link": "https://simpleflying.com/top-busiest-transatlantic-routes-2027/",
+     "ora": "2026-12-25T09:00:17+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "nome": "AI e tecnologia",
+   "notizie": [
+    {
+     "titolo": "L'AI limita se stessa (per il bene comune): Anthropic vuole imporre restrizioni al suo ultimo modello Opus",
+     "titolo_it": "",
+     "riassunto": "Anthropic ha deciso di imporre restrizioni al suo modello Opus per limitare comportamenti indesiderati, un passo importante per la sicurezza e l'affidabilità dei sistemi AI impiegati in ambito aerospaziale.",
+     "fonte": "Fortune Italia",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOV0djakdCN2FMNGUwR095Y3JWUDlCbnFCRjc1UzFKckNuNE9kY3lxUVpvaFQyOExFYXJJT3h4dDhNWEhMWjNJcGd5S082dnJ0WGVKTGxKbExVVmY0RWhIbWxSdnFBODhEbFhmaGJpZ0lWNm82OWoxZ3lCOWpFaGRGa243d1NUSnJkNXNnUi1HZ2gxNWg4d1RFWXlmenRkZEZxU25RaTRSMTFNQ182X2VqQ2czbjRCNngyX0Y5WmFMTXlsSGItdk5rLU5MV2s2OGhNU3I1b2g5cWw?oc=5",
+     "ora": "2026-12-24T13:35:29+00:00"
+    },
+    {
+     "titolo": "Anthropic, METR rileva rischi nei sistemi di controllo dei modelli AI",
+     "titolo_it": "",
+     "riassunto": "METR ha rilevato rischi nei sistemi di controllo dei modelli AI, indicando la necessità di monitorare costantemente le performance dei modelli per prevenire incidenti critici.",
+     "fonte": "HDblog.it",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdGdNMV9HN2JmOERDOUVlR0JkZl9PdkVoamU2TFE5X2RlYy0xcWZ1OVRBT0p2UHdWVjlTUkI4WGxSYkdOcFAwbzBOUVJVTjVNa2dydksyNUtRSTRMTl9oVEx3SmVMSjFjY1R0U3VvYW50Q19lNmFGUGFubENPUlhSTXVveEdKU3NGY01WUjhGdl8yVmlGVldv?oc=5",
+     "ora": "2026-12-24T17:35:00+00:00"
+    },
+    {
+     "titolo": "Claude 3D Builds vs Apollo World: giocattolo vs modello di traffico",
+     "titolo_it": "",
+     "riassunto": "Claude 3D Builds è stato confrontato con Apollo World, un modello di traffico, evidenziando la differenza tra un prototipo e un sistema di gestione del traffico, utile per valutare l'uso dell'AI in ATM.",
+     "fonte": "OrcaRouter",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wcnNRMnhyM3NMYmtPNTRWaW5ialAtalZ4V1hYNjRrSDNNSU1QS0VzU3BHcVBRMUh2eUV3ZW0zbnRpS0U3alR1Um5tTG0zZnBOdDZnWWlPeU1lZ2wyMUVjSF9Vek1OckFIZUlyRnY2ZlphckNh?oc=5",
+     "ora": "2026-12-24T20:07:13+00:00"
+    },
+    {
+     "titolo": "OpenAI rivede il caso A Sonnet for Another Machine e riapre il tema del controllo",
+     "titolo_it": "OpenAI riapre il dibattito sul controllo dell'IA",
+     "riassunto": "OpenAI ha riesaminato il caso A Sonnet for Another Machine e ha riaperto il dibattito sul controllo dei modelli, mostrando l'importanza di gestire attentamente i comportamenti delle IA.",
+     "fonte": "remio",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOGdGVFMzY2pKcWhoMmhjWW1OaThHR2JkRlVMN0NjWkJ3cjVidHBKS2RmR3JhbHByeTZIZ0t3NEY1VzBlUVNicGI1ZDVYT3JzNXhKdHdxcWIzOWVDRFBUeHFkcTJaTFVlRWJJNlhzY2JSbldpVFB2dGwtLXBZcGVBeE51SFM0VFUtdnp6T3NzYw?oc=5",
+     "ora": "2026-12-25T11:18:44+00:00"
+    },
+    {
+     "titolo": "Claude ora scrive a Claude: i progetti possono scambiarsi messaggi",
+     "titolo_it": "",
+     "riassunto": "Claude ora permette a progetti diversi di scambiarsi messaggi, facilitando la collaborazione tra agenti AI, un aspetto rilevante per sistemi multi‑agent in applicazioni aeronautiche.",
+     "fonte": "Hardware Upgrade",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMl9QbW92eWNWVkRwUHNYU25oS3VyMzdaeUV6UWVYeWowTUp6VmRaOFFFckFINHh3QmU5WTBiaDh4M0pfWmpWQkk1TkhqQ2RqYVZpRXdianlneG9fWkU5SkNtSXd4ZzNqWUhXT1NQZWZIVFF0RURrRm04SndhODBkQi1qUlJDTkRLckhiVllZUGRwR3BLRGV4R3pRN2I4ZmNzZEFHcU1qbnhDU0tpUDh0Xw?oc=5",
+     "ora": "2026-12-25T10:07:01+00:00"
+    },
+    {
+     "titolo": "Claude Code 101 in italiano, le lezioni del corso di Anthropic con i video",
+     "titolo_it": "",
+     "riassunto": "Claude Code 101 offre un corso in italiano con video per imparare a usare Claude per la programmazione, una risorsa pratica per chi vuole sviluppare tool AI nel settore aerospaziale.",
+     "fonte": "Pasquale Pillitteri",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQeE5OU0Rrd3UxSVJ4NkhfMUF1Ui1mQ1NYOElMWl9iNzQ1bkR0NW9ycXlnVXBSZGlhWXB0azFueE9oQzhaSElLMG5tSEpKV2dmdUd3S1J2bEltaGN6LUR4bzdpMFVkOTNYRk8zYjVtb1hPbHZ2V1FpSll5ZVBUZ0pYVTZGX3BuUHBCRmhlWU9B?oc=5",
+     "ora": "2026-12-24T20:02:25+00:00"
+    },
+    {
+     "titolo": "OpenAI ha ripreso l’operatività del modello di IA dopo l’incidente legato al \"matrimonio\" degli agenti",
+     "titolo_it": "",
+     "riassunto": "OpenAI ha riavviato i test del modello sperimentale EIM‑1 dopo una pausa dovuta a un incidente legato a un matrimonio virtuale tra agenti, dimostrando l’importanza di testare rigourosamente i modelli prima del déploiement.",
+     "fonte": "Incrypted",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ3M3ZmZyNzJLaXNfVFZQckNnSlhubnlReU40ZWpsVVFRcDA1OXpNRGVHX2NkNVA5a0l4Z3czSG50MTR0WHFPVXdUNExjVVd0dUJ5aDg2TlhXWlBDNnBvbVFuT3Q2TjJpN2E3TU1XbmpZbEJHUmNzQ0lXeGdVVmJ1RV9rb3lQNUhKazNSSzA3SXNwLUd2cGJSeTJHbktoOXJJWldwYUplLWJnUFo1TjNiZ1B0ZVlTclNJX3ZiN1ZHN01nUQ?oc=5",
+     "ora": "2026-12-25T08:14:56+00:00"
+    },
+    {
+     "titolo": "La stirpe del Modello 4 di Claude Opus 5.6: è tornato \"Claudeslop\"?",
+     "titolo_it": "",
+     "riassunto": "La stirpe del Modello 4 di Claude Opus 5.6 è tornata, indicando che Anthropic ha rilasciato una nuova versione del modello, utile per conoscere le ultime capacità dei sistemi AI.",
+     "fonte": "OrcaRouter",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE13b2VaYXNrRmEyb2tpbmhPZVB4Q095dHNuTkphSThOdnFELTRhM04tdFFjbHFVcnl5b3Y0TGlSYUdCbi1aODF6U0lYMGNfUEZndzVINldYWjlmcmw1MmlGYzhpWTRZX1V2Nnd0c1NtVVRONUptQ0Nud0FB?oc=5",
+     "ora": "2026-12-25T09:34:52+00:00"
+    }
+   ]
+  },
+  {
+   "id": "lavoro",
+   "nome": "Università e lavoro",
+   "notizie": [
+    {
+     "titolo": "Macrì (Leonardo): \"\"Al Sud futuro estremamente positivo, in Campania 160 milioni e 300 assunzioni",
+     "titolo_it": "Leonardo: 300 assunzioni in Campania",
+     "riassunto": "Leonardo annuncia 300 assunzioni in Campania, offrendo posti di lavoro nel settore aerospaziale a laureati.",
+     "fonte": "eg news",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjVpTDZsQTlhQ2ExT3daY3B2N1dUazdkRVZzakJ5M2l0WFVReGhRdjljZnNaWlFublhOb01yZGJpbjNFVUk1eHVpQmI2LU9VQ3BuX0RCTkh5bmZiNFlib183WUdJb21hWml0UmZWbTJ4czM3RVhpa1h1YURTdmV1MGdxLU9tbExEaEJyM3pLVExJTWtCSjR2ZVBPR1ItaWxpZHNveExfVy1GUGtsbFdEYlhMcnI?oc=5",
+     "ora": "2026-12-23T02:40:32+00:00"
+    },
+    {
+     "titolo": "Concorso Accademia Aeronautica Militare 2027 per 150 Allievi: Bando per diplomati",
+     "titolo_it": "Concorso Accademia Aeronautica Militare 2027",
+     "riassunto": "Il concorso dell'Accademia Aeronautica Militare 2027 prevede 150 posti per diplomati, aprendo una carriera nel settore aeronautico.",
+     "fonte": "Ti Consiglio",
+     "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQUIwZU92aEJMMjRGcHpPUVlfeXJRQ0QyNG9QZTEtTnY3RWUzdXMzUlBwSmFYLVFOd3I5VDdENG1kNm9LT1hjOXFSR05oWUFkVVlmb2lDbFNzN1NuaFRwRHMwZFlBdWV5WXc2QmtfbFNQdmVqNTl1bHZ2a0tCUDd2R2dJS1lZa0tFTGpKMGJvSnBwRUV3VjhLaXYyWjNCUQ?oc=5",
+     "ora": "2026-12-22T10:50:55+00:00"
+    },
+    {
+     "titolo": "ENAV_Am Call 7.1, Jan 2027",
+     "titolo_it": "ENAV Am Call 7.1",
+     "riassunto": "ENAV pubblica la call 7.1 per gennaio 2027, offrendo posizioni nel traffico aereo.",
+     "fonte": "Milano Finanza",
+     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUU9SZVNVTEh5N1Z2N2g3SnVNR1VscF9UVF9XcXprbHRjd2dpTmJaTDVreWFRR05iNkJpY2ZvWGJtRWJNZy1yNm1FRldQNVE5WEZqbXNQWVM0SktXM0RVZmV6dnNoMFd6N1l4U0RDNXc3QzVKNjFNbG16bnQ5MTEwMG9NQWRjd3hMMVk4?oc=5",
+     "ora": "2026-12-24T03:21:12+00:00"
+    },
+    {
+     "titolo": "Sapienza Foiling Team: dall’università alle regate, la sfida degli studenti che progettano barche volanti",
+     "titolo_it": "Sapienza Foiling Team",
+     "riassunto": "Il team Sapienza Foiling sviluppa barche volanti, dando agli studenti esperienza pratica di ingegneria aerospaziale.",
+     "fonte": "Corriere dello Sport",
+     "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxONXloTk1sa3kwUE9SNG9CZUV4VlZ3dzR1akJKSTJiRHktYnZSakthU1pCSko0dDBKMVNaVzNfYkR5VzZzV3dkSDdha2VNR0JmQTNPdnJPYk5MT055YkRTR3c0dE5mZTBYX1dWQTkwNnRnYmJ2R0Q2WEhKdWJfYnVOalFLcU41UVhLblIxUkVCS3BVQTF5SmxoQXFDaVFjTWdyN1ZlbTBfOE9YVnl2cVprVVVhcTFYZ1FvTmpuVUpjcEJ0ZDlhLUVoUUtJb0wzYkIzVjlBWmxLY1NWNW1zUXgwTzVOcWxPaWV0YzJRYlNyM0VHcGtvUE5aWUlZYWFuSXEwM0RqTXNaQlJlNEhuM3BKM05IcjJsMzFuYThMcGVhNmnSAaMCQVVfeXFMT0YwcnNDQjdEcFUwN21uTVpFVWdPRFV1ak5tODVPMDFxYlJzZC1DeklvVVk5UnAxT3BPeTZtTGZLVzMwUENOUlloUHV3WXhQV295cVNHZE1OakN4RVdfZFdGSFRvNDFLVEp3R3hJUW9aeVBXalpnbnpyQUdWU29jUEJsRzBpbHpRZDA3QUZaY2c4TW1jaVIwYW1LeEdpcmE5NEo3NlhFMWxMaUNPUEg3NlptZ3F5Z09vQW5yYlo0c2Z5LVZRZkQwOXpRaEFyT0hqS0RuRWV2Zy1FVV95MzdrYkNPTjJFUkd6dGl1YnBlYmJ3VU1kazh2TXZyOXlNRHBTemZFY25YOUlHQjR6N21uWHl3NDVNbndnVVhfNDluWWdjY1B3?oc=5",
+     "ora": "2026-12-23T14:11:05+00:00"
+    },
+    {
+     "titolo": "Aeronautico Baracca di Forlì: consegnati diplomi e borse di studio",
+     "titolo_it": "Diplomi e borse Aeronautico Baracca",
+     "riassunto": "Allievi dell'Aeronautico Baracca ricevono diplomi e borse di studio, sostenendo la formazione aeronautica.",
+     "fonte": "News Istruzione",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQU3QzUEhEUkdGaDNJa093YmNEMDZLN0I1SDhGY1k0OERWMVhTaTNLdi1sLW1tS1k2WFpBekdUT2tiSjVtZVl6ejh5cGJHc252Y05JZ2NrdktIU1RGc0xzVndlYXpWdFpTbDR1dkVFeHRpWkhoUEhnRXVVNUk4NWVwMXVGNzhUc1FMdG5lS09HNXrSAZYBQVVfeXFMUExqQXBTbURPd2YzUkVzNGhJb0V1UGVhaUpTbURuckkzWjFvSDg3TTdTb3N5QlUwaWtUbmhscEhQaXRjUFY1dUFqQkRNYl9xYWpsbFZlY0VUaWNFUWVYcVZ5MlRCY29iNnA0NnE2d2hsekw2bldoV2JRb2l3em85OTB6WVZzS2lGR2s3bFZQczlzVGx2aUpR?oc=5",
+     "ora": "2026-12-25T10:30:00+00:00"
+    },
+    {
+     "titolo": "Una carriera nell’aviazione: dalla passione all’hangar con le ITS Academy",
+     "titolo_it": "Carriera aviazione ITS Academy",
+     "riassunto": "Le ITS Academy propongono percorsi formativi per una carriera nell’aviazione, collegando passione e opportunità lavorative.",
+     "fonte": "VareseNews",
+     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOG9aTU05Uk5rN0ZveXlUV3BtY0VoR3lwZFB6QWhFMUxLdnYweUs0RnB1MGx3akdUSlFFOWRhRVIxRGkwb3RINl9DcDBSaFVPU29nWi1DV08zWjJyMmYwY2pEVmw1UlowZ01iY2hrRHpYMC1QVDNDQU5BbFk0R0s1aTFpdklSWmVMclpGQVQ2N3pJVkRZdnhkdzc3aEJCZWd6azYtdUNIVm9TNFZYZlhCN3R3?oc=5",
+     "ora": "2026-12-24T07:03:31+00:00"
+    },
+    {
+     "titolo": "Dal liceo di Castelnuovo all’Agenzia spaziale europea: il traguardo di Daniela Pedrini",
+     "titolo_it": "Daniela Pedrini ESA",
+     "riassunto": "Daniela Pedrini ha raggiunto un traguardo all’Agenzia spaziale europea, mostrando le opportunità nel settore spaziale.",
+     "fonte": "LuccainDiretta",
+     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQY25RM0gtdXFVOXpma3pnUUZ4am10TVVfZGxxNGhnOVEyWGhDYTVkZXM2TmNLcy1YbW5JQmlGUVBhel9ZR3FKaWtNbXhtejNEVHlDWU5DTjNoM0NNaXhhanBrdDE0TXR5SktWci13QzZ4eXM0SkQtUWNHY3U4bVBVbWtqNDM1WlJlVHhpSVRQcXdGblJaN3Nob0d3MHdZR1hGb3M0ZmNvQkVBaGdXU0lDUlp3TXIwbEJyNlVXTkNiUkJzVzZ2SmM5ZmxPNkRwUUZfZlZtYkhXRjRLUFBnQVpxMmE3MUctbUROTjV3QVdRS1FhVEw0UDlDbmUtcGc?oc=5",
+     "ora": "2026-12-23T17:23:00+00:00"
+    },
+    {
+     "titolo": "PagoPA cerca studenti universitari e neolaureati per stage a Roma, con rimborso spese e smart working",
+     "titolo_it": "Stage PagoPA Roma",
+     "riassunto": "PagoPA offre stage a Roma a studenti universitari con rimborso spese e smart working.",
+     "fonte": "Ti Consiglio",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOckt6eFlCYkJudzg4b0tkeVF4X0taeWZMOHU4c1pfaUdLcmNacHBlUE5Mcm1JTWtiSnlXakQzSlZYZWZDVm1KbTk0d2RKS3EybmJyY0hXVU9HT0VkRmNpTi1wV0MyYXE0NHV6alA5c1g1MDc1c3YzY2RlQks0R2ViVGxPSjJOSHBaTkJyZ0FURQ?oc=5",
+     "ora": "2026-12-24T07:50:01+00:00"
+    }
+   ]
+  },
+  {
+   "id": "mondo",
+   "nome": "Attualità",
+   "notizie": [
+    {
+     "titolo": "Tempesta invernale negli USA sconvolge i viaggi di Natale: centinaia di voli cancellati",
+     "titolo_it": "",
+     "riassunto": "Una tempesta invernale negli USA ha causato la cancellazione di centinaia di voli, mettendo a rischio la sicurezza dei viaggiatori e interrompendo le operazioni degli aeroporti, un tema cruciale per la sicurezza del volo e la gestione del traffico aereo.",
+     "fonte": "Euronews",
+     "link": "https://it.euronews.com/2026/12/25/tempesta-invernale-negli-usa-sconvolge-i-viaggi-di-natale-centinaia-di-voli-cancellati",
+     "ora": "2026-12-25T08:49:52+01:00"
+    },
+    {
+     "titolo": "Password ripercorre le grandi storie tech e health tech del 2026 e guarda al 2027",
+     "titolo_it": "",
+     "riassunto": "Password ha riassunto le principali novità tecnologiche del 2026, includendo avanzamenti nell'intelligenza artificiale e nella salute digitale, temi rilevanti per l'interesse verso modelli linguistici come Claude.",
+     "fonte": "Euronews",
+     "link": "https://it.euronews.com/2026/12/25/password-ripercorre-le-grandi-storie-tech-e-health-tech-del-2026-e-guarda-al-2027",
+     "ora": "2026-12-25T09:00:48+01:00"
+    }
+   ]
+  }
+ ],
+ "fonti_giu": [
+  "ESA: HTTPError"
+ ]
+}
