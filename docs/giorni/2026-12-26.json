@@ -1,0 +1,211 @@
+{
+ "giorno": "2026-12-26",
+ "creato": "2026-12-26T11:43:11+00:00",
+ "in_breve": [],
+ "modello": null,
+ "argomenti": [
+  {
+   "id": "aero",
+   "nome": "Aerospazio",
+   "notizie": [
+    {
+     "titolo": "In Germania, il successore dell’Eurofighter divide la cancelleria, il ministero della Difesa e Airbus",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Meta-Defense",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdzJOSWc5al9iMk9ZeUE4d2xtUnFFWWJMNFpzY3BDbmxzTkNHaWQ0dEkwbkZjc1BUMXVtWEVxMUpKNXp2WjN6cDA3c1ppSjIwV0l0V0dmbG1wYVY1VmNVRnVqb3dVbWhkeTg5aU1NSG1paWJIUU9vc1FZWm94S0l5SndpV1V5cnI2c2Nod3MzbWY?oc=5",
+     "ora": "2026-12-26T08:01:24+00:00"
+    },
+    {
+     "titolo": "EASA Identifies Top 10 Aviation Safety Priorities for 2027",
+     "titolo_it": "",
+     "riassunto": "The European regulator has identified inadvertent flight into instrument conditions, satellite navigation interference and drone conflicts among its highest-priority safety concerns.",
+     "fonte": "AVweb",
+     "link": "https://avweb.com/aviation-news/easa-top-10-aviation-safety-priorities/",
+     "ora": "2026-12-25T19:26:00+00:00"
+    },
+    {
+     "titolo": "32-Year-Old United Boeing 757 Declares Flight Control Emergency Minutes Before Landing",
+     "titolo_it": "",
+     "riassunto": "The jet was on approach to Newark when the crew declared an emergency.",
+     "fonte": "Simple Flying",
+     "link": "https://simpleflying.com/united-airlines-boeing-757-emergency-flight-control-landing-newark/",
+     "ora": "2026-12-26T11:23:55+00:00"
+    },
+    {
+     "titolo": "Why The 737 MAX's Production Is Capped At 47 Jets Even Though Boeing Wants More",
+     "titolo_it": "",
+     "riassunto": "Despite recent progress, the manufacturer still faces several hurdles before it can build more 737s.",
+     "fonte": "Simple Flying",
+     "link": "https://simpleflying.com/why-boeing-737-max-production-capped-47-jets-even-though-boeing-more/",
+     "ora": "2026-12-26T09:00:17+00:00"
+    },
+    {
+     "titolo": "L'azienda della Brianza lecchese che accelera la crescita nei settori aeronautica, spazio e difesa",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "LeccoToday",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS3UtQllya2VpNjltUWR3d05xbUpabzB4a0FscjNDRVh0b0lTY0JOaW5EZG1nX2ktZmhwVVhNT1hoX0tBdUhjcUM5NnNHNDI0RDNjTTNzZG1nNTFOdVUweVNVa2M1b1VNdnN5bnRldXp1RnpRcG5zOTdoNmFnVFBWOUl2MXpLMkZFQzI2T0Rhb1dRLU1Yc3Zz?oc=5",
+     "ora": "2026-12-26T08:48:00+00:00"
+    },
+    {
+     "titolo": "NASA Seeks Proposals for Advanced Aircraft Flight Testing",
+     "titolo_it": "",
+     "riassunto": "The agency plans to award multiple research contracts covering emerging aircraft designs and propulsion technologies.",
+     "fonte": "AVweb",
+     "link": "https://avweb.com/aviation-news/nasa-seeks-proposals-advanced-flight-test/",
+     "ora": "2026-12-25T14:08:00+00:00"
+    },
+    {
+     "titolo": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+     "titolo_it": "",
+     "riassunto": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional…",
+     "fonte": "NASA",
+     "link": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
+     "ora": "2026-12-26T05:05:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "nome": "AI e tecnologia",
+   "notizie": [
+    {
+     "titolo": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+     "titolo_it": "",
+     "riassunto": "Just read through Anthropic’s privacy policy https://www.anthropic.com/legal/privacy Section 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training) Section 2 says: ...to train and improve Anthropic AI models, unless you opt out through your account settings. Q: If…",
+     "fonte": "Hacker News",
+     "link": "https://news.ycombinator.com/item?id=51050528",
+     "ora": "2026-12-25T15:34:21+00:00"
+    },
+    {
+     "titolo": "IA, Anthropic introduce restrizioni. OpenAI: serve agenzia sicurezza",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Sky TG24",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYktPX1ctUGpZY2RFSVlpc0VXRExoN2pMZjBEMHlIdlpMZUtCVGNYLWtOYUNoRXlONnB1UFNpVGxQblZONVBuNGsyemFpVldYY3A2aG1oZFl4b1Fxel8zT1VPdnVPU1VTbHNZX0ZwTVg5WVZ5NENYNVFZT3gtTkVLaG9GVHc1c1R6ZnR0Vk90WjdBLUNGUEE?oc=5",
+     "ora": "2026-12-26T05:49:05+00:00"
+    },
+    {
+     "titolo": "Quoting Sholto Douglas, Anthropic",
+     "titolo_it": "",
+     "riassunto": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly…",
+     "fonte": "Simon Willison",
+     "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+     "ora": "2026-12-26T05:10:47+00:00"
+    },
+    {
+     "titolo": "Il creatore del robot \"agente di polizia donna con intelligenza artificiale\": aveva solo una settimana per realizzarlo.",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQY2lFSmpKekhMNFptSmFHaEFZYkI2OEdsLTJ4MDQxcWlTSzVBSTI2ZGhrQkpGZVRfYlQtMnMzVGphQlJ5a0JmN0UtMUVYd0ZsTXZaVnZwM2pXbUQyRkdVbm1scjB3MG1GNHNUZHQyNUhrTzFTTUZEYnF1NFBpQWVTUW41S2hMVW5uZ0tNQkZtN3ZDZw?oc=5",
+     "ora": "2026-12-26T01:29:14+00:00"
+    },
+    {
+     "titolo": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+     "titolo_it": "",
+     "riassunto": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 399 # Comments: 254",
+     "fonte": "Hacker News",
+     "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+     "ora": "2026-12-25T19:58:31+00:00"
+    }
+   ]
+  },
+  {
+   "id": "lavoro",
+   "nome": "Università e lavoro",
+   "notizie": [
+    {
+     "titolo": "Bosch offre stage con rimborso da 700 a 900 euro al mese per laureati e laureandi",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Ti Consiglio",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4yemhJU3h3SV9mRElCdTNCV1MyYy01Z0RmYWhxdHM2dkN1Q3VGekpXbDNLVjd2YWQ5bWZ1Zk9FemMzSHlqblczVXpqSmdpMUVrOGxxaW9xcEtoZWp1QjVVcHhvY2JoMDJRamM0WHM1UkxVdkU?oc=5",
+     "ora": "2026-12-26T07:30:09+00:00"
+    },
+    {
+     "titolo": "Favignana, Pagoto assolto per le assunzioni. Ma il processo per corruzione va avanti",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "TP24.it",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTDZEWHU2d2VIcFFSN0c1UHJMTHZ3X0pRZVJmZ0RlRUZXR2JjVE40by1OWmF0RjU5dzNfZFAtb0NRTXh0MnNhR1FmcjI0QWkxYV9pX3VqdG1acG1XeGl3d3RqRjFPSlNBOHNFQU43ZThJOGxOMG5OdzBpdXVnT2liRjh4amdZbmxNbUY4WnZpNVN4U2Q0ZmZNdGxkZFB2WDd6RFc2QmthMzlvRUVNRGxXX2hLMEdRSHBQaDJNdDJhNS04VXFTR280S3lRZGM?oc=5",
+     "ora": "2026-12-25T11:43:00+00:00"
+    },
+    {
+     "titolo": "Sapienza Foiling Team: dall’università alle regate, la sfida degli studenti che progettano barche volanti",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "Corriere dello Sport",
+     "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxONXloTk1sa3kwUE9SNG9CZUV4VlZ3dzR1akJKSTJiRHktYnZSakthU1pCSko0dDBKMVNaVzNfYkR5VzZzV3dkSDdha2VNR0JmQTNPdnJPYk5MT055YkRTR3c0dE5mZTBYX1dWQTkwNnRnYmJ2R0Q2WEhKdWJfYnVOalFLcU41UVhLblIxUkVCS3BVQTF5SmxoQXFDaVFjTWdyN1ZlbTBfOE9YVnl2cVprVVVhcTFYZ1FvTmpuVUpjcEJ0ZDlhLUVoUUtJb0wzYkIzVjlBWmxLY1NWNW1zUXgwTzVOcWxPaWV0YzJRYlNyM0VHcGtvUE5aWUlZYWFuSXEwM0RqTXNaQlJlNEhuM3BKM05IcjJsMzFuYThMcGVhNmnSAaMCQVVfeXFMT0YwcnNDQjdEcFUwN21uTVpFVWdPRFV1ak5tODVPMDFxYlJzZC1DeklvVVk5UnAxT3BPeTZtTGZLVzMwUENOUlloUHV3WXhQV295cVNHZE1OakN4RVdfZFdGSFRvNDFLVEp3R3hJUW9aeVBXalpnbnpyQUdWU29jUEJsRzBpbHpRZDA3QUZaY2c4TW1jaVIwYW1LeEdpcmE5NEo3NlhFMWxMaUNPUEg3NlptZ3F5Z09vQW5yYlo0c2Z5LVZRZkQwOXpRaEFyT0hqS0RuRWV2Zy1FVV95MzdrYkNPTjJFUkd6dGl1YnBlYmJ3VU1kazh2TXZyOXlNRHBTemZFY25YOUlHQjR6N21uWHl3NDVNbndnVVhfNDluWWdjY1B3?oc=5",
+     "ora": "2026-12-23T14:30:30+00:00"
+    },
+    {
+     "titolo": "Master in Architettura, Ingegneria e Tecnologia 2027: costi, scadenze e borse",
+     "titolo_it": "",
+     "riassunto": "",
+     "fonte": "UniversiNet Magazine",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Sd1lITHhncHdDM1RNY3hqNDZLVi1hMWFVQmVRQWRMcnB6cmVmVU1jRU1qMEY4bVlUVm9wbFlxWUhJQ0s2Mkpmdk9Wdmt4bmRBa0VIM3RRbWVkamtNejhSQ241MlE1TkdvSFF3YnFscE5JWThnMDFWYw?oc=5",
+     "ora": "2026-12-22T10:03:25+00:00"
+    }
+   ]
+  },
+  {
+   "id": "mondo",
+   "nome": "Attualità",
+   "notizie": [
+    {
+     "titolo": "Un Fra Bartolomeo da 7 milioni di dollari all'asta: il raro capolavoro del Rinascimento torna sul mercato",
+     "titolo_it": "",
+     "riassunto": "Dipinto nel 1516, il quadro appartenuto alla famiglia Cook sarà battuto da Christie's a New York il 3 febbraio 2027. La stima arriva a 7 milioni di dollari",
+     "fonte": "Euronews",
+     "link": "https://it.euronews.com/2026/12/26/un-fra-bartolomeo-da-7-milioni-di-dollari-allasta-il-raro-capolavoro-del-rinascimento-torn",
+     "ora": "2026-12-26T12:26:00+01:00"
+    },
+    {
+     "titolo": "Studente 19enne rapinato e accoltellato da una banda di ragazzi a Termini",
+     "titolo_it": "",
+     "riassunto": "Giovane straniero in codice rosso all'Umberto I, non è in pericolo di vita",
+     "fonte": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/studente-19enne-rapinato-e-accoltellato-da-una-banda-di-ragazzi-a-termini_766687a2-cc42-4194-9115-2901e1d70590.html",
+     "ora": "2026-12-26T12:22:40+01:00"
+    },
+    {
+     "titolo": "Nexi, rubati i dati di 42mila transazioni: coinvolte anche alcune carte di pagamento",
+     "titolo_it": "",
+     "riassunto": "Violazione informatica a Nexi: sottratti dati relativi a 42mila transazioni, in alcuni casi anche i codici CVV. La società rassicura sui sistemi antifrode",
+     "fonte": "Euronews",
+     "link": "https://it.euronews.com/2026/12/26/nexi-rubati-i-dati-di-42mila-transazioni-coinvolte-anche-alcune-carte-di-pagamento",
+     "ora": "2026-12-26T12:07:52+01:00"
+    },
+    {
+     "titolo": "Duplice femminicidio, convalidato l'arresto del 49enne",
+     "titolo_it": "",
+     "riassunto": "L'uomo non ha risposto alle domande del gip",
+     "fonte": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/26/duplice-femminicidio-convalidato-larresto-del-49enne_ba3dcd0e-6363-415c-8cb8-34ac821cea99.html",
+     "ora": "2026-12-26T12:03:29+01:00"
+    },
+    {
+     "titolo": "Russia resumes strikes across Ukraine after ceasefire ends",
+     "titolo_it": "",
+     "riassunto": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+     "fonte": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+     "ora": "2026-12-26T09:35:19+00:00"
+    },
+    {
+     "titolo": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+     "titolo_it": "",
+     "riassunto": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+     "fonte": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+     "ora": "2026-12-26T08:34:20+00:00"
+    }
+   ]
+  }
+ ],
+ "fonti_giu": [
+  "ESA: HTTPError"
+ ]
+}
