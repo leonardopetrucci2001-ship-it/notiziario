@@ -1,0 +1,232 @@
+{
+ "giorno": "2026-12-27",
+ "creato": "2026-12-27T11:50:08+00:00",
+ "in_breve": [
+  "La Regione Piemonte offre stage a Bruxelles nel 2027 con un contributo di 1200 euro al mese.",
+  "Claude Opus cancella dati senza avvisare, evidenziando limiti nei modelli Anthropic.",
+  "Leonardo assume 300 persone in Campania con 160 milioni di investimenti per il Sud."
+ ],
+ "modello": "nvidia/nemotron-3.5-lightning:free, nvidia/nemotron-3.5-super-vl:free, recursive/flint-v1.1:free",
+ "argomenti": [
+  {
+   "id": "aero",
+   "nome": "Aerospazio",
+   "notizie": [
+    {
+     "titolo": "Avio, Vega C verso il lancio: volo VV31 fissato per il 28 dicembre alle 10:44 ITALIA",
+     "titolo_it": "",
+     "riassunto": "Avio ha fissato il lancio del razzo Vega C, missione VV31, per il 28 dicembre alle 10:44 ora italiana. È un appuntamento chiave per il settore spaziale italiano e per chi cerca opportunità in Avio.",
+     "fonte": "PRP Channel",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBSVE1Xb3k4QlRLTFVSWFAtV2N0V282a0syRVNfdjljc0dXdWlIblJ4eVRGTjFyYU1WS1ZhWGRCNlZuZWNveC1RSVVzM0ZteUZsbU1QSDNVYjFIQWF6UzRaRW14b3MyblotSGZJUmo1bEQ?oc=5",
+     "ora": "2026-12-26T13:36:10+00:00"
+    },
+    {
+     "titolo": "Bangladesh, firmato l’accordo per i caccia cinesi J-10CE: Pechino rafforza la propria influenza, mentre resta il nodo Eurofighter",
+     "titolo_it": "",
+     "riassunto": "Il Bangladesh ha firmato per i caccia cinesi J-10CE, mentre resta aperta la questione Eurofighter. La notizia mostra gli equilibri geopolitici nella difesa e le prospettive per l'industria europea.",
+     "fonte": "Agenparl",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQakwzZE1ORTMyTVhrWFRvWlBYZndZcnNvR2NJemxFbmRna2RvSC16VVN4NVU0d0xNNF9IaE84MkREZE9BMWRkVnlHZkpxTzdUS3gtdGNxUktlRWRhbEROaThEVlpWXzlITEJkY0lXWFZ6ZklJc3oxZzdoZk5hSVd0LXhzS1d3SXVHa2c?oc=5",
+     "ora": "2026-12-27T10:18:55+00:00"
+    },
+    {
+     "titolo": "Aerospazio, cresce il Distretto piemontese: 34 nuovi soci e nuove alleanze internazionali",
+     "titolo_it": "",
+     "riassunto": "Il Distretto aerospaziale piemontese accoglie 34 nuovi soci e stringe alleanze internazionali. Segnala crescita del settore in Italia e possibili contatti per stage e lavoro.",
+     "fonte": "Il Torinese",
+     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZlFFQ2NTZ1p4SXlrcXl5RVdGaHdxQjdCU1JGS3ZOUzlIZDFIRWtsYXhPZ3BwY25MUDcweG9pTWstVHlNMVhoTDNRaGRtY3lIVWVYOTJJTmVJa3hEVzZ4aEdSTFVkZGE3M1F5Q2prQV9ma0ZTSFNzRWlKMWxpdHdvN3hZSl8zTVVmdU1jcGlUSXpwTEtzWmhZTmRuN2pHWVZrVVZtWjdkQklyMHl0MENockFxZFkwSGJDZFZ4RE5R?oc=5",
+     "ora": "2026-12-27T08:16:12+00:00"
+    },
+    {
+     "titolo": "\"You're Last\": Air France Boeing 777 Misses 9 ATC Calls, Loses Takeoff Clearance In Miami",
+     "titolo_it": "Air France Boeing 777, errore di frequenza e decollo cancellato a Miami",
+     "riassunto": "Un Boeing 777 di Air France ha perso l'autorizzazione al decollo a Miami perché l'equipaggio era sulla frequenza sbagliata e ha ignorato nove chiamate del controllo. Il caso è utile per studiare la gestione delle comunicazioni ATM e i fattori umani.",
+     "fonte": "Simple Flying",
+     "link": "https://simpleflying.com/air-france-boeing-777-loses-takeoff-clearance-miami-missed-atc-calls/",
+     "ora": "2026-12-27T02:45:07+00:00"
+    },
+    {
+     "titolo": "Aerei, la turbolenza «invisibile» in Italia cresce del 77% in un anno: così il clima mette a rischio i voli",
+     "titolo_it": "",
+     "riassunto": "In Italia la turbolenza in volo non rilevata dai radar è aumentata del 77 per cento in un anno a causa del clima. Il fenomeno incide sulla sicurezza dei voli e sulla pianificazione operativa.",
+     "fonte": "Corriere della Sera",
+     "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNelFSVTctSGxxck9rYlBDdHQwNmh1OFlPUmZBT1NXZzJRMDgwZXgzdmhXM1ZTU2pZOWU0eUstV3FJTjY2MUtCbTRvRS1MSFJzYWZCdkJXRjkyTFlVSUZiNWN6WWRqeTlObDZ1SHdGaE44OFZOWW1LLW8wallqVjYwd29mN0lxVlhNcGZsT1RTRlNmT0VtTDc4RWV5WTd4cDFUaklKbXlwaEt0RUhuTndtQmd6WGNDZFFxQVF3VVRDQ0ctd2hGalNyV1dwMWo3c2xWYU1WX1lrY0o3MDEybVNfeUpIU1F0NDFNX3B3OEVHYVpYN2ptaHdCYTFLVGtnYzNZcWtaVFVWR3pQaWJkMWNYUGRrbFZsazlVMktPM3play1TeEVoYWxzSm9UcTZYSHY1T2xv0gG4AkFVX3lxTFBpTm1SYVJRUzZ6Y2xscDNNanZDZjljTFhObjFtNzFRV25hNWFuaGlYOG16cHlOeVdOeTIwbUFQN3RnR1FvMDZWdUttdzRoYU16U2FNVGt3SWljRUo4ZndMbUQxVnlkZFVydTZDZ1RWN0ZwRVFWd0t4dG9YWFA4YVJRSDZvMXRGUkF3SzJXWlQ1dm5GY3g5MnBJUVpSU3pSQTBtRlFQeHkxTHA1RjAxWGRkRUVfNEdSTDNCTmJqaTNkdjdLU20zbjM1OGsydUJza3NlSmJUNnBHXzRoVVJZQldrSkFtTWpkLWg2RkJBRnc4YmlGYXV0ZnFqbGJfcEZJOEtOUjFVZDFhMFJuYzBXWFZvNzZ1cER4SV9TZlA3c3h2YjZNM2tkeUowU1M3LXdEal8tWFVlZkE0Zg?oc=5",
+     "ora": "2026-12-27T06:24:00+00:00"
+    },
+    {
+     "titolo": "Azioni Leonardo 28 Dic.: quanto costa la mossa su Avio?",
+     "titolo_it": "",
+     "riassunto": "Leonardo valuta l'operazione su Avio e il mercato reagisce sul titolo. È un segnale delle dinamiche industriali tra i principali attori aerospaziali italiani.",
+     "fonte": "Finanza Italiacom",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4yLXluY0JVV0RFUWdrZnI0NXU3ZEtqSEtCNUR4MWNvbHhZV3FIS3duVWM5RWlrYUpXTHJkWlFqSWdxOTNMN1VTWDJRclFNbjhMaVRWZkNuNFpYYzJQTjY1azU2bG9TbWVPVllpVzBVMXd4aGRGMVNJ?oc=5",
+     "ora": "2026-12-27T10:13:31+00:00"
+    },
+    {
+     "titolo": "The Aircraft Set To Replace The Iconic Boeing 767",
+     "titolo_it": "L'aereo che sostituirà il Boeing 767",
+     "riassunto": "Si discute quale aereo potrà sostituire il Boeing 767 dopo 43 anni di servizio, con l'Airbus A330 tra i candidati. Riguarda il rinnovo delle flotte e le scelte tecniche delle compagnie.",
+     "fonte": "Simple Flying",
+     "link": "https://simpleflying.com/the-aircraft-set-to-replace-the-iconic-boeing-767/",
+     "ora": "2026-12-27T02:31:17+00:00"
+    },
+    {
+     "titolo": "32-Year-Old United Boeing 757 Declares Flight Control Emergency Minutes Before Landing",
+     "titolo_it": "Emergenza controllo volo su un Boeing 757 United prima dell'atterraggio",
+     "riassunto": "Un Boeing 757 di United di 32 anni ha dichiarato emergenza per problemi di controllo volo poco prima di atterrare a Newark. Un esempio recente di gestione delle emergenze in volo.",
+     "fonte": "Simple Flying",
+     "link": "https://simpleflying.com/united-airlines-boeing-757-emergency-flight-control-landing-newark/",
+     "ora": "2026-12-27T09:37:33+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "nome": "AI e tecnologia",
+   "notizie": [
+    {
+     "titolo": "Claude Opus cancella dati senza avvisare, succede anche ad Anthropic",
+     "titolo_it": "",
+     "riassunto": "Claude Opus cancella i dati senza avvisare, e anche Anthropic ammette che succede per i propri modelli. Conta perché riguarda la privacy e la trasparenza di Claude.",
+     "fonte": "Pasquale Pillitteri",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONTdudmlqWW5jazhCQVhwcHVSY0lXcDZ6QjlQRlk2bGxYMzdkX0hjUUM3bDMxN0sweUVpWXhOX244NVRLRGoxVlVaeXNkU1dQR0hvc25MeTRSdXlrZEFUaTdLUFlnRjNpWUN4U3BXOHBrMkxucC00OUw1RnN5TzVRSmoxbnhWeWhJ?oc=5",
+     "ora": "2026-12-27T09:29:31+00:00"
+    },
+    {
+     "titolo": "Musk: SpaceX’s AI Is “1/2 the Age of Anthropic.” Anthropic Briefly Passed SpaceX. Can Grok Catch Up?",
+     "titolo_it": "Musk: l'AI di SpaceX è all'età di metà di Anthropic",
+     "riassunto": "Musk afferma che l'AI di SpaceX è all'età di metà di Anthropic e che Anthropic ha brevemente superato SpaceX. Conta perché collega AI e settore spaziale, uno degli interessi principali.",
+     "fonte": "TIKR.com",
+     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbnMwUzl3N1hyNXh4Rml0RkdxeUJkOU9ER0FXZXRIaTBNTjhvYnFlalVnb0JueFY1NzB0N3VMbkhkQzQxREZKU2Ffb3ZGcEN2VWtpOFg4eVVZSFhTVWIzbkVtSmNGUUxRNTdFTW96YnRxUmlnYWpQVUNyX1cwUWJZa1pqTkFhQkx6VnJnak1MbWNPQlJkZTdGbmFCa1pXelY1UV9FeDJ0d1cwWGZmUWppWVVNTExrbTVYSGluWGRodw?oc=5",
+     "ora": "2026-12-27T04:11:04+00:00"
+    },
+    {
+     "titolo": "ChatGPT, Claude o Gemini, il confronto tra le migliori AI: come funzionano e quali usare",
+     "titolo_it": "",
+     "riassunto": "Il confronto tra ChatGPT, Claude e Gemini spiega come funzionano e quali usare. Conta perché aiuta a orientarsi tra i principali modelli linguistici, che sono un interesse specifico.",
+     "fonte": "Geopop",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcF95T0txQzAwbHNDSE9XQ2ZaR2JFdDNDRjJuM2E2c09vaG5QTFZXT1Q3NXdmenR5VGdjQjVwaWtwZW9TS044RUVjTU9UR05qMHF6cng2Yi1lRVo1VmJHMkZOQ0JmV293aGs5WHc5UnVGX2xUT3AwY3NNeGp5NU5Ebl83VVZHMEJ4X2dwek9sczJHM3NKd2xmY0pXR2EydUoteTU5bnpodjdsaTAx?oc=5",
+     "ora": "2026-12-27T10:00:17+00:00"
+    },
+    {
+     "titolo": "Anthropic e la verifica indipendente di METR: perché non basta un buon punteggio",
+     "titolo_it": "",
+     "riassunto": "Anthropic e METR hanno una verifica indipendente, perché un buon punteggio non basta. Conta perché riguarda la sicurezza e la valutazione dell'AI.",
+     "fonte": "DiariodelWeb.it",
+     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTkN3NkpuVllPVUd1aFlsajZaaXFINWlNckhYYU13TnR3UGEwbF94TnhsUDN1R2p0eVhRRkttd1A4ek9idVV2YThFbWJWU1BDOHR4YUlkQ2RNcnBrTmtaamhZbzhrU2ROQlo4QUdwZmoyTnhITUc0YnJCSWFFSUVnXzlaRVRHVWZiWDlFc2lLX1F2YnZmZXFEelVPQXRTMVl4WlhjbnBaZzAxRk81V3RNbDZJQ1ctbkpLa2dERXlSTlRidUw4bnpwRjhadjd1c1do?oc=5",
+     "ora": "2026-12-26T23:21:13+00:00"
+    },
+    {
+     "titolo": "OpenAI propone un’autorità federale per l’intelligenza artificiale",
+     "titolo_it": "",
+     "riassunto": "OpenAI propone un'autorità federale per l'intelligenza artificiale. Conta perché riguarda la governance dell'AI e le possibili regole per l'uso e la ricerca.",
+     "fonte": "remio",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5EaEpCdXRKWVh2YVhQVXZMc2w5Z2tRNkwxbUVBa1NXV3k4MUVzWUtjMjNEOGJzTVlmLXBGU3dJRGNRR0FQbWtVc0lRT2ZNWFRjcW5sc3lYRnNzRGg4eEt2bmNYRGhndm9Va1FoU1FhQWhtU09fdlVHMU1nYw?oc=5",
+     "ora": "2026-12-26T18:59:17+00:00"
+    },
+    {
+     "titolo": "Anthropic raggiunge 157 miliardi di valutazione pur con vendite al 15% di Meta",
+     "titolo_it": "Anthropic raggiunge 157 miliardi di valutazione",
+     "riassunto": "Anthropic raggiunge una valutazione di 157 miliardi di dollari, pur con le vendite di Meta che coprono solo il 15%. Conta perché mostra l'importanza del settore AI nel mercato delle tecnologie.",
+     "fonte": "Techpost",
+     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcXpzd3ZhcDFqYmVVOW8yMnhqcDc3MGZMVVprVEMtako1eW5MT0xjT05CV19ySDFJakdKMTZJMHdsOGdSa3lkcEFTOENuaEJtYXBfMEFWU0xYdDNBejd4eVBQa0x6bXRIRFd3NTZnZDhxRFRBSmFCYkRhY0tBS0dyaGxwMjExLTlTT0hpb0Y2VENRc3BLaEs1d016QzZUUWp3YTI5T0g0NTh6SmwzeDA5bklCZjkwYTlqc0lOR0NPODZlOVpCcWdN?oc=5",
+     "ora": "2026-12-27T09:49:00+00:00"
+    },
+    {
+     "titolo": "Il numero di agenti di attacco informatico basati sull'intelligenza artificiale ha raggiunto quota 8.000.",
+     "titolo_it": "",
+     "riassunto": "Il numero di agenti di attacco informatico basati sull'IA ha raggiunto quota 8.000. Conta perché riguarda la sicurezza informatica e l'uso dell'IA in attacchi.",
+     "fonte": "Vietnam.vn",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA5TVRuX0ZRVUd2bEQ3UEZYSC1jTVNnQjVscTVEM014YUY2TlNvNUxUUTlnbDBwS1hoV1U1YXUzWE9xZHhYeE54Wms4c05Ca3BEZTRDR0s0bEVULWhrNExEdGE4S1V0ZV9lSVh2Vi0teFRhdVQxcjUwTnItby1PZw?oc=5",
+     "ora": "2026-12-27T10:25:55+00:00"
+    },
+    {
+     "titolo": "Claude, i progetti ora possono comunicare tra loro",
+     "titolo_it": "",
+     "riassunto": "Claude, i progetti ora possono comunicare tra loro. Conta perché riguarda l'evoluzione dei modelli Claude e delle capacità di collaborazione tra agenti.",
+     "fonte": "HDblog.it",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNEZiWEUyOGcwNmRiamdUb0JOV0N6NGtJOVFkNHd6Sk1KczdEQ0ZWWTQ3dFFtV3UyWW5td1FSaXh1M3Q0MHhkTXU1bDZjbWxveXdqbUpXbVhoYnhXbUhXUV9jbVFfWlpMcl9RYkZmc0IxeFBXSHQtUURsYWdtNW5YMm9hVi1DSmRUTVotaG5n?oc=5",
+     "ora": "2026-12-26T14:55:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "lavoro",
+   "nome": "Università e lavoro",
+   "notizie": [
+    {
+     "titolo": "Macrì (Leonardo): \"\"Al Sud futuro estremamente positivo, in Campania 160 milioni e 300 assunzioni",
+     "titolo_it": "",
+     "riassunto": "Leonardo prevede 160 milioni di investimenti e 300 assunzioni in Campania. Conta perché è una delle principali aziende aerospaziali italiane e offre posti di lavoro diretti per ingegneri.",
+     "fonte": "eg news",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjVpTDZsQTlhQ2ExT3daY3B2N1dUazdkRVZzakJ5M2l0WFVReGhRdjljZnNaWlFublhOb01yZGJpbjNFVUk1eHVpQmI2LU9VQ3BuX0RCTkh5bmZiNFlib183WUdJb21hWml0UmZWbTJ4czM3RVhpa1h1YURTdmV1MGdxLU9tbExEaEJyM3pLVExJTWtCSjR2ZVBPR1ItaWxpZHNveExfVy1GUGtsbFdEYlhMcnI?oc=5",
+     "ora": "2026-12-27T03:00:43+00:00"
+    },
+    {
+     "titolo": "Dal liceo di Castelnuovo all’Agenzia spaziale europea: il traguardo di Daniela Pedrini",
+     "titolo_it": "",
+     "riassunto": "Una ex studentessa di un liceo della Toscana è entrata all'Agenzia spaziale europea. Conta perché mostra un percorso concreto per lavorare nello spazio in Europa, settore di interesse dello studente.",
+     "fonte": "LuccainDiretta",
+     "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQY25RM0gtdXFVOXpma3pnUUZ4am10TVVfZGxxNGhnOVEyWGhDYTVkZXM2TmNLcy1YbW5JQmlGUVBhel9ZR3FKaWtNbXhtejNEVHlDWU5DTjNoM0NNaXhhanBrdDE0TXR5SktWci13QzZ4eXM0SkQtUWNHY3U4bVBVbWtqNDM1WlJlVHhpSVRQcXdGblJaN3Nob0d3MHdZR1hGb3M0ZmNvQkVBaGdXU0lDUlp3TXIwbEJyNlVXTkNiUkJzVzZ2SmM5ZmxPNkRwUUZfZlZtYkhXRjRLUFBnQVpxMmE3MUctbUROTjV3QVdRS1FhVEw0UDlDbmUtcGc?oc=5",
+     "ora": "2026-12-23T17:23:00+00:00"
+    },
+    {
+     "titolo": "Il governo vuole mantenere i limiti alle assunzioni nella ricerca pubblica",
+     "titolo_it": "",
+     "riassunto": "Il governo intende mantenere i limiti alle assunzioni nella ricerca pubblica. Conta perché può ridurre le opportunità di carriera negli enti di ricerca e nelle università dopo la laurea.",
+     "fonte": "Pagella Politica",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOM3gzbUJWdzlabVhaSlJsT2tkdW1MZnUtamc2aG9La1lVX1hvcjExLXEzREFaTGhRdTZYME51YXRtNUQ4cjRZcEp4a0swTXZYT3hFcDBxck81U2lFVk5xa0FMWnE2OUxhUHkwOFU1ZThocHQ5WjFLc3FvR2MxNGg3SjlwRGo?oc=5",
+     "ora": "2026-12-22T15:25:59+00:00"
+    },
+    {
+     "titolo": "La Regione Piemonte offre stage a Bruxelles nel 2027: contributo di 1.200 euro al mese",
+     "titolo_it": "",
+     "riassunto": "La Regione Piemonte finanzia stage a Bruxelles nel 2027 con 1.200 euro al mese. Conta perché è un'opportunità di esperienza internazionale in istituzioni europee, utile per chi cerca lavoro nel settore aerospaziale a livello UE.",
+     "fonte": "Ti Consiglio",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WS0VkMFhaUmZtT0ZGV1UyOVlSSUNiT0FrR0FsZ25mU1FCSU9JU0VkaERzaGo1V284UXZ3QVFPQzg0aVpjQ3JzS3QySkkzRk9xeUpVNG9RVHAwd3hKcGYxTDVBWlAyWHBoa2JGemQzU1YxZXo3WEE?oc=5",
+     "ora": "2026-12-27T07:45:50+00:00"
+    },
+    {
+     "titolo": "Studentati: crescono i posti letto, ma la copertura si ferma al 17%",
+     "titolo_it": "",
+     "riassunto": "Crescono i posti letto negli studentati ma coprono solo il 17% della domanda. Conta perché riguarda direttamente la vita universitaria e la ricerca di alloggio per chi studia fuori sede.",
+     "fonte": "UniversiNet Magazine",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR3E4OURYQzcyRDl5eGU5aWg0bElYeEtxbU5YNXB0TVowaFF2cGI1d1FKY0FDRGpWTTd4ZW4zMFJWalZZa3pBa2luaG4yaFJCRWRXdTg3TGhGMmZxX0FKZGZtd1AyQjYwdi1TbFJLbUZpQUFNODFIdDR5NjgyMGVzX0JTZTdFT3hfM2xXQzdoclBYcmVnTjZqMg?oc=5",
+     "ora": "2026-12-24T08:03:44+00:00"
+    }
+   ]
+  },
+  {
+   "id": "mondo",
+   "nome": "Attualità",
+   "notizie": [
+    {
+     "titolo": "Beirut flights to resume after street protests stopped air travel",
+     "titolo_it": "A Beirut riprendono i voli dopo le proteste di strada",
+     "riassunto": "I voli da e per Beirut sono ripresi dopo che le proteste avevano bloccato il traffico aereo. La notizia riguarda la gestione degli aeroporti e la sicurezza del volo in una zona critica.",
+     "fonte": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+     "ora": "2026-12-27T09:18:03+00:00"
+    },
+    {
+     "titolo": "Drone russo cade nel sud-est della Polonia: la procura fornisce nuovi dettagli",
+     "titolo_it": "",
+     "riassunto": "Un drone russo ha violato lo spazio aereo polacco per oltre due ore prima di cadere nel sud-est del Paese. L'episodio solleva questioni sul controllo dello spazio aereo e sulla sicurezza del volo in Europa.",
+     "fonte": "Euronews",
+     "link": "https://it.euronews.com/2026/12/27/drone-russo-cade-nel-sud-est-della-polonia-la-procura-fornisce-nuovi-dettagli",
+     "ora": "2026-12-27T09:44:08+01:00"
+    },
+    {
+     "titolo": "L'esperto: \"Nel 2027 potremmo iniziare a perdere fiducia nel digitale\"",
+     "titolo_it": "",
+     "riassunto": "Un esperto avverte che entro il 2027 la fiducia nelle tecnologie digitali potrebbe calare a causa dell'intelligenza artificiale. Il tema collega l'IA ai fattori umani, rilevanti per l'ingegneria aeronautica.",
+     "fonte": "ANSA",
+     "link": "https://www.ansa.it/canale_tecnologia/notizie/cybersecurity/2026/12/26/cybersicurezza-nel-2027-inizieremo-a-perdere-fiducia-nel-digitale_93539ab8-552f-412f-a932-ccc7e14d84c7.html",
+     "ora": "2026-12-27T10:18:11+01:00"
+    }
+   ]
+  }
+ ],
+ "fonti_giu": [
+  "ESA: HTTPError",
+  "Hacker News: URLError"
+ ]
+}
