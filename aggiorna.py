@@ -13,6 +13,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -32,13 +33,22 @@ GIORNI_TENUTI = 14
 # Modelli gratuiti di OpenRouter, provati in ordine (la lista gratuita cambia spesso:
 # https://openrouter.ai/models?max_price=0). "openrouter/free" ne sceglie uno da solo.
 MODELLI = os.environ.get("MODELLI", "google/gemma-4-31b-it:free,nvidia/nemotron-3-super-120b-a12b:free,openrouter/free").split(",")
+ATTESA_MODELLO = 90  # secondi per ogni tentativo
+ATTESA_TOTALE = 600  # secondi per tutte le richieste ai modelli: poi si esce con quello che c'è
 
 
 def scarica(url, dati=None, intestazioni=None, attesa=20):
     h = {"User-Agent": UA, **(intestazioni or {})}
     req = urllib.request.Request(url, data=dati, headers=h)
+    fine = time.monotonic() + attesa
+    pezzi = []
     with urllib.request.urlopen(req, timeout=attesa) as r:
-        return r.read()
+        # il timeout di urlopen vale per ogni lettura: qui si limita anche la durata totale
+        while pezzo := r.read1(65536):
+            pezzi.append(pezzo)
+            if time.monotonic() > fine:
+                raise TimeoutError(f"risposta non completa dopo {attesa} secondi")
+    return b"".join(pezzi)
 
 
 def pulisci(testo, limite=320):
@@ -150,10 +160,13 @@ def estrai_json(testo):
     return json.loads(testo[inizio:fine + 1])
 
 
-def chiedi(messaggio, chiave_api):
+def chiedi(messaggio, chiave_api, scadenza):
     """Una richiesta a OpenRouter; prova i modelli gratuiti in ordine finché uno risponde bene."""
     errori = []
     for modello in MODELLI:
+        if time.monotonic() > scadenza:
+            errori.append("tempo totale esaurito")
+            break
         corpo = json.dumps({
             "model": modello,
             "messages": [{"role": "user", "content": messaggio}],
@@ -164,7 +177,7 @@ def chiedi(messaggio, chiave_api):
                 "https://openrouter.ai/api/v1/chat/completions",
                 corpo,
                 {"Content-Type": "application/json", "Authorization": f"Bearer {chiave_api}", "X-Title": "Notiziario"},
-                120,
+                ATTESA_MODELLO,
             ))
             if "error" in r:
                 raise RuntimeError(r["error"].get("message", r["error"]))
@@ -180,7 +193,10 @@ STILE = "Stile: italiano semplice e diretto, niente trattini lunghi, niente frec
 def chiedi_al_modello(config, candidati, chiave_api):
     # Una richiesta per argomento: prompt corti vanno bene anche con i modelli gratuiti più piccoli
     scelte, modelli_usati = {}, set()
-    for arg in config["argomenti"]:
+    scadenza = time.monotonic() + ATTESA_TOTALE
+    # Attualità è l'ultimo argomento: si parte da lì, così il tempo non finisce prima dei fatti importanti
+    for arg in reversed(config["argomenti"]):
+        criterio = arg.get("criterio", "Scegli le più utili per questa persona.")
         elenco = [
             {"n": i, "titolo": n["titolo"], "fonte": n["fonte"], "testo": n["testo"][:160]}
             for i, n in enumerate(candidati[arg["id"]][:25])
@@ -188,10 +204,11 @@ def chiedi_al_modello(config, candidati, chiave_api):
         if not elenco:
             scelte[arg["id"]] = []
             continue
-        risposta, usato = chiedi(f"""Sei il redattore della rassegna del mattino di una sola persona.
+        try:
+            risposta, usato = chiedi(f"""Sei il redattore della rassegna del mattino di una sola persona.
 Chi legge: {config["profilo"]}
 
-Argomento: {arg["nome"]}. Scegli al massimo {arg["max"]} notizie tra i candidati, le più utili per questa persona, in ordine di importanza.
+Argomento: {arg["nome"]}. Scegli al massimo {arg["max"]} notizie tra i candidati, in ordine di importanza. {criterio}
 Scarta doppioni (stessa notizia da testate diverse: tienine una), pubblicità, gossip, notizie locali irrilevanti e articoli che non riguardano davvero l'argomento. Meglio meno notizie che notizie inutili.
 Per ogni notizia scelta scrivi un riassunto in italiano di 1 o 2 frasi che dica il fatto e perché conta. Se il titolo non è in italiano, scrivi anche un titolo italiano breve, altrimenti lascia titolo_it vuoto.
 {STILE}
@@ -199,7 +216,10 @@ Per ogni notizia scelta scrivi un riassunto in italiano di 1 o 2 frasi che dica 
 Rispondi solo con JSON: {{"scelte": [{{"n": 0, "titolo_it": "", "riassunto": "..."}}]}}
 
 Candidati:
-{json.dumps(elenco, ensure_ascii=False)}""", chiave_api)
+{json.dumps(elenco, ensure_ascii=False)}""", chiave_api, scadenza)
+        except Exception as e:  # solo questo argomento passa alla selezione automatica
+            print(f"! {arg['nome']}: il modello non ha risposto ({e}). Uso la selezione automatica.", file=sys.stderr)
+            continue
         scelte[arg["id"]] = risposta.get("scelte", [])
         modelli_usati.add(usato)
 
@@ -210,16 +230,20 @@ Candidati:
     ]
     in_breve = []
     if titoli:
-        risposta, usato = chiedi(f"""Chi legge: {config["profilo"]}
+        try:
+            risposta, usato = chiedi(f"""Chi legge: {config["profilo"]}
 Tra queste notizie di oggi, scrivi le tre cose da sapere in assoluto per questa persona, una frase ciascuna.
+Se ci sono guerre, attacchi militari o crisi internazionali di primo piano, mettili per primi anche se non riguardano i suoi interessi.
 {STILE}
 Rispondi solo con JSON: {{"in_breve": ["...", "...", "..."]}}
 
 Notizie:
-{json.dumps(titoli, ensure_ascii=False)}""", chiave_api)
-        in_breve = risposta.get("in_breve", [])
-        modelli_usati.add(usato)
-    return {"scelte": scelte, "in_breve": in_breve}, ", ".join(sorted(modelli_usati))
+{json.dumps(titoli, ensure_ascii=False)}""", chiave_api, scadenza)
+            in_breve = risposta.get("in_breve", [])
+            modelli_usati.add(usato)
+        except Exception as e:
+            print(f"! In breve: il modello non ha risposto ({e}).", file=sys.stderr)
+    return {"scelte": scelte, "in_breve": in_breve}, ", ".join(sorted(modelli_usati)) or None
 
 
 def componi(config, candidati, adesso):
@@ -234,9 +258,9 @@ def componi(config, candidati, adesso):
     argomenti = []
     for arg in config["argomenti"]:
         lista = candidati[arg["id"]]
-        if risposta:
+        if risposta and arg["id"] in risposta["scelte"]:
             scelte = []
-            for s in risposta.get("scelte", {}).get(arg["id"], [])[: arg["max"]]:
+            for s in risposta["scelte"][arg["id"]][: arg["max"]]:
                 if isinstance(s.get("n"), int) and 0 <= s["n"] < len(lista):
                     n = dict(lista[s["n"]])
                     n["titolo_it"] = s.get("titolo_it") or ""
@@ -283,7 +307,7 @@ def notifica(uscita):
         return
     righe = uscita["in_breve"] or [
         (a["notizie"][0].get("titolo_it") or a["notizie"][0]["titolo"]) for a in uscita["argomenti"] if a["notizie"]
-    ][:3]
+    ]
     totale = sum(len(a["notizie"]) for a in uscita["argomenti"])
     messaggio = {
         "topic": topic,

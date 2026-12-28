@@ -51,7 +51,8 @@
       "nome": "Attualità",
       "ore": 20,
       "max": 8,
-      "parole_chiave": [],
+      "criterio": "Qui conta l'importanza generale dei fatti, non gli interessi di chi legge: includi sempre guerre, attacchi militari, crisi internazionali, disastri e grandi decisioni politiche o economiche, e mettili per primi.",
+      "parole_chiave": ["guerra", "attacco", "attacca", "raid", "bombard", "missil", "terremoto", "attentato", "war ", "attack", "strikes", "missile", "earthquake"],
       "fonti": [
         {"nome": "ANSA", "url": "https://www.ansa.it/sito/ansait_rss.xml"},
         {"nome": "Sky TG24", "url": "https://tg24.sky.it/rss/tg24.xml"},

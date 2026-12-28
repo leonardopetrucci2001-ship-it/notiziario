@@ -3,8 +3,10 @@ name: Rassegna del mattino
 on:
   schedule:
     # 05:15 UTC = 07:15 in Italia d'estate, 06:15 d'inverno.
-    # GitHub a volte parte con qualche minuto di ritardo.
+    # GitHub a volte parte anche con diverse ore di ritardo.
     - cron: "15 5 * * *"
+    # Seconda edizione: sostituisce quella del mattino con le notizie uscite nel frattempo.
+    - cron: "15 14 * * *"
   workflow_dispatch: {}   # pulsante "Run workflow" per lanciarla a mano
 
 permissions:
@@ -17,7 +19,7 @@ concurrency:
 jobs:
   aggiorna:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
 
