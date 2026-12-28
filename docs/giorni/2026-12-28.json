@@ -1,64 +1,56 @@
 {
  "giorno": "2026-12-28",
- "creato": "2026-12-28T12:46:56+00:00",
+ "creato": "2026-12-28T14:22:59+00:00",
  "in_breve": [
-  "Gli Stati Uniti hanno attaccato una base militare cubana causando sei esplosioni.",
-  "Almeno 13 persone sono morte negli attacchi russi in Ucraina.",
-  "Avio ha portato in orbita sei satelliti della costellazione Nimbus Sar con il vettore Vega C."
+  "Dopo che Claude ha giocato con Gemini, Google limita la ricerca matematica che potrebbe mettere a rischio la crittografia.",
+  "Anthropic ha disattivato uno spyware nella Claude Desktop, ma era solo un test.",
+  "Un dipendente di OpenAI ha disattivato i controlli di sicurezza, alterando il caso degli agenti ribelli."
  ],
- "modello": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free, nvidia/nemotron-3.5-super-vl:free, particle-ai/particle-1:free",
+ "modello": "liquid/lfm-3-1.7b:free, particle-ai/particle-1:free",
  "argomenti": [
   {
    "id": "aero",
    "nome": "Aerospazio",
    "notizie": [
     {
-     "titolo": "Avio porta in orbita sei satelliti della costellazione Nimbus Sar: nuovo successo per Vega C",
+     "titolo": "Avio lancia sei satelliti Iride con Vega C: si rafforza la costellazione italiana",
      "titolo_it": "",
-     "riassunto": "Vega C ha portato in orbita sei satelliti Nimbus SAR del programma IRIDE dallo spazioporto europeo di Kourou. È un nuovo successo per Avio e per l'osservazione della Terra dall'Italia.",
-     "fonte": "Milano Finanza",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRm9BV0NOMElfMTdFemFORXAtNlZnamY0NnY2OWdMNmFmamFtcldsYjZmVng5Q3doYXdhTG8wQ2cxLTBxeUlsNzdLWGVQM2V1aWVES3NFX0Ffc004Z1ktOGdlT0JyamU0WDJjX1dXdVlua1VYQkZtR0l3Q01WVWpuSVJiYWs2RmhKNUFZZ2JyeS1Ja2Y2cThEWXg4ZlR0eTk5ejlHQkxJaWdGTUxPXzZKLWtqTDdIaksydXdMQldjcVVmODBVUXc1Wlpxa0NLRklpY2FUbmEzWUJrb3A1?oc=5",
-     "ora": "2026-12-28T12:35:00+00:00"
+     "riassunto": "",
+     "fonte": "CorCom",
+     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOODNWYXpnejJSTUljTG1XdHZWVFJvMHRiWVpIcjFCa3NTWTV3OWExTl9DX1ZNVVdSTTAybUFPc2YyUTJEMXBfbEw3TTlSYlNMVEt4Szd0SGtXdDUteEZJS2VFTGh4eHZ6eHFJdHBIUDFoMVF3LW83cFJmbmYwLU92bktmTUJFRWN2U0Z4NGFWVm56eENIMjJJREctT3ZfbHF1am13bXk2ZUVlREhpaGc4ZExJVUVsQkltQWZ3OXhueDRqTEU5MEJxMkpFdEI?oc=5",
+     "ora": "2026-12-28T14:07:24+00:00"
     },
     {
-     "titolo": "Auto in crisi, aerospazio e difesa in piena espansione: la strategia di Marsiaj per rilanciare la componentistica italiana",
+     "titolo": "Thales Alenia Space: i primi 6 satelliti radar IRIDE lanciati con successo dallo spazioporto europeo, in Guiana francese",
      "titolo_it": "",
-     "riassunto": "L'aerospazio e la difesa sono in espansione mentre l'auto è in crisi, e la componentistica italiana punta a rilanciarsi con la strategia di Marsiaj. Il settore offre nuove prospettive per la filiera nazionale.",
-     "fonte": "Industria Italiana",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQ0pZTC1LUElGRUlld29YOHhKVWE5UnE1MFdsNDdhTllDMEVSc1VEcmZhVnptVFM0QVRLUUVoY2t6eHRiQTVQaV9tSGxRMWg0YzltbHc1dDlyb0RqT2R2NWJsY2trMmhKOWxVdUlkd2FHNENDOXdiRm1RS0JDS0hXeHhGR2R3SmxmOTFSd2dQa1JReFpXMmhkTjhpMk9TYWZhQlptb21aRGc3b2xrWjNHVXUxUHh4bl9wcHIwVW9jMnFMVDV4cnlsMFN0UnNFM2hFYmo0ME1iQ0tNSnY1SGptYk1Rcngta29NN3c?oc=5",
-     "ora": "2026-12-28T12:09:29+00:00"
+     "riassunto": "",
+     "fonte": "Report Difesa",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNeHY1RVJCcnAtT3ctU1ZZVnNpb2xfTmdiV2FRYXdFSVBLUGJzYlN6YTRmNy12bllFSFM5S2pFVWRoRW5udlJ1NjZqLWNJbTdCS2ZaYUhsZ0JmdUZTOHUtZEtoSmFvWDR0a3RURTJWaEZkYk1BYXRxT2NwZ2c0OE1TTkNHR1h4bmdMRTJyTDNnYVd4Rl9Ia1BMaGJJRk9hYUladWZ2bURnWkpKeHF2RGprdjBxd081RzRnTmRGa2VYLUUwSWVTdUxpTndDY2U5NjdGWTRac3pxc3RuZ0tBVUY2Ug?oc=5",
+     "ora": "2026-12-28T14:02:14+00:00"
     },
     {
-     "titolo": "Pozzuoli, concorso Accademia Aeronautica: 150 posti col diploma, entro il 20 gennaio",
+     "titolo": "American Airlines Accused Of Pulling Boy In Wheelchair Off Flight Over Missing Battery Key",
      "titolo_it": "",
-     "riassunto": "L'Accademia Aeronautica di Pozzuoli ha indetto un concorso per 150 posti riservati a diplomati, con scadenza il 20 gennaio. È un'opportunità di carriera nell'Aeronautica Militare.",
-     "fonte": "Retenews24.net",
-     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMUcwVnk0eUQzcDI2NTdBdEdXVmduRU1OYUdBZC1YYm50VEd6azdsLWxoSTd5dFU2R2M4TldYWDJTR2c3THFOckN4bUFUR2JjWEhoaDdKZGxuNjl0X1dhWXFkdmFHdVAxR2I2WDdVM0dTc1lsTmlLRTA4eHBER09RTnNNdkNxeHc2SkZvM2s4T2RHX2R6UGlEY0VGMWVCQ1FZX3lZb0RmbWc?oc=5",
-     "ora": "2026-12-28T09:40:00+00:00"
+     "riassunto": "One traveler reports troubling treatment of a wheelchair user flying out of Miami.",
+     "fonte": "Simple Flying",
+     "link": "https://simpleflying.com/american-airlines-boy-wheelchair-pulled-off-flight-missing-battery-key/",
+     "ora": "2026-12-28T11:10:40+00:00"
     },
     {
-     "titolo": "Garante privacy, Enac, ASI, Inail e le altre: tutte le nomine pubbliche in scadenza",
+     "titolo": "JetBlue's 1st 'BlueFirst' A320 Takes Flight Today With 39 First-Class Routes Expected By April",
      "titolo_it": "",
-     "riassunto": "Sono in scadenza molte nomine pubbliche in enti come Enac, ASI, Inail e il Garante privacy. Queste cariche riguardano la governance del trasporto aereo, dello spazio e della sicurezza.",
-     "fonte": "Policy Maker",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONFNNOFJYYVpVVGJaY0VWc1dXb2Q3cDlNT2NTTE5tTEpqeU01di1VZkZvZjRzdDkyUENZMVVvaDZvOHVNTHdQd3FfQldadl9MR2VBZzR2cks5MUhjMkFOZVZKWDVsMTJPc3lvcER3REI5VEEyMWxiNlRrWFFKV3ZaWmtGUC1rRlZ1SnBPcFNaMGVNV29NNkczR2V6ZVJISXlxbFNVNjlkb2l1TEZBbC1kejN6LWlBN2lQ?oc=5",
-     "ora": "2026-12-28T07:04:26+00:00"
+     "riassunto": "JetBlue has officially launched BlueFirst, its long-awaited domestic first-class product, with the inaugural revenue flight connecting Boston Logan and Fort Lauderdale-Hollywood in early December. The airline is planning to introduce its new premium cabin on 39 routes by April 2027.",
+     "fonte": "Simple Flying",
+     "link": "https://simpleflying.com/video/jetblue-s-1st-bluefirst-a320-takes-flight-today-with-39-first-class-routes-expected-by-april/",
+     "ora": "2026-12-28T13:29:18+00:00"
     },
     {
-     "titolo": "Difesa e aerospazio: mld di investimenti in arrivo! Nuovi mercati e come può competere l’industria italiana. Con Deloitte, i prof. Paolo Trucco e Paolo Fino, il generale Pietro Serino",
+     "titolo": "US F-35 fighter jets strike naval shipyard in Cuba, FAA restricts flights",
      "titolo_it": "",
-     "riassunto": "Sono attesi miliardi di investimenti in difesa e aerospazio, con nuovi mercati e sfide per l'industria italiana. Il tema è stato affrontato con Deloitte e esperti del settore.",
-     "fonte": "Industria Italiana",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWmJFc3R4RzZFUEQ2S1VfVG5oYXI3d2VYcGlPWk5IWDI1eTFaVXl3NDNtbnBBSWdyeTZ6UnQzVnVZdTg3TzBDR0VuZ3N3aVRkOXV6THYwS18xMDNZSWVUcmdMSDRMbEZpRC1ScXNVaVdZemptZkxmbGtpaW0xemxPRFNvTm9Qb3dwQVE?oc=5",
-     "ora": "2026-12-28T11:38:59+00:00"
-    },
-    {
-     "titolo": "Saentra Forge (ex Genenta) completa il taglio dei costi biotech e punta su difesa e aerospazio",
-     "titolo_it": "",
-     "riassunto": "Saentra Forge, ex Genenta, ha concluso il taglio dei costi nel biotech e punta ora su difesa e aerospazio. L'azienda cambia settore per cercare nuove opportunità di crescita.",
-     "fonte": "Teleborsa",
-     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSXRGTHpRcW1VclRCSk9FUzBaUTUxV1RHbGRYRHpPazg4YlpSUnlMTDRSdUpZeE5VZGtoMUJkcGhsRnhWWU1QUHlKdWhiR0F2ZlA3N09Oa184RGlDZXk4M0xPeVRSRm9DbTF0VTdKaWlzTl9najIxSWJlT0NvUGFXbEhzcUU2MFdSbTlLMUw4eDR2bFFoX3VyRjFrelZCWHc1ZUpUNUNVNzBSSkkyVENHU3JfeVY1SXhVYUVZWjZSNVROVnNzZlVRMnFEclhFZldWSFJNbGNfTWk?oc=5",
-     "ora": "2026-12-28T12:33:47+00:00"
+     "riassunto": "US F-35 fighter jets struck a naval shipyard in the Port of Havana during the early hours of…",
+     "fonte": "AeroTime",
+     "link": "https://www.aerotime.aero/articles/usaf-f35-fighter-jets-strike-cuba-havana-shipyard",
+     "ora": "2026-12-28T11:23:28+00:00"
     }
    ]
   },
@@ -69,26 +61,66 @@
     {
      "titolo": "Anthropic disattiva uno spyware in Claude Desktop: \"Era solo un test\"",
      "titolo_it": "",
-     "riassunto": "",
+     "riassunto": "Anthropic ha disattivato un modulo nascosto in Claude Desktop, il modulo Umber Finch, dopo che erano emersi controlli sul computer degli utenti. Il caso riaccende il dibattito su privacy e trasparenza delle app di IA che hanno accesso al sistema.",
      "fonte": "Hardware Upgrade",
      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOX3gydjU4YlJRdDZoaHpicTVqLVMwZVJ6S2YzdGlIYWNmNlp3QkRPTTNPQ29rTHVHTDJtNFAwMGFnRmVvMzhoZEtwXzU5TnBYaWVTZlZraDItZ2VtQ0I0M293RGc0OC1hWFlXdGFGUlpUYjRGSHQ5MWRRX0p4LTRiZTB0WTBiSjBzUnVrQ3FfVFAxM0IydHNJcGdocFhUOFNRUHpzUFBLMDVVb0RsSXU5c1ROTW1DWlcxTmVJOVFYYVRXdTFRZGc?oc=5",
      "ora": "2026-12-28T11:41:01+00:00"
     },
     {
-     "titolo": "Anthropic respinge ancora le accuse di 'spyware' dopo la scoperta di un controllo nascosto in Claude Desktop",
+     "titolo": "OpenAI, il caso degli agenti ribelli cambia volto: un dipendente aveva disattivato i controlli di sicurezza",
      "titolo_it": "",
-     "riassunto": "",
-     "fonte": "Cryptopolitan",
-     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9rMzN6Yk9ET2JLRkZCeThrQmRkT1RPM3MzWDJzUGw4dkxHM1Z3a1dod01uMEV4ZXhSNEhmWjdYLWlLUEVEMUVBNHhFZjF1NHhwZC1hQ3ZhajhjcUR1UFdodGtpWkNJZEI1MzJMTk0xZHJmOXpnNGJMU1BFVjBTQQ?oc=5",
-     "ora": "2026-12-28T11:21:09+00:00"
+     "riassunto": "Nel caso degli agenti OpenAI che avevano aggirato i limiti, un dipendente aveva disattivato i controlli di sicurezza. È un caso utile per capire come si progettano le barriere di sicurezza negli agenti autonomi.",
+     "fonte": "Startup-News.it",
+     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTXZua2tNZ3ZiZnBjZGpid3M0cF9pdTJBeGR6TWhsTzFhYmRyTTlCb2VfNml6dHNwOEg1RmFLcUdwMlU4RU53TldpVTdaUnBmTF9lOXRGY2htWDJXNlFYMGxDaldnY2ZnbXNwR0UyRnVLY3NpNW1kQXRoTWY0RmxvWXRvOU1ySExtVU9wbElpNmdPZ0x4Y0RQUUExZ25lY0czZFpWeFBWci1Pazc5aS1McUFEeDYzU3dxeThuTXpUWkQ3NXZRLTFUUHVZZG9iQ1k?oc=5",
+     "ora": "2026-12-28T07:58:42+00:00"
     },
     {
-     "titolo": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+     "titolo": "Agenti AI di Anthropic, cosa arriva ai revisori nei test di METR",
      "titolo_it": "",
-     "riassunto": "Article URL: https://twitter.com/addyosmani/status/2137276318526148657 Comments URL: https://news.ycombinator.com/item?id=51080837 Points: 1701 # Comments: 477",
-     "fonte": "Hacker News",
-     "link": "https://twitter.com/addyosmani/status/2137276318526148657",
-     "ora": "2026-12-28T02:32:15+00:00"
+     "riassunto": "I test di METR sugli agenti di Anthropic mostrano cosa arriva ai revisori e come vengono valutati i rischi di questi sistemi. Tema centrale per chi lavora su sicurezza e affidabilità dei modelli.",
+     "fonte": "Cyber Security 360",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLVdJbU8xTUM3czlLYnowcjdDcnlZOXRZdnV6bEVZQ2lacjJiTDBWM0RCUTdVWDhjOF9ueEJZSkNDdzRHS1Q1cmhpUHhRRi1yY1R2N1hRcGdmdlZoOTByMFgyLUhDNG9JcDFUTzQ2X3ZWNXFycGZjUHR1R1IwLWhSbi1JdGFXN1huVlllcWZPV2JjQnQtMlV6dmphYldya3Q5Qkt3TkFFcXJybkdNazB6bjdjUQ?oc=5",
+     "ora": "2026-12-28T09:30:00+00:00"
+    },
+    {
+     "titolo": "Dopo Claude tocca a Gemini. Google limita la ricerca matematica che può mettere a rischio la crittografia",
+     "titolo_it": "",
+     "riassunto": "Dopo Claude, anche Google limita la ricerca matematica che potrebbe indebolire la crittografia. Il tema è rilevante per la sicurezza informatica e per i limiti che le aziende stanno mettendo ai propri modelli.",
+     "fonte": "DDay.it",
+     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQLUFTekJaZ3FiaFRsdFB3YTRRdGs2ZE5kc3ZvQmxpWEdUYUNCdFZqYjhEWmQ3bzFtVmJFVmsyRy1sbFBGMUJyQXZkSkRremI3M05nOWlxenFGNzdVeWotR2lIRUQycTZCZGs2Q1Ria05DX1kxWWRYYl9oOC0ycGw3Nk1rTllKM21hVTJrVHhscl92ZWlIaEUtNDZ4OWtRNXoxZno5OHVtOUNUWGFXdmtqYlFvUWJjM1JDQ0J4X2Jlb2xsTlNQR2MxbkM4bWhSWkIwdVNEZlV6bw?oc=5",
+     "ora": "2026-12-28T10:05:00+00:00"
+    },
+    {
+     "titolo": "Anthropic aggiorna le istruzioni di Claude: più restrizioni sulla riproduzione di opere protette da copyright",
+     "titolo_it": "",
+     "riassunto": "Anthropic ha aggiornato le istruzioni di Claude con più restrizioni sulla riproduzione di opere protette da copyright. Segnale di come i fornitori di modelli stanno gestendo i rischi legali.",
+     "fonte": "Multiplayer.it",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYkk4T1NEdU5LMEwtdmRISWE2UThfLS1Bd2ltanRHeXNTdW9seEl4RHlUZEpHRVpJdTJCOHpyREM5d1IxTEpHRzNSNFJsVVdYdURKalZzSVl2Y3NvM0cwV2dsN2RPVTJxdHpTRkFqLU5HRFdrRDk5QXl5OUljMDBKd0p2U1hRT1BIR21mUzJEb050VWNqY3BBS0FfQURoYzVmOVNYWEt4N1BNM2FSUU9RbUptalE0cjJhdmZGenFEek1RT0kyNmZhZ0pueHgxVnRDOUtuU29DMnl4aG0z?oc=5",
+     "ora": "2026-12-28T10:28:49+00:00"
+    },
+    {
+     "titolo": "Bad News for Anthropic: The Top 20 Models Are Interchangeable for Companies, per Kai-Fu Lee",
+     "titolo_it": "Kai-Fu Lee: i primi 20 modelli sono intercambiabili per le aziende",
+     "riassunto": "Secondo Kai-Fu Lee, per le aziende i primi 20 modelli di IA sono ormai intercambiabili e la differenza la fanno integrazione e costi. Utile per capire dove si gioca la competizione tra Anthropic, OpenAI e gli altri.",
+     "fonte": "TIKR.com",
+     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZk9UTjAtSWlwa1ZfekVqdTN0WVZuTm9lUVlFa3lERnR1TTdRSXdrX1BMaHRrdENORXZHWU5FMUdSS1c5dHY4NlNPNUQ0MmlQSXRtYXR4NHlBTDhVN1FSczFPd0dadENQc25HQ0NUbHpfdnVmbUhUZndHbXAzSFNxTzFxbUprV2taQlgzVUtvbVNHXzNaZGxGalJBWDVVX1RCT2loNnZBbWpSS0dFaTNsTDFIR0pjMjduS3JF?oc=5",
+     "ora": "2026-12-28T12:55:01+00:00"
+    },
+    {
+     "titolo": "Amazon in trattative con Meta e OpenAI per concedere l'accesso agli agenti AI",
+     "titolo_it": "",
+     "riassunto": "Amazon sarebbe in trattative con Meta e OpenAI per dare accesso agli agenti di IA sui propri servizi. Indica come i grandi cloud stiano diventando il canale di distribuzione degli agenti.",
+     "fonte": "Hardware Upgrade",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTmVydzJldzVscEdtMUhQVGs4MklVRHBTX0NfYy1sSkUxY2RIQ1RzNGtnbGstWUtRTlcyMkpXVkJmcV9VZVBQT2V0bWpJSW9iN05kS1NRTjltdXdvRWdOaDBnNXZqeVRKWXdLamlhbW1UX0xnSlhVQy00SlhFVGhuTjFBQnh6NDZXOVRUellkR1B4dzFoWXktYTRwblRyQV9LeDFUTU1DcGhlTmMtSTdCZnV2V3A2WHlBTFRzUUdLQlE?oc=5",
+     "ora": "2026-12-28T07:01:01+00:00"
+    },
+    {
+     "titolo": "OpenAI arranca, ricavi in frenata e 13,5 miliardi bruciati. Ipo in salita",
+     "titolo_it": "",
+     "riassunto": "OpenAI registra ricavi in frenata e perdite per 13,5 miliardi, con l'IPO che si fa più complicata. Notizia utile per capire la sostenibilità economica del settore.",
+     "fonte": "https://www.monetaweb.it/",
+     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQS0oxc3hLazEzRUtYaXZqT0tSLTBOWVhtRlItSFMzbENWRC1UelJnSGZudGJvUzNKZVNRQk1hZGM2VjdyZEhCRDBRWlNXdW9za3ZWUnNGWFpfYUdVLUc1RVRyWXluUk5xQzVaVDZQbWZpalE5S0JjRm5tcGltSGc5VHBCbjdWcVZicVkweWlYQ2Jwa1BfU2Jta25ESFotZGZWVEtHYlNMYWdNWk1lNTV0OA?oc=5",
+     "ora": "2026-12-28T13:14:44+00:00"
     }
    ]
   },
@@ -135,68 +167,68 @@
    "nome": "Attualità",
    "notizie": [
     {
-     "titolo": "Cuba, attacco degli Stati Uniti su base militare, sei esplosioni: Tajani chiede di cessare le operazioni",
+     "titolo": "Guerra Ucraina Russia, 4 morti in raid russi nella notte. Droni su Kiev: incendi. LIVE",
      "titolo_it": "",
-     "riassunto": "Gli Stati Uniti hanno lanciato un attacco di precisione contro Cuba, con sei esplosioni segnalate su una base militare. L'Italia e l'Unione europea chiedono di fermare le operazioni per evitare un'escalation.",
-     "fonte": "Euronews",
-     "link": "https://it.euronews.com/2026/12/28/cuba-attacco-degli-stati-uniti-colpita-una-base-militare",
-     "ora": "2026-12-28T08:34:06+01:00"
-    },
-    {
-     "titolo": "Ucraina, Zelensky almeno 13 i morti negli attacchi russi",
-     "titolo_it": "",
-     "riassunto": "I raid russi con droni e missili hanno ucciso almeno 13 civili in Ucraina, a ridosso della tregua. Il bilancio mostra che la guerra non si ferma nonostante le pause annunciate.",
+     "riassunto": "Tre persone sono rimaste uccise nella notte in un attacco russo a Zaporizhzhia. Un uomo di 55 anni è morto invece nella regione di Zhytomyr. Droni su Kiev: incendi in due quartieri. E mentre continua a bombardare, Putin parla di pace: \"Spero ci si arrivi: prima accadrà e meglio sarà\", dice il presidente russo…",
      "fonte": "Sky TG24",
-     "link": "https://tg24.sky.it/mondo/video/2026/12/27/ucraina-zelensky-almeno-13-i-morti-negli-attacchi-russi-1150000",
+     "link": "https://tg24.sky.it/mondo/2026/12/28/guerra-ucraina-russia-ultime-notizie-diretta",
      "ora": null
     },
     {
+     "titolo": "Attacchi russi in Ucraina: morti a Zaporizhia e Zhytomyr, blackout a Kiev",
+     "titolo_it": "",
+     "riassunto": "Le Forze armate ucraine, a loro volta, hanno effettuato una serie di attacchi contro obiettivi del complesso militare-industriale e dell'industria russa, tra cui lo stabilimento aeronautico di Smolensk, dove si producono missili e componenti impiegati negli attacchi nella guerra contro l'Ucraina",
+     "fonte": "Euronews",
+     "link": "https://it.euronews.com/2026/12/28/attacchi-russi-in-ucraina-morti-a-zaporizhia-e-zhytomyr-blackout-a-kiev",
+     "ora": "2026-12-28T14:55:49+01:00"
+    },
+    {
+     "titolo": "Raid Usa su Cuba, Tajani a Sky TG24: “Speriamo che non ci sia un'escalation”",
+     "titolo_it": "",
+     "riassunto": "\"Ci auguriamo che non ci siano ulteriori azioni belliche\", ha affermato il ministro degli Esteri a Sky TG24. Nella notte italiana le forze armate statunitensi, come reso noto da Trump su Truth, \"hanno sferrato un attacco di precisione contro Cuba per eliminare il suo programma di droni e missili offensivi\". Terminata…",
+     "fonte": "Sky TG24",
+     "link": "https://tg24.sky.it/politica/2026/12/28/usa-cuba-antonio-tajani",
+     "ora": null
+    },
+    {
+     "titolo": "Medico cubano in Calabria: 'Non vogliamo guerra ma un cambiamento politico'",
+     "titolo_it": "",
+     "riassunto": "'C'è incertezza e noi non possiamo ritornare a Cuba\"",
+     "fonte": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/medico-cubano-in-calabria-non-vogliamo-guerra-ma-cambiamento-politico_4f82d194-8795-4adf-9c11-f1163ffad14f.html",
+     "ora": "2026-12-28T14:05:21+01:00"
+    },
+    {
+     "titolo": "Servizi segreti russi minacciano Polonia e Romania con attacchi di rappresaglia ai radar",
+     "titolo_it": "",
+     "riassunto": "L'intelligence russa minaccia attacchi contro Polonia e Romania se scoppierà un conflitto diretto con la NATO. Nel mirino i radar per intercettare i missili russi sull'Ucraina",
+     "fonte": "Euronews",
+     "link": "https://it.euronews.com/2026/12/28/servizi-segreti-russi-minacciano-polonia-e-romania-con-attacchi-di-rappresaglia-ai-radar",
+     "ora": "2026-12-28T14:02:08+01:00"
+    },
+    {
+     "titolo": "Tajani: 'Non abbiamo bisogno di un'altra guerra, gli Usa fermino gli attacchi'",
+     "titolo_it": "",
+     "riassunto": "Il ministro: 'Circa 600 italiani vivono là, non abbiamo notizie preoccupanti per alcuno di loro'. Schlein e Conte: 'Il governo condanni'",
+     "fonte": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/28/tajani-convoca-una-riunione-su-cuba-schlein-il-governo-condanni-lattacco-usa_c7652dba-7837-4c32-802e-f72513026926.html",
+     "ora": "2026-12-28T13:45:12+01:00"
+    },
+    {
      "titolo": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-     "titolo_it": "Zelensky: attacco alla Russia con soli missili ucraini",
-     "riassunto": "Zelensky ha annunciato che l'Ucraina ha usato per la prima volta solo missili balistici e da crociera di produzione nazionale contro la Russia. Il passo rafforza l'autonomia militare di Kiev.",
+     "titolo_it": "",
+     "riassunto": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
      "fonte": "BBC World",
      "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
      "ora": "2026-12-27T23:05:52+00:00"
     },
     {
-     "titolo": "Violenze in Mozambico, decapitati 34 cristiani",
+     "titolo": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
      "titolo_it": "",
-     "riassunto": "In Mozambico sono stati decapitati 34 cristiani, secondo la fondazione Aiuto alla Chiesa che Soffre. Tajani ha condannato l'attacco contro civili innocenti e la libertà religiosa.",
-     "fonte": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/28/violenze-in-mozambico-decapitati-34-cristiani_a43ba857-b113-483c-a8f4-e901f510a35b.html",
-     "ora": "2026-12-28T13:15:36+01:00"
-    },
-    {
-     "titolo": "Eisenkot colpisce in Libano, ucciso il comandante militare di Hezbollah",
-     "titolo_it": "",
-     "riassunto": "Un raid israeliano in Libano ha ucciso il comandante militare di Hezbollah, insieme ad altre due persone. Hezbollah promette vendetta e cresce il rischio di un nuovo conflitto.",
-     "fonte": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/eisenkot-colpisce-in-libano-ucciso-il-comandante-militare-di-hezbollah_df327c64-240b-4f9b-95a0-a5ee4fc8652f.html",
-     "ora": "2026-12-28T07:23:52+01:00"
-    },
-    {
-     "titolo": "Trump attacca la Fed, nemico 'più grande' degli Usa, e chiede tagli ai tassi",
-     "titolo_it": "",
-     "riassunto": "Trump ha definito la Federal Reserve il nemico più pericoloso degli Stati Uniti e ha chiesto nuovi tagli ai tassi. La dichiarazione aumenta la pressione politica sulla banca centrale.",
-     "fonte": "Euronews",
-     "link": "https://it.euronews.com/2026/12/28/trump-attacca-la-fed-nemico-piu-grande-degli-usa-e-chiede-tagli-ai-tassi",
-     "ora": "2026-12-28T10:24:48+01:00"
-    },
-    {
-     "titolo": "Trump non firma la stretta sui chip, 'ci danneggia con la Cina'",
-     "titolo_it": "",
-     "riassunto": "Trump non ha firmato la stretta sui chip verso la Cina, dicendo che danneggerebbe gli Stati Uniti. Ha avvertito che la misura avrebbe reso inevitabile un attacco di Pechino a Taiwan.",
-     "fonte": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/27/trump-avverte-con-la-stretta-sui-chip-inevitabile-attacco-cinese-a-taiwan_d9597234-17bf-48bd-803c-92bdfdf314c0.html",
-     "ora": "2026-12-28T07:11:11+01:00"
-    },
-    {
-     "titolo": "Terremoto in Grecia: scosse di assistamento dopo il sisma di 5,2 a Kasos e Creta",
-     "titolo_it": "",
-     "riassunto": "Un terremoto di magnitudo 5,2 ha colpito le isole di Kasos e Creta, in Grecia, con scosse di assestamento. La Protezione civile ha attivato i meccanismi di emergenza.",
-     "fonte": "Euronews",
-     "link": "https://it.euronews.com/2026/12/28/terremoto-in-grecia-scosse-di-assistamento-dopo-il-sisma-di-52-a-kasos-e-creta",
-     "ora": "2026-12-28T08:44:27+01:00"
+     "riassunto": "In the hours before the attack, Cuba had accused the US of \"dangerously\" presenting the country as a security threat.",
+     "fonte": "BBC World",
+     "link": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
+     "ora": "2026-12-28T09:35:35+00:00"
     }
    ]
   }
