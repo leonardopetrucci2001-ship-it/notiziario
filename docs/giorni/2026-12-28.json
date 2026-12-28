@@ -1,80 +1,64 @@
 {
  "giorno": "2026-12-28",
- "creato": "2026-12-28T12:37:36+00:00",
+ "creato": "2026-12-28T12:46:56+00:00",
  "in_breve": [
-  "L'Italia lancia sei satelliti Nimbus SAR per il programma Iride su un razzo Vega C, e Italy launches six Nimbus SAR satellites for the Iride programme aboard a Vega C rocket.",
-  "Il settore aerospaziale è in espansione con investimenti miliardari e la strategia di Marsiaj per rilanciare la componentistica italiana, while the aerospace sector is expanding thanks to multi billion euro investments and the plan of Marsiaj to revive Italian components.",
-  "Anthropic ha confermato un controllo nascosto e un trojan su Claude Desktop, sollevando preoccupazioni sulla sicurezza dei modelli linguistici, and Anthropic confirms a hidden control and a trojan on Claude Desktop, raising concerns about the security of language models."
+  "Gli Stati Uniti hanno attaccato una base militare cubana causando sei esplosioni.",
+  "Almeno 13 persone sono morte negli attacchi russi in Ucraina.",
+  "Avio ha portato in orbita sei satelliti della costellazione Nimbus Sar con il vettore Vega C."
  ],
- "modello": "google/gemma-4-31b-it:free, liquid/lfm-3-1.7b:free, nvidia/nemotron-3.5-lightning:free",
+ "modello": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free, nvidia/nemotron-3.5-super-vl:free, particle-ai/particle-1:free",
  "argomenti": [
   {
    "id": "aero",
    "nome": "Aerospazio",
    "notizie": [
     {
-     "titolo": "Avio lancia con successo sei satelliti Nimbus SAR per il programma Iride a bordo di un lanciatore Vega C",
+     "titolo": "Avio porta in orbita sei satelliti della costellazione Nimbus Sar: nuovo successo per Vega C",
      "titolo_it": "",
-     "riassunto": "Avio ha lanciato con successo sei satelliti Nimbus SAR per il programma Iride tramite Vega C. È un traguardo fondamentale per l'osservazione della Terra e per l'industria spaziale italiana.",
-     "fonte": "Italpress",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONEI1OXpmQV8zZDFfMThKUVhCQUx0dzY3ZnN1LUhOYzVOQi11bUZLdl84NzhTeFJrTEFJZVFrMUVCODFkb05RUHdqTVZnUzFwbXhzc2NZbnppRHJGSU1XVE5Rc0l3NmxXN0xmek1uc0FLT1kwcDhRRnBsSU9LVTh6LVAtWFFqR1gxUE5ncG1lQ04yYW1yZEJSYzF0d0dyakVGaVB2WTdCWGtHSlk0cG5nLTlsR3pDeUVEVzZpdGlWN1ZBWURLQUR3VWN1cw?oc=5",
-     "ora": "2026-12-28T12:10:26+00:00"
-    },
-    {
-     "titolo": "Difesa e aerospazio: mld di investimenti in arrivo! Nuovi mercati e come può competere l’industria italiana. Con Deloitte, i prof. Paolo Trucco e Paolo Fino, il generale Pietro Serino",
-     "titolo_it": "",
-     "riassunto": "Un dibattito tra esperti e Deloitte analizza i miliardi di investimenti previsti per difesa e aerospazio. Utile per comprendere le tendenze di mercato e la competitività dell'industria nazionale.",
-     "fonte": "Industria Italiana",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWmJFc3R4RzZFUEQ2S1VfVG5oYXI3d2VYcGlPWk5IWDI1eTFaVXl3NDNtbnBBSWdyeTZ6UnQzVnVZdTg3TzBDR0VuZ3N3aVRkOXV6THYwS18xMDNZSWVUcmdMSDRMbEZpRC1ScXNVaVdZemptZkxmbGtpaW0xemxPRFNvTm9Qb3dwQVE?oc=5",
-     "ora": "2026-12-28T11:38:59+00:00"
+     "riassunto": "Vega C ha portato in orbita sei satelliti Nimbus SAR del programma IRIDE dallo spazioporto europeo di Kourou. È un nuovo successo per Avio e per l'osservazione della Terra dall'Italia.",
+     "fonte": "Milano Finanza",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRm9BV0NOMElfMTdFemFORXAtNlZnamY0NnY2OWdMNmFmamFtcldsYjZmVng5Q3doYXdhTG8wQ2cxLTBxeUlsNzdLWGVQM2V1aWVES3NFX0Ffc004Z1ktOGdlT0JyamU0WDJjX1dXdVlua1VYQkZtR0l3Q01WVWpuSVJiYWs2RmhKNUFZZ2JyeS1Ja2Y2cThEWXg4ZlR0eTk5ejlHQkxJaWdGTUxPXzZKLWtqTDdIaksydXdMQldjcVVmODBVUXc1Wlpxa0NLRklpY2FUbmEzWUJrb3A1?oc=5",
+     "ora": "2026-12-28T12:35:00+00:00"
     },
     {
      "titolo": "Auto in crisi, aerospazio e difesa in piena espansione: la strategia di Marsiaj per rilanciare la componentistica italiana",
      "titolo_it": "",
-     "riassunto": "La strategia di Marsiaj punta a rilanciare la componentistica italiana spostando il focus dall'auto all'aerospazio. Indica nuove opportunità di crescita per le aziende fornitrici del settore.",
+     "riassunto": "L'aerospazio e la difesa sono in espansione mentre l'auto è in crisi, e la componentistica italiana punta a rilanciarsi con la strategia di Marsiaj. Il settore offre nuove prospettive per la filiera nazionale.",
      "fonte": "Industria Italiana",
      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQ0pZTC1LUElGRUlld29YOHhKVWE5UnE1MFdsNDdhTllDMEVSc1VEcmZhVnptVFM0QVRLUUVoY2t6eHRiQTVQaV9tSGxRMWg0YzltbHc1dDlyb0RqT2R2NWJsY2trMmhKOWxVdUlkd2FHNENDOXdiRm1RS0JDS0hXeHhGR2R3SmxmOTFSd2dQa1JReFpXMmhkTjhpMk9TYWZhQlptb21aRGc3b2xrWjNHVXUxUHh4bl9wcHIwVW9jMnFMVDV4cnlsMFN0UnNFM2hFYmo0ME1iQ0tNSnY1SGptYk1Rcngta29NN3c?oc=5",
      "ora": "2026-12-28T12:09:29+00:00"
     },
     {
-     "titolo": "US F-35 fighter jets strike naval shipyard in Cuba, FAA restricts flights",
-     "titolo_it": "Attacco F-35 a Cuba e restrizioni FAA",
-     "riassunto": "Jet F-35 statunitensi hanno colpito un cantiere navale a Cuba, portando la FAA a restringere i voli. L'evento ha impatti immediati sulla sicurezza del volo e sulla gestione dello spazio aereo.",
-     "fonte": "AeroTime",
-     "link": "https://www.aerotime.aero/articles/usaf-f35-fighter-jets-strike-cuba-havana-shipyard",
-     "ora": "2026-12-28T11:23:28+00:00"
+     "titolo": "Pozzuoli, concorso Accademia Aeronautica: 150 posti col diploma, entro il 20 gennaio",
+     "titolo_it": "",
+     "riassunto": "L'Accademia Aeronautica di Pozzuoli ha indetto un concorso per 150 posti riservati a diplomati, con scadenza il 20 gennaio. È un'opportunità di carriera nell'Aeronautica Militare.",
+     "fonte": "Retenews24.net",
+     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMUcwVnk0eUQzcDI2NTdBdEdXVmduRU1OYUdBZC1YYm50VEd6azdsLWxoSTd5dFU2R2M4TldYWDJTR2c3THFOckN4bUFUR2JjWEhoaDdKZGxuNjl0X1dhWXFkdmFHdVAxR2I2WDdVM0dTc1lsTmlLRTA4eHBER09RTnNNdkNxeHc2SkZvM2s4T2RHX2R6UGlEY0VGMWVCQ1FZX3lZb0RmbWc?oc=5",
+     "ora": "2026-12-28T09:40:00+00:00"
     },
     {
-     "titolo": "What Would Happen To $242 Billion In Airline Ticket Sales If IATA's Settlement System Was Hacked?",
-     "titolo_it": "Cybersecurity e sistema di regolamento IATA",
-     "riassunto": "L'articolo analizza i rischi di un attacco hacker al sistema di vendita biglietti IATA. Rilevante per l'analisi della sicurezza informatica nelle infrastrutture di trasporto aereo.",
-     "fonte": "Simple Flying",
-     "link": "https://simpleflying.com/what-would-happen-airline-ticket-sales-iata-hacked/",
-     "ora": "2026-12-28T12:00:18+00:00"
+     "titolo": "Garante privacy, Enac, ASI, Inail e le altre: tutte le nomine pubbliche in scadenza",
+     "titolo_it": "",
+     "riassunto": "Sono in scadenza molte nomine pubbliche in enti come Enac, ASI, Inail e il Garante privacy. Queste cariche riguardano la governance del trasporto aereo, dello spazio e della sicurezza.",
+     "fonte": "Policy Maker",
+     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONFNNOFJYYVpVVGJaY0VWc1dXb2Q3cDlNT2NTTE5tTEpqeU01di1VZkZvZjRzdDkyUENZMVVvaDZvOHVNTHdQd3FfQldadl9MR2VBZzR2cks5MUhjMkFOZVZKWDVsMTJPc3lvcER3REI5VEEyMWxiNlRrWFFKV3ZaWmtGUC1rRlZ1SnBPcFNaMGVNV29NNkczR2V6ZVJISXlxbFNVNjlkb2l1TEZBbC1kejN6LWlBN2lQ?oc=5",
+     "ora": "2026-12-28T07:04:26+00:00"
+    },
+    {
+     "titolo": "Difesa e aerospazio: mld di investimenti in arrivo! Nuovi mercati e come può competere l’industria italiana. Con Deloitte, i prof. Paolo Trucco e Paolo Fino, il generale Pietro Serino",
+     "titolo_it": "",
+     "riassunto": "Sono attesi miliardi di investimenti in difesa e aerospazio, con nuovi mercati e sfide per l'industria italiana. Il tema è stato affrontato con Deloitte e esperti del settore.",
+     "fonte": "Industria Italiana",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWmJFc3R4RzZFUEQ2S1VfVG5oYXI3d2VYcGlPWk5IWDI1eTFaVXl3NDNtbnBBSWdyeTZ6UnQzVnVZdTg3TzBDR0VuZ3N3aVRkOXV6THYwS18xMDNZSWVUcmdMSDRMbEZpRC1ScXNVaVdZemptZkxmbGtpaW0xemxPRFNvTm9Qb3dwQVE?oc=5",
+     "ora": "2026-12-28T11:38:59+00:00"
     },
     {
      "titolo": "Saentra Forge (ex Genenta) completa il taglio dei costi biotech e punta su difesa e aerospazio",
      "titolo_it": "",
-     "riassunto": "Saentra Forge sposta il proprio focus strategico verso i settori della difesa e dell'aerospazio. Segnala un ulteriore spostamento di capitali e risorse verso queste industrie.",
-     "fonte": "Borsa Italiana",
-     "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNckx2QjVfQld5bGtkakhaSWtmQWtaa1dpZVAtY2hBWEg0akZNMmp2b0YyUlJWWUp2dDNjRFRNUmtQNmRaZ2dUTzV6WmxEaWU0QWpGaHJ0bnBsWjlXaDZBVkNsTkNFQVF1WUNzWVhwR2pQNkVtd0hvdXQxUGtCYTBGWnVuLVlvUjllWl82dHFKV0lhVjROb1J2c2VncEhSUHZ6VG54SHg4V3FFVkdrSnc3NEl3R1oySmZZdld3enEzRVR5aldRM1p1cHd0b0NTVVBVMmt1amdleTFGclpBejZ5QlpUbzB4U3l1bnNCelEwN0xGM1U0YUstLUZ4U0ljcjBQWlFtTFJEUkVvcXIxVUZhUHN3?oc=5",
-     "ora": "2026-12-28T12:33:00+00:00"
-    },
-    {
-     "titolo": "Inside US Airlines’ Long-Haul Expansion in 2026",
-     "titolo_it": "Espansione voli long-haul USA 2026",
-     "riassunto": "Analisi delle nuove rotte a lungo raggio delle compagnie USA e dell'influenza della tecnologia aeronautica sulle strategie di rete. Utile per lo studio dell'evoluzione del traffico aereo globale.",
-     "fonte": "Simple Flying",
-     "link": "https://simpleflying.com/video/inside-us-airlines-long-haul-expansion-in-2026/",
-     "ora": "2026-12-28T12:00:18+00:00"
-    },
-    {
-     "titolo": "UPDATED: Finnish F/A-18 fighter shot down a likely Russian missile over central Finland",
-     "titolo_it": "F/A-18 finlandese abbatte missile russo",
-     "riassunto": "Un caccia finlandese ha intercettato e abbattuto un missile russo sopra la Finlandia. Notizia rilevante per l'analisi delle capacità operative dei velivoli da combattimento.",
-     "fonte": "AeroTime",
-     "link": "https://www.aerotime.aero/articles/finnish-f-a-18-fighter-shoots-down-unidentified-aircraft-over-central-finland",
-     "ora": "2026-12-28T09:32:00+00:00"
+     "riassunto": "Saentra Forge, ex Genenta, ha concluso il taglio dei costi nel biotech e punta ora su difesa e aerospazio. L'azienda cambia settore per cercare nuove opportunità di crescita.",
+     "fonte": "Teleborsa",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSXRGTHpRcW1VclRCSk9FUzBaUTUxV1RHbGRYRHpPazg4YlpSUnlMTDRSdUpZeE5VZGtoMUJkcGhsRnhWWU1QUHlKdWhiR0F2ZlA3N09Oa184RGlDZXk4M0xPeVRSRm9DbTF0VTdKaWlzTl9najIxSWJlT0NvUGFXbEhzcUU2MFdSbTlLMUw4eDR2bFFoX3VyRjFrelZCWHc1ZUpUNUNVNzBSSkkyVENHU3JfeVY1SXhVYUVZWjZSNVROVnNzZlVRMnFEclhFZldWSFJNbGNfTWk?oc=5",
+     "ora": "2026-12-28T12:33:47+00:00"
     }
    ]
   },
@@ -85,7 +69,7 @@
     {
      "titolo": "Anthropic disattiva uno spyware in Claude Desktop: \"Era solo un test\"",
      "titolo_it": "",
-     "riassunto": "Claude identifica una firma di test nucleare in una foto scattata dagli astronauti dell'Apollo 8, dimostrando l'IA nell'analisi di dati storici spaziali.",
+     "riassunto": "",
      "fonte": "Hardware Upgrade",
      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOX3gydjU4YlJRdDZoaHpicTVqLVMwZVJ6S2YzdGlIYWNmNlp3QkRPTTNPQ29rTHVHTDJtNFAwMGFnRmVvMzhoZEtwXzU5TnBYaWVTZlZraDItZ2VtQ0I0M293RGc0OC1hWFlXdGFGUlpUYjRGSHQ5MWRRX0p4LTRiZTB0WTBiSjBzUnVrQ3FfVFAxM0IydHNJcGdocFhUOFNRUHpzUFBLMDVVb0RsSXU5c1ROTW1DWlcxTmVJOVFYYVRXdTFRZGc?oc=5",
      "ora": "2026-12-28T11:41:01+00:00"
@@ -93,58 +77,18 @@
     {
      "titolo": "Anthropic respinge ancora le accuse di 'spyware' dopo la scoperta di un controllo nascosto in Claude Desktop",
      "titolo_it": "",
-     "riassunto": "Google limita le capacità matematiche di Gemini per evitare che l'IA possa indebolire sistemi crittografici, evidenziando i confini di sicurezza nell'uso dell'intelligenza artificiale.",
+     "riassunto": "",
      "fonte": "Cryptopolitan",
      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9rMzN6Yk9ET2JLRkZCeThrQmRkT1RPM3MzWDJzUGw4dkxHM1Z3a1dod01uMEV4ZXhSNEhmWjdYLWlLUEVEMUVBNHhFZjF1NHhwZC1hQ3ZhajhjcUR1UFdodGtpWkNJZEI1MzJMTk0xZHJmOXpnNGJMU1BFVjBTQQ?oc=5",
      "ora": "2026-12-28T11:21:09+00:00"
     },
     {
-     "titolo": "Anthropic conferma il controllo nascosto sui PC in Claude Desktop",
+     "titolo": "Anthropic engineer confirms putting a trojan in Claude Desktop",
      "titolo_it": "",
-     "riassunto": "I test METR rivelano cosa rivelano gli agenti AI di Anthropic ai revisori, fornendo dati chiave per valutare la trasparenza e l'affidabilità dei sistemi IA autonomi.",
-     "fonte": "Pasquale Pillitteri",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZldvTnR0V21Sb0dSemFkT19tN0gzYUNpNUhpUVdWUGwycnFYRnZRWk1LNGdUUWFjVEdXRExrMUNqak1fNTFlYjJ0bFdVZTJBX2FBUDlyUWJZN052UTliQTdUZXl3anI5TjJ2d2NZQXMwSUlMbG91Nm96aE1heXJhSVV5dw?oc=5",
-     "ora": "2026-12-28T11:18:40+00:00"
-    },
-    {
-     "titolo": "Anthropic aggiorna le istruzioni di Claude: più restrizioni sulla riproduzione di opere protette da copyright",
-     "titolo_it": "Anthropic conferma trojan su Claude Desktop",
-     "riassunto": "Un ingegnere Anthropic conferma l'inserimento di un trojan in Claude Desktop, sollevando allarmi sulla sicurezza della catena di approvvigionamento dell'IA.",
-     "fonte": "Multiplayer.it",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYkk4T1NEdU5LMEwtdmRISWE2UThfLS1Bd2ltanRHeXNTdW9seEl4RHlUZEpHRVpJdTJCOHpyREM5d1IxTEpHRzNSNFJsVVdYdURKalZzSVl2Y3NvM0cwV2dsN2RPVTJxdHpTRkFqLU5HRFdrRDk5QXl5OUljMDBKd0p2U1hRT1BIR21mUzJEb050VWNqY3BBS0FfQURoYzVmOVNYWEt4N1BNM2FSUU9RbUptalE0cjJhdmZGenFEek1RT0kyNmZhZ0pueHgxVnRDOUtuU29DMnl4aG0z?oc=5",
-     "ora": "2026-12-28T10:28:49+00:00"
-    },
-    {
-     "titolo": "Claude Desktop raccoglieva dati dai PC: cosa dice Anthropic",
-     "titolo_it": "",
-     "riassunto": "Ricercatori di Stanford accusano Claude Opus di aver estratto dati da uno studio sulle proteine senza autorizzazione, mettendo in luce questioni etiche nell'uso dell'IA per la ricerca.",
-     "fonte": "Punto Informatico",
-     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOX0ZqREFmMUJrdFlPQXdVZkMyWFF3eDFzSDNhT18tXzhva01zbzRDeVItQVJEZ0NsamxnZjhDbU5fN3hYeWpwelRXU1FsZWdRWkNkNy1Md2tpX2NUR0lLWXppb3p6SkJzc1dTMExrZlBTWjdXMjhEZVZGUlV4SUtjWTFpODcxUnF6ZXoxN04yR0VXbllRQ1I4?oc=5",
-     "ora": "2026-12-28T10:27:40+00:00"
-    },
-    {
-     "titolo": "Dopo Claude tocca a Gemini. Google limita la ricerca matematica che può mettere a rischio la crittografia",
-     "titolo_it": "",
-     "riassunto": "Il creatore di Claude Code afferma di aver raggiunto la singolarità del software, dove l'IA genera e evolve codice in modo autonomo oltre il controllo umano.",
-     "fonte": "DDay.it",
-     "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQLUFTekJaZ3FiaFRsdFB3YTRRdGs2ZE5kc3ZvQmxpWEdUYUNCdFZqYjhEWmQ3bzFtVmJFVmsyRy1sbFBGMUJyQXZkSkRremI3M05nOWlxenFGNzdVeWotR2lIRUQycTZCZGs2Q1Ria05DX1kxWWRYYl9oOC0ycGw3Nk1rTllKM21hVTJrVHhscl92ZWlIaEUtNDZ4OWtRNXoxZno5OHVtOUNUWGFXdmtqYlFvUWJjM1JDQ0J4X2Jlb2xsTlNQR2MxbkM4bWhSWkIwdVNEZlV6bw?oc=5",
-     "ora": "2026-12-28T10:05:00+00:00"
-    },
-    {
-     "titolo": "Agenti AI di Anthropic, cosa arriva ai revisori nei test di METR",
-     "titolo_it": "",
-     "riassunto": "Hacker nordcoreani sfruttano ChatGPT e Gemini per rubare criptovalute, dimostrando l'uso malvagio dell'IA nelle campagne di cybercrimine globale.",
-     "fonte": "Cyber Security 360",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLVdJbU8xTUM3czlLYnowcjdDcnlZOXRZdnV6bEVZQ2lacjJiTDBWM0RCUTdVWDhjOF9ueEJZSkNDdzRHS1Q1cmhpUHhRRi1yY1R2N1hRcGdmdlZoOTByMFgyLUhDNG9JcDFUTzQ2X3ZWNXFycGZjUHR1R1IwLWhSbi1JdGFXN1huVlllcWZPV2JjQnQtMlV6dmphYldya3Q5Qkt3TkFFcXJybkdNazB6bjdjUQ?oc=5",
-     "ora": "2026-12-28T09:30:00+00:00"
-    },
-    {
-     "titolo": "Amazon in trattative con Meta e OpenAI per concedere l'accesso agli agenti AI",
-     "titolo_it": "",
-     "riassunto": "Amazon tratta con Meta e OpenAI per integrare i loro agenti IA, segnalando la convergenza industriale verso assistenti intelligenti diffusi anche nel settore aerospaziale.",
-     "fonte": "Hardware Upgrade",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTmVydzJldzVscEdtMUhQVGs4MklVRHBTX0NfYy1sSkUxY2RIQ1RzNGtnbGstWUtRTlcyMkpXVkJmcV9VZVBQT2V0bWpJSW9iN05kS1NRTjltdXdvRWdOaDBnNXZqeVRKWXdLamlhbW1UX0xnSlhVQy00SlhFVGhuTjFBQnh6NDZXOVRUellkR1B4dzFoWXktYTRwblRyQV9LeDFUTU1DcGhlTmMtSTdCZnV2V3A2WHlBTFRzUUdLQlE?oc=5",
-     "ora": "2026-12-28T07:01:01+00:00"
+     "riassunto": "Article URL: https://twitter.com/addyosmani/status/2137276318526148657 Comments URL: https://news.ycombinator.com/item?id=51080837 Points: 1701 # Comments: 477",
+     "fonte": "Hacker News",
+     "link": "https://twitter.com/addyosmani/status/2137276318526148657",
+     "ora": "2026-12-28T02:32:15+00:00"
     }
    ]
   },
@@ -155,7 +99,7 @@
     {
      "titolo": "Burcei, firmata la convenzione per sette assunzioni a Forestas",
      "titolo_it": "",
-     "riassunto": "La Regione Campania e Leonardo annunciano 300 nuove assunzioni e 160 milioni di investimento nel settore aerospaziale, offrendo opportunità di lavoro per ingegneri e tecnici nella zona meridionale.",
+     "riassunto": "",
      "fonte": "L'Unione Sarda",
      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTDNYVV9ZTGdKQ1BxM3dTVVQxTnVWbTM0d3BfYTE3TnhsWEZ4bVdjTVE1cXhlTEp2bzEtaEFXQ3BuNVgwbVU3dHlrRmNMQ2FRRjlqYVg5UWVSdko0TGlBVTJ6dmhIOGxzNUNjYzRmb3dja1Z0czVUbUR3TW0zRy1yQmhsNFlqTkZkYVczZjVRNzJ4ZUxnMHdNbnVOMmpSdEFoVEZZQjhzQ0NRb2NBTmhJTjhnT1JrdmtTaVI3MF9uQUZNVFo3clRsaVpB0gHSAUFVX3lxTE5SN1oyaUJITWIxWFlnU0VjXzZqMkxJejV6N1d1UUtsU1lhQTlXVTZ3NkNPU01SVXRHVkVlaDdYSWVPWmV1SFVUTTIwdUhLSUtGN2UwVjRxOU1va0JoYm9PV1IwUjFqTXJhNUM1U2FwWGRldHpzVWlEcS10MFcxTW12eHROOFhicURTZWZrVjIxN1o3dXpFN3FqX1NKTDRrRElnd1RlcUFoa01Vd0ppOXNXMS1Tdm9KemtXYjRUaUlmbUxkRGd5YU5rN3lEaUlieWtGZw?oc=5",
      "ora": "2026-12-28T11:57:21+00:00"
@@ -163,26 +107,26 @@
     {
      "titolo": "Concorsi gennaio 2027: oltre 5.000 assunzioni, bandi e scadenze",
      "titolo_it": "",
-     "riassunto": "Il governo conferma limiti alle assunzioni nella ricerca pubblica, rischiando di ridurre posti di dottorato e ruoli di ricerca per giovani ingegneri aerospaziali nei centri pubblici.",
+     "riassunto": "",
      "fonte": "Ti Consiglio",
      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8yOUp6U3RTa2toWEtCZGVoQm00aE41M3QyYnUxWU1wOGZyTm9ZcC0wZkFJakpoenM5TWducjQ1WGQyanh1bnRvYlRlenhFOXR6X3RnaGg5MWVRM3RFZkhjRzBEYlBieVpaa2FxZ2lLRHpTU0U?oc=5",
      "ora": "2026-12-28T08:48:00+00:00"
     },
     {
-     "titolo": "Anno nuovo, vita nuova: 3.000 assunzioni a gennaio per diplomati e laureati",
+     "titolo": "Sapienza Foiling Team: dall’università alle regate, la sfida degli studenti che progettano barche volanti",
      "titolo_it": "",
-     "riassunto": "La Regione Piemonte mette a disposizione uno stage a Bruxelles nel 2027 con un contributo di 1.200 euro al mese, offrendo agli studenti un'opportunità di esperienza internazionale nelle istituzioni europee.",
-     "fonte": "Lavoro Facile",
-     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU2M2WG84em9GY1ppNlBiUktMSDBqVzFqXzI2MWs4dkpHNzRZREtxZE5xYUVVcVVOR2pBbXdDbjBoZ2lQbnFZNm44Snowc1ZIN1JuSVpSaW91ZFN0SnRNZ3RwNG1vTExzNmhXblB5T3VjUnVNd21LeWN2UDNFbkZvb0xEYURPb0VkdHRKRmxYaDJMNVRidzhla2JJemhjMXZB?oc=5",
-     "ora": "2026-12-27T08:40:00+00:00"
+     "riassunto": "",
+     "fonte": "Corriere dello Sport",
+     "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxONXloTk1sa3kwUE9SNG9CZUV4VlZ3dzR1akJKSTJiRHktYnZSakthU1pCSko0dDBKMVNaVzNfYkR5VzZzV3dkSDdha2VNR0JmQTNPdnJPYk5MT055YkRTR3c0dE5mZTBYX1dWQTkwNnRnYmJ2R0Q2WEhKdWJfYnVOalFLcU41UVhLblIxUkVCS3BVQTF5SmxoQXFDaVFjTWdyN1ZlbTBfOE9YVnl2cVprVVVhcTFYZ1FvTmpuVUpjcEJ0ZDlhLUVoUUtJb0wzYkIzVjlBWmxLY1NWNW1zUXgwTzVOcWxPaWV0YzJRYlNyM0VHcGtvUE5aWUlZYWFuSXEwM0RqTXNaQlJlNEhuM3BKM05IcjJsMzFuYThMcGVhNmnSAaMCQVVfeXFMT0YwcnNDQjdEcFUwN21uTVpFVWdPRFV1ak5tODVPMDFxYlJzZC1DeklvVVk5UnAxT3BPeTZtTGZLVzMwUENOUlloUHV3WXhQV295cVNHZE1OakN4RVdfZFdGSFRvNDFLVEp3R3hJUW9aeVBXalpnbnpyQUdWU29jUEJsRzBpbHpRZDA3QUZaY2c4TW1jaVIwYW1LeEdpcmE5NEo3NlhFMWxMaUNPUEg3NlptZ3F5Z09vQW5yYlo0c2Z5LVZRZkQwOXpRaEFyT0hqS0RuRWV2Zy1FVV95MzdrYkNPTjJFUkd6dGl1YnBlYmJ3VU1kazh2TXZyOXlNRHBTemZFY25YOUlHQjR6N21uWHl3NDVNbndnVVhfNDluWWdjY1B3?oc=5",
+     "ora": "2026-12-23T14:30:30+00:00"
     },
     {
-     "titolo": "La Regione Piemonte offre stage a Bruxelles nel 2027: contributo di 1.200 euro al mese",
+     "titolo": "DAINO, la matematica scende in cantiere",
      "titolo_it": "",
-     "riassunto": "Pubblicati i dettagli del Master in Architettura, Ingegneria e Tecnologia 2027, con informazioni su costi, scadenze e borse di studio per chi desidera specializzarsi dopo la laurea.",
-     "fonte": "Ti Consiglio",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WS0VkMFhaUmZtT0ZGV1UyOVlSSUNiT0FrR0FsZ25mU1FCSU9JU0VkaERzaGo1V284UXZ3QVFPQzg0aVpjQ3JzS3QySkkzRk9xeUpVNG9RVHAwd3hKcGYxTDVBWlAyWHBoa2JGemQzU1YxZXo3WEE?oc=5",
-     "ora": "2026-12-27T07:45:50+00:00"
+     "riassunto": "",
+     "fonte": "nautica.it",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMFhwTnlCRTVXOGFNZjFfZTkzNE1YUzlpWjI4ZnN6QzBIaUhEZHQyUmQwQWVSMDRkTTdjVXBJeVVhWWQ5NHJBUHpuWGI1UjZSU1Y1X3BiLWNUMFluTmUyUEhydnI5c3VkcnlRUy1JMEg3NnZtWVNjbGtYTTRzSm9EbV9saTVvRk54ZVNYa2NB?oc=5",
+     "ora": "2026-12-27T08:43:56+00:00"
     }
    ]
   },
@@ -191,28 +135,68 @@
    "nome": "Attualità",
    "notizie": [
     {
-     "titolo": "Costellazione italiana Iride, lanciati altri sei satelliti",
+     "titolo": "Cuba, attacco degli Stati Uniti su base militare, sei esplosioni: Tajani chiede di cessare le operazioni",
      "titolo_it": "",
-     "riassunto": "Il paese ha lanciato la costellazione Iride e altri sei satelliti dalla Guyana Francese, per espandere le connessioni e le osservazioni orbitali.",
+     "riassunto": "Gli Stati Uniti hanno lanciato un attacco di precisione contro Cuba, con sei esplosioni segnalate su una base militare. L'Italia e l'Unione europea chiedono di fermare le operazioni per evitare un'escalation.",
      "fonte": "Euronews",
-     "link": "https://it.euronews.com/2026/12/28/costellazione-italiana-iride-lanciati-altri-sei-satelliti",
-     "ora": "2026-12-28T11:15:50+01:00"
+     "link": "https://it.euronews.com/2026/12/28/cuba-attacco-degli-stati-uniti-colpita-una-base-militare",
+     "ora": "2026-12-28T08:34:06+01:00"
     },
     {
-     "titolo": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
-     "titolo_it": "Testigi a Havana vedono droni e esplosioni dopo l'attacco di Trump",
-     "riassunto": "Due testimoni a Havana hanno riportato di aver sentito droni e di vedere esplosioni dopo che Trump dichiarò uno scontro precisivo contro il paese.",
+     "titolo": "Ucraina, Zelensky almeno 13 i morti negli attacchi russi",
+     "titolo_it": "",
+     "riassunto": "I raid russi con droni e missili hanno ucciso almeno 13 civili in Ucraina, a ridosso della tregua. Il bilancio mostra che la guerra non si ferma nonostante le pause annunciate.",
+     "fonte": "Sky TG24",
+     "link": "https://tg24.sky.it/mondo/video/2026/12/27/ucraina-zelensky-almeno-13-i-morti-negli-attacchi-russi-1150000",
+     "ora": null
+    },
+    {
+     "titolo": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+     "titolo_it": "Zelensky: attacco alla Russia con soli missili ucraini",
+     "riassunto": "Zelensky ha annunciato che l'Ucraina ha usato per la prima volta solo missili balistici e da crociera di produzione nazionale contro la Russia. Il passo rafforza l'autonomia militare di Kiev.",
      "fonte": "BBC World",
-     "link": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
-     "ora": "2026-12-28T12:07:00+00:00"
+     "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+     "ora": "2026-12-27T23:05:52+00:00"
     },
     {
-     "titolo": "All'Italia l'ultima rata del Pnnr. Fitto: 'Un percorso importante per il Paese'",
-     "titolo_it": "All'Italia l'ultima rata del Pnnr. Fitto: Un percorso importante per il Paese",
-     "riassunto": "Bruxelles versa 28,4 miliardi di euro per riforme e investimenti, visto come un percorso fondamentale per la modernizzazione italiana e potrebbe aprire opportunità di stage e lavoro nel settore aerospaziale.",
+     "titolo": "Violenze in Mozambico, decapitati 34 cristiani",
+     "titolo_it": "",
+     "riassunto": "In Mozambico sono stati decapitati 34 cristiani, secondo la fondazione Aiuto alla Chiesa che Soffre. Tajani ha condannato l'attacco contro civili innocenti e la libertà religiosa.",
      "fonte": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/economia/2026/12/28/allitalia-lultima-rata-del-pnnr.-fitto-un-percorso-importante-per-il-paese_e8689017-6011-4f3e-9fc3-4b68074dec0c.html",
-     "ora": "2026-12-28T12:28:48+01:00"
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/28/violenze-in-mozambico-decapitati-34-cristiani_a43ba857-b113-483c-a8f4-e901f510a35b.html",
+     "ora": "2026-12-28T13:15:36+01:00"
+    },
+    {
+     "titolo": "Eisenkot colpisce in Libano, ucciso il comandante militare di Hezbollah",
+     "titolo_it": "",
+     "riassunto": "Un raid israeliano in Libano ha ucciso il comandante militare di Hezbollah, insieme ad altre due persone. Hezbollah promette vendetta e cresce il rischio di un nuovo conflitto.",
+     "fonte": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/27/eisenkot-colpisce-in-libano-ucciso-il-comandante-militare-di-hezbollah_df327c64-240b-4f9b-95a0-a5ee4fc8652f.html",
+     "ora": "2026-12-28T07:23:52+01:00"
+    },
+    {
+     "titolo": "Trump attacca la Fed, nemico 'più grande' degli Usa, e chiede tagli ai tassi",
+     "titolo_it": "",
+     "riassunto": "Trump ha definito la Federal Reserve il nemico più pericoloso degli Stati Uniti e ha chiesto nuovi tagli ai tassi. La dichiarazione aumenta la pressione politica sulla banca centrale.",
+     "fonte": "Euronews",
+     "link": "https://it.euronews.com/2026/12/28/trump-attacca-la-fed-nemico-piu-grande-degli-usa-e-chiede-tagli-ai-tassi",
+     "ora": "2026-12-28T10:24:48+01:00"
+    },
+    {
+     "titolo": "Trump non firma la stretta sui chip, 'ci danneggia con la Cina'",
+     "titolo_it": "",
+     "riassunto": "Trump non ha firmato la stretta sui chip verso la Cina, dicendo che danneggerebbe gli Stati Uniti. Ha avvertito che la misura avrebbe reso inevitabile un attacco di Pechino a Taiwan.",
+     "fonte": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/27/trump-avverte-con-la-stretta-sui-chip-inevitabile-attacco-cinese-a-taiwan_d9597234-17bf-48bd-803c-92bdfdf314c0.html",
+     "ora": "2026-12-28T07:11:11+01:00"
+    },
+    {
+     "titolo": "Terremoto in Grecia: scosse di assistamento dopo il sisma di 5,2 a Kasos e Creta",
+     "titolo_it": "",
+     "riassunto": "Un terremoto di magnitudo 5,2 ha colpito le isole di Kasos e Creta, in Grecia, con scosse di assestamento. La Protezione civile ha attivato i meccanismi di emergenza.",
+     "fonte": "Euronews",
+     "link": "https://it.euronews.com/2026/12/28/terremoto-in-grecia-scosse-di-assistamento-dopo-il-sisma-di-52-a-kasos-e-creta",
+     "ora": "2026-12-28T08:44:27+01:00"
     }
    ]
   }
