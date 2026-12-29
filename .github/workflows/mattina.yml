@@ -5,8 +5,8 @@ on:
     # 05:15 UTC = 07:15 in Italia d'estate, 06:15 d'inverno.
     # GitHub a volte parte anche con diverse ore di ritardo.
     - cron: "15 5 * * *"
-    # Seconda edizione: sostituisce quella del mattino con le notizie uscite nel frattempo.
-    - cron: "15 14 * * *"
+    # Seconda edizione, 09:15 in Italia d'inverno, 10:15 d'estate (presto, per assorbire i ritardi): sostituisce quella del mattino con le notizie uscite nel frattempo.
+    - cron: "15 8 * * *"
   workflow_dispatch: {}   # pulsante "Run workflow" per lanciarla a mano
 
 permissions:
