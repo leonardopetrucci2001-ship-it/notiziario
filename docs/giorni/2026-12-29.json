@@ -1,10 +1,10 @@
 {
  "giorno": "2026-12-29",
- "creato": "2026-12-28T23:47:59+00:00",
+ "creato": "2026-12-29T13:35:13+00:00",
  "in_breve": [
-  "Leonardo annuncia 160 milioni di investimenti in Campania con 300 assunzioni, segnale positivo per l'occupazione aerospaziale nel Sud.",
-  "Un ingegnere di Anthropic conferma la presenza di un trojan in Claude Desktop e un modulo nascosto inviava dati del PC ad Anthropic, notizia importante per chi usa questi strumenti.",
-  "Confronto tra Claude Opus 5.6 e Gemini 4 Hydrogen: il costo per attività cambia il verdetto sulla scelta del modello."
+  "Attacco Usa a Cuba: oggi riunione del Consiglio di sicurezza Onu e tensioni internazionali, con Russia e Iran che criticano Washington.",
+  "Attacco di droni russi a Sumy e Kharkiv con morti, mentre Kiev e Mosca preparano uno scambio di prigionieri di guerra.",
+  "Leonardo parla di futuro positivo al Sud e annuncia in Campania 160 milioni di investimenti e 300 assunzioni, un segnale utile per chi cerca lavoro nel settore aerospaziale."
  ],
  "modello": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free, nvidia/nemotron-3.5-super-vl:free, particle-ai/particle-1:free",
  "argomenti": [
@@ -13,52 +13,60 @@
    "nome": "Aerospazio",
    "notizie": [
     {
-     "titolo": "Leonardo, lanciati i primi 6 satelliti radar NIMBUS SAR del programma IRIDE a bordo del vettore Vega-C di Avio",
+     "titolo": "Thales Alenia Space (jv Thales-Leonardo), lanciati i primi 6 satelliti radar Iride: monitoreranno l'Italia dallo spazio",
      "titolo_it": "",
      "riassunto": "",
-     "fonte": "Il Giornale d'Italia",
-     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNRk90NXJURW5YUTVXMDlsRTdiNmZ0Q0ZxaUczakxubW1ZenBsb2V5aTFGWkZoaG9idEotcTZGWTVMQThjN216SGlQR3hfTTFyMHRqakRIcXc3TU9OX0hpUXpTV204TF9Wd3ZxbjhESzRhWllvSHJBMTJQeFl1RDlIUzVqekdEbHFFYmVnejBBTFJfRzBaRnpEVXl0OEI0WTB1WmNwbTBTNzd0SzBQalJ3VzZ4ZGtrU1RZOUV0amhDeGg1bEZ3amFMbW9MdF9DcFlQdTFyMFMwd1NnN1hRdW1zeW41SFNBbXBrbWczTDlhQkhMaVhjQ2lReUl6X3pwZEVYZVNJ?oc=5",
-     "ora": "2026-12-28T15:17:42+00:00"
+     "fonte": "Industria Italiana",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVTV2a1didlVNTHZxenRSejRWVlZqcmw5WmpiQU9pR0tOWDFaQV90aUNpVTJfRFpYeFdDcDhaWDRzMkhPRFhuSWxfcGllZW92ZnZVeU41S3lRMjFyZll2NjZOYnEwbXlLN1MxRmg3cE82QWk0YTdfOGpDWXFSYWhPVVNkWklIUERoMktFOGNaQVdBNnZJbTZFSw?oc=5",
+     "ora": "2026-12-29T08:51:41+00:00"
     },
     {
-     "titolo": "Avio di Colleferro, Vega C porta in orbita sei satelliti IRIDE per osservare la Terra INDUSTRIA",
+     "titolo": "Spazio, Avio lancia 6 satelliti radar realizzati da Thales Alenia Space",
      "titolo_it": "",
      "riassunto": "",
-     "fonte": "PRP Channel",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45NDk1cElhcmVseGI4WkJkdWozV0hoTnoxRkNaNXRGcXFHZU5NOV93NWlmNldOZkR6TGlKaDdzaEVmN0QxZk82bUp3SEVQX1A4QXRtMWdpaUZEcTlxMGtSaW5mUS15WFhBRXNj?oc=5",
-     "ora": "2026-12-28T20:04:33+00:00"
+     "fonte": "Il Messaggero",
+     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNb1VyRWZORTRuUEhzMnNkc1FqcEl5UVZZTThXMnRpU1RnZndFUmJpVEJNTVJxZmRtdjBBbGt6eTZBSHI2dUVpMW55dWdxTW9RZW16SGZIaHpxZ2tvYWFVYTg5MEJUa3Z3M2dqUHg4eHF6M1FUMmxLLXYxeDdZeDk5a29IM2hCTjdJd19zOUp3QWhpN0p4VzB6YlYxbzZkamZua3B3WHE5RlFUQWhfVU4tcUFsNTl6R0xWQXhScHB3MVc3YnfSAcIBQVVfeXFMTndEdzdsdnF6d3JURm80VnNjckpuNEFXbGJKX0EtaEp3WUxZT3hGTDNOT1Z0S0hLcVB6X3NDcnNCV3Z0Z2JQN2JaaGlXbkc2cTh1MWNCU3Z2OWNOVU91emxoY2tpOHhsc1Z5SUJCNVhvcVc3UG9XRTMtQkR3WWR1bFZCVTNSMWhLbUNoTnFaOWpGVXhqMUpYRDhlOC11T2FvWVdna2dvSVh4aV9nTFM4LVNvREZkZXZpUkM0ZnBzZGhta0E?oc=5",
+     "ora": "2026-12-29T02:10:04+00:00"
     },
     {
-     "titolo": "Why In The World Does Air France Fly The Airbus A320 To Miami?",
+     "titolo": "End Of An Era: SWISS Schedules Its Final Airbus A340 Flights To 2 US Cities",
      "titolo_it": "",
-     "riassunto": "The carrier operates a unique service.",
+     "riassunto": "SWISS International Air Lines, better known as just ‘Swiss’, has tentatively scheduled its final Airbus A340-300 flights for October 30, 2027, bringing down the curtain on more than 24 years of operations with the four-engined widebody. Newly filed schedules reported by Aeroroutes indicate that Boston Logan and…",
      "fonte": "Simple Flying",
-     "link": "https://simpleflying.com/why-air-france-fly-airbus-a320-miami/",
-     "ora": "2026-12-28T20:01:21+00:00"
+     "link": "https://simpleflying.com/video/end-of-an-era-swiss-schedules-its-final-airbus-a340-flights-to-2-us-cities/",
+     "ora": "2026-12-29T13:26:21+00:00"
     },
     {
-     "titolo": "Lufthansa cabin crew reject labor deal despite promise of 1,000 new jobs",
+     "titolo": "Why In The World Are New Boeing Fuselages Green?",
      "titolo_it": "",
-     "riassunto": "Lufthansa flight attendants have overwhelmingly rejected a proposed labor agreement that would have guaranteed the creation of at…",
-     "fonte": "AeroTime",
-     "link": "https://www.aerotime.aero/articles/lufthansa-cabin-crew-reject-labor-deal-1000-jobs",
-     "ora": "2026-12-28T23:04:29+00:00"
-    },
-    {
-     "titolo": "Nearly 50% Of Singapore Airlines A380 Fleet Hit By Christmas Chaos As Diversions & Cancellations Disrupt Thousands",
-     "titolo_it": "",
-     "riassunto": "Five of Singapore Airlines' 12 superjumbos experienced disruption over Christmas, with four simultaneously on the ground in Sydney.",
+     "riassunto": "Why In The World Are New Boeing Fuselages Green?",
      "fonte": "Simple Flying",
-     "link": "https://simpleflying.com/singapore-airlines-a380-christmas-chaos-diversions-cancellations-disrupt-thousands/",
-     "ora": "2026-12-28T22:36:59+00:00"
+     "link": "https://simpleflying.com/why-world-new-boeing-fuselages-green/",
+     "ora": "2026-12-29T12:01:21+00:00"
     },
     {
-     "titolo": "Secret study finds US Air Force was unprepared for war with Iran",
+     "titolo": "Embraer ERJ-145 crash in Nigeria leaves four dead with one sole survivor",
      "titolo_it": "",
-     "riassunto": "A secret study commissioned by the US Air Force has revealed widespread failures in military planning, targeting and…",
+     "riassunto": "Nigerian accident investigators have been sent to an area in southern Nigeria after an Embraer ERJ-145MP crashed on…",
      "fonte": "AeroTime",
-     "link": "https://www.aerotime.aero/articles/us-air-force-iran-war-secret-rand-study",
-     "ora": "2026-12-28T22:36:54+00:00"
+     "link": "https://www.aerotime.aero/articles/embraer-erj-145-crash-nigeria-xejet-four-dead-one-sole-survivor",
+     "ora": "2026-12-29T10:48:28+00:00"
+    },
+    {
+     "titolo": "Russia’s import-substitute SJ-100 nears approval following key flight tests",
+     "titolo_it": "",
+     "riassunto": "The all-Russian Superjet 100, named the SJ-100, is nearing regulatory approval following the completion of key flight tests,…",
+     "fonte": "AeroTime",
+     "link": "https://www.aerotime.aero/articles/russias-import-substitute-sj-100-approval-flight-tests",
+     "ora": "2026-12-29T12:53:32+00:00"
+    },
+    {
+     "titolo": "FAA Bars U.S. Aircraft From Cuban Airspace",
+     "titolo_it": "",
+     "riassunto": "The prohibition affects general aviation and commercial operators at all altitudes through Tuesday morning.",
+     "fonte": "AVweb",
+     "link": "https://avweb.com/aviation-news/faa-bars-us-aircraft-cuban-airspace/",
+     "ora": "2026-12-29T12:34:00+00:00"
     }
    ]
   },
@@ -67,68 +75,36 @@
    "nome": "AI e tecnologia",
    "notizie": [
     {
-     "titolo": "Claude Opus 5.6 vs Gemini 4 Hydrogen: il costo per attività ribalta il verdetto",
+     "titolo": "AWS porta Claude e i modelli OpenAI nei data center dei clienti con le AI Factories",
      "titolo_it": "",
-     "riassunto": "Il confronto evidenzia che Claude Opus 5.6 costa più di Gemini 4 Hydrogen per ogni attività, un dato rilevante per scegliere modelli economici nei progetti aerospaziali.",
+     "riassunto": "",
+     "fonte": "Portal ERP",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMmxIRy1GNEdZSkhEQVJ1QXNZT2ZaV3ZCM1ltN3RHcGtfT1dYUDR0d0JhNFFteGx3bVFDRFo2NzhjOXpiaG1tVG5aUkM3clZlZkktQ0FnRXR6bkxhXzRPdVVRd1ZacnZTT2lfbDZkbEpJNFY0MS0xOGRFRjI0cy1zMTNIYlU5QTFtNVNGY2w2WjI1VWRoLU81b3FWbG92OUxKY0JaclM5VGNLS0Q5OWRzN2tqVGUyZzg?oc=5",
+     "ora": "2026-12-29T11:02:32+00:00"
+    },
+    {
+     "titolo": "Claude Opus 5.6 vs GPT-6.2 Astra Pro: un'etichetta, non un modello",
+     "titolo_it": "",
+     "riassunto": "",
      "fonte": "OrcaRouter",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1KN2tOOW50NWQ2QU5od3ZvSlg1RzVMNXZXQWFadGNTVnJjam9DNWNLWEZWUThtbUdqVUJkQnVBckxibWtzdU9BY21sakFkMlU2T194NjM0UHl3X1FJTmlVUE9XSWpnY3p6QjBYM1g5aVprdS15SWNlOXZB?oc=5",
-     "ora": "2026-12-28T19:48:12+00:00"
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5feEVhZkdKZmtSRXR2Sjh5ZXppUElWSl9ZSzZSdGpyVjRUQlBPaTZSX25WSFhFMDhORnczSkpjMVYzOG9zQzJON3FpaV9yaUxVR0FYVW1CQTZGMXFUN0w3SFRLd0pDa3NMYjNxRmh3UllLeEJDeUVBdFV3?oc=5",
+     "ora": "2026-12-28T21:00:49+00:00"
     },
     {
-     "titolo": "Ex ricercatori di OpenAI e Anthropic descrivono il tentativo di abbassare gli standard di sicurezza, secondo i documenti giudiziari",
-     "titolo_it": "Claude Desktop, un modulo nascosto mandava ad Anthropic i dati del PC",
-     "riassunto": "Una funzione nascosta di Claude Desktop inviava dati del PC a Anthropic senza il permesso, creando un rischio di violazione della privacy.",
-     "fonte": "MarketScreener Italia",
-     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTXhSMkRLbDFzdjFTTUhodGFySzZJYXNNNU9PZFFVeFRMVWV3S19fdFFialJaZTVEcEI2djVhZTN4MUJ3ODVValNYeFFkT21wcG92Y2Y2Nmg5WENPMHdwQkRVQlJYbnd0WmlYcjJyazFLLXZTMXNCREIxdUltNTBUandBTWVpeUtuTkRzNnFOSVUxdmR2ZHI1eFI4RlFJc2VQaWdxQ0JNVTAyOVRxZzZCUGRrdXlKMW1HYlZXeTBGXzdmbDFwTk5RYkZUMGtYeVJvT3AxTHJsZVVRYUlEMWtUMVdQcWxXTHZzX1E?oc=5",
-     "ora": "2026-12-28T17:06:20+00:00"
-    },
-    {
-     "titolo": "Beccata “l’etica” Anthropic: ha installato un malware in Claude Desktop",
-     "titolo_it": "Ex ricercatori di OpenAI e Anthropic descrivono il tentativo di abbassare gli standard di sicurezza, secondo i documenti giudiziari",
-     "riassunto": "Documenti giudiziari mostrano che ex ricercatori di OpenAI e Anthropic hanno tentato di abbassare gli standard di sicurezza, un problema importante per la sicurezza del volo.",
-     "fonte": "CyberSecurity Italia",
-     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPS19jY0NsUVZ4SHhkUGxrQmdJdk5ILU1ZUV9aN3MtLXZwVGM2U3NXazhlWVJNS1ZuVVpEWTdVT3I4M0FiT053NGRPQW81MjJNTlUweW84TmljalRQaGpOOXRGazBoRXhyR1htSUpRaGNMYTc5NHA1RGtFcWZRV3k4WmZBZ2dYbXM5Q0R1a01QLXNWM3VnNnVSN0cySTBjMVo4TUs2bmM3MA?oc=5",
-     "ora": "2026-12-28T16:41:10+00:00"
-    },
-    {
-     "titolo": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+     "titolo": "Anthropic removes Claude feature that silently scanned your devices",
      "titolo_it": "",
-     "riassunto": "Un ingegnere di Anthropic ha confermato di aver inserito un trojan in Claude Desktop, dimostrando la presenza di malware dannoso nel software.",
-     "fonte": "Hacker News",
-     "link": "https://twitter.com/addyosmani/status/2137276318526148657",
-     "ora": "2026-12-28T02:32:15+00:00"
+     "riassunto": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it…",
+     "fonte": "The Verge",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+     "ora": "2026-12-29T06:11:29-05:00"
     },
     {
-     "titolo": "Anthropic finisce al centro di uno scandalo per controlli nascosti dei dispositivi degli utenti di Claude",
-     "titolo_it": "Claude raccoglieva dati all'insaputa degli utenti, il caso privacy che travolge Anthropic",
-     "riassunto": "Claude è stato sorpreso a raccogliere dati degli utenti senza la loro conoscenza, sollevando preoccupazioni sulla privacy e la protezione dei dati.",
-     "fonte": "Incrypted",
-     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVlBlRWFHRzVaVG5iNklTQWg1LWNEOEdrVlh2QmdFcnRaVmxlYjRUbTZYeXJYMmpBQzhjRXdLZ3RtMFRwOFQ1bmlyUEh1QnVranB5RHRYSVVmX1BwWmppV3lSQVkySkZXbTFHS0t0RHoyVVg0VG15QTMwSkN0SjYxWWxDQ0E4SDFSR1JoQ1J0OE9vSjZMVGpnUFNTOXlPTGh2RF9sWGhidE5VSzUxM0NrVkZwLTVEVVpZQmYySGRxTHU1ejFfbGJDRHRzYw?oc=5",
-     "ora": "2026-12-28T15:13:23+00:00"
-    },
-    {
-     "titolo": "Anthropic disattiva uno spyware in Claude Desktop: \"Era solo un test\"",
+     "titolo": "Claude’s office suite is a logical step toward workplace slopification",
      "titolo_it": "",
-     "riassunto": "Anthropic ha disattivato uno spyware integrato in Claude Desktop definendolo solo un test, indicando una gestione poco trasparente della sicurezza.",
-     "fonte": "Hardware Upgrade",
-     "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOX3gydjU4YlJRdDZoaHpicTVqLVMwZVJ6S2YzdGlIYWNmNlp3QkRPTTNPQ29rTHVHTDJtNFAwMGFnRmVvMzhoZEtwXzU5TnBYaWVTZlZraDItZ2VtQ0I0M293RGc0OC1hWFlXdGFGUlpUYjRGSHQ5MWRRX0p4LTRiZTB0WTBiSjBzUnVrQ3FfVFAxM0IydHNJcGdocFhUOFNRUHpzUFBLMDVVb0RsSXU5c1ROTW1DWlcxTmVJOVFYYVRXdTFRZGc?oc=5",
-     "ora": "2026-12-28T11:41:01+00:00"
-    },
-    {
-     "titolo": "Agenti AI di Anthropic, cosa arriva ai revisori nei test di METR",
-     "titolo_it": "",
-     "riassunto": "I test METR valutano gli agenti AI di Anthropic, offrendo criteri di verifica utili per garantire affidabilità e sicurezza in contesti operativi critici.",
-     "fonte": "Cyber Security 360",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLVdJbU8xTUM3czlLYnowcjdDcnlZOXRZdnV6bEVZQ2lacjJiTDBWM0RCUTdVWDhjOF9ueEJZSkNDdzRHS1Q1cmhpUHhRRi1yY1R2N1hRcGdmdlZoOTByMFgyLUhDNG9JcDFUTzQ2X3ZWNXFycGZjUHR1R1IwLWhSbi1JdGFXN1huVlllcWZPV2JjQnQtMlV6dmphYldya3Q5Qkt3TkFFcXJybkdNazB6bjdjUQ?oc=5",
-     "ora": "2026-12-28T09:30:00+00:00"
-    },
-    {
-     "titolo": "Anthropic aggiorna le istruzioni di Claude: più restrizioni sulla riproduzione di opere protette da copyright",
-     "titolo_it": "",
-     "riassunto": "Anthropic ha introdotto limitazioni più rigide sulla riproduzione di opere protette da copyright in Claude, per prevenire usi non autorizzati.",
-     "fonte": "Multiplayer.it",
-     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYkk4T1NEdU5LMEwtdmRISWE2UThfLS1Bd2ltanRHeXNTdW9seEl4RHlUZEpHRVpJdTJCOHpyREM5d1IxTEpHRzNSNFJsVVdYdURKalZzSVl2Y3NvM0cwV2dsN2RPVTJxdHpTRkFqLU5HRFdrRDk5QXl5OUljMDBKd0p2U1hRT1BIR21mUzJEb050VWNqY3BBS0FfQURoYzVmOVNYWEt4N1BNM2FSUU9RbUptalE0cjJhdmZGenFEek1RT0kyNmZhZ0pueHgxVnRDOUtuU29DMnl4aG0z?oc=5",
-     "ora": "2026-12-28T10:28:49+00:00"
+     "riassunto": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the […]",
+     "fonte": "The Verge",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+     "ora": "2026-12-29T08:00:00-05:00"
     }
    ]
   },
@@ -139,50 +115,42 @@
     {
      "titolo": "Macrì (Leonardo): \"\"Al Sud futuro estremamente positivo, in Campania 160 milioni e 300 assunzioni",
      "titolo_it": "",
-     "riassunto": "Leonardo investe 160 milioni in Campania e prevede 300 nuove assunzioni. È un segnale di crescita per l'industria aerospaziale e della difesa nel Sud Italia e offre sbocchi lavorativi diretti per ingegneri aeronautici.",
+     "riassunto": "Leonardo prevede 160 milioni di investimenti e 300 assunzioni in Campania. Conta perché offre posti diretti nell'industria aerospaziale e della difesa per ingegneri nel Sud Italia.",
      "fonte": "eg news",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjVpTDZsQTlhQ2ExT3daY3B2N1dUazdkRVZzakJ5M2l0WFVReGhRdjljZnNaWlFublhOb01yZGJpbjNFVUk1eHVpQmI2LU9VQ3BuX0RCTkh5bmZiNFlib183WUdJb21hWml0UmZWbTJ4czM3RVhpa1h1YURTdmV1MGdxLU9tbExEaEJyM3pLVExJTWtCSjR2ZVBPR1ItaWxpZHNveExfVy1GUGtsbFdEYlhMcnI?oc=5",
      "ora": "2026-12-27T03:00:43+00:00"
     },
     {
-     "titolo": "Il governo vuole mantenere i limiti alle assunzioni nella ricerca pubblica",
+     "titolo": "Erasmus Sapienza, bando aperto: scadenze, requisiti di lingua e quanto si prende",
      "titolo_it": "",
-     "riassunto": "Il governo intende mantenere i limiti alle assunzioni nella ricerca pubblica. Questo riduce le opportunità di lavoro negli enti di ricerca e nelle università per chi vuole proseguire una carriera tecnica o accademica.",
-     "fonte": "Pagella Politica",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOM3gzbUJWdzlabVhaSlJsT2tkdW1MZnUtamc2aG9La1lVX1hvcjExLXEzREFaTGhRdTZYME51YXRtNUQ4cjRZcEp4a0swTXZYT3hFcDBxck81U2lFVk5xa0FMWnE2OUxhUHkwOFU1ZThocHQ5WjFLc3FvR2MxNGg3SjlwRGo?oc=5",
-     "ora": "2026-12-22T15:25:59+00:00"
+     "riassunto": "Sapienza ha aperto il bando Erasmus con scadenze, requisiti di lingua e importi della borsa. Conta perché consente di studiare all'estero e arricchire il profilo internazionale.",
+     "fonte": "UniversiNet Magazine",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVGlLdUFieTdrbENKekMtVWNOWjNReXo0M3RybUcyZHpiTG5YYWEtazFpWGVDLUk2NFBQbDZzTkltWHpWTnFGamlkbFBmdkk4MTgzeFVVLUtIS0VOUzBPOF9WN2lteng1UG0tUER6Y2VuX3hhc25PaGdaVTZjRW5ObHlZQWZycXZHVUc5SHBn?oc=5",
+     "ora": "2026-12-22T23:18:47+00:00"
     },
     {
      "titolo": "La Regione Piemonte offre stage a Bruxelles nel 2027: contributo di 1.200 euro al mese",
      "titolo_it": "",
-     "riassunto": "La Regione Piemonte finanzia stage a Bruxelles nel 2027 con un contributo di 1.200 euro al mese. È un'opportunità concreta di esperienza internazionale in Europa per laureati e laureandi.",
+     "riassunto": "La Regione Piemonte offre stage a Bruxelles nel 2027 con un contributo di 1.200 euro al mese. Conta perché è un tirocinio nelle istituzioni europee con supporto economico.",
      "fonte": "Ti Consiglio",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WS0VkMFhaUmZtT0ZGV1UyOVlSSUNiT0FrR0FsZ25mU1FCSU9JU0VkaERzaGo1V284UXZ3QVFPQzg0aVpjQ3JzS3QySkkzRk9xeUpVNG9RVHAwd3hKcGYxTDVBWlAyWHBoa2JGemQzU1YxZXo3WEE?oc=5",
      "ora": "2026-12-27T07:45:50+00:00"
     },
     {
-     "titolo": "Concorsi gennaio 2027: oltre 5.000 assunzioni, bandi e scadenze",
+     "titolo": "Premi di laurea 2027: tre bandi in scadenza a gennaio e febbraio",
      "titolo_it": "",
-     "riassunto": "A gennaio 2027 sono aperti bandi per oltre 5.000 assunzioni nella pubblica amministrazione. Rappresenta una possibilità di impiego stabile in Italia per chi ha una laurea.",
-     "fonte": "Ti Consiglio",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8yOUp6U3RTa2toWEtCZGVoQm00aE41M3QyYnUxWU1wOGZyTm9ZcC0wZkFJakpoenM5TWducjQ1WGQyanh1bnRvYlRlenhFOXR6X3RnaGg5MWVRM3RFZkhjRzBEYlBieVpaa2FxZ2lLRHpTU0U?oc=5",
-     "ora": "2026-12-28T08:48:00+00:00"
-    },
-    {
-     "titolo": "Sapienza Foiling Team: dall’università alle regate, la sfida degli studenti che progettano barche volanti",
-     "titolo_it": "",
-     "riassunto": "Studenti della Sapienza progettano barche volanti a foiling per partecipare a regate universitarie. Mostra come l'ateneo supporti progetti pratici di ingegneria applicata, utili anche per il profilo di un ingegnere aeronautico.",
-     "fonte": "Corriere dello Sport",
-     "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxONXloTk1sa3kwUE9SNG9CZUV4VlZ3dzR1akJKSTJiRHktYnZSakthU1pCSko0dDBKMVNaVzNfYkR5VzZzV3dkSDdha2VNR0JmQTNPdnJPYk5MT055YkRTR3c0dE5mZTBYX1dWQTkwNnRnYmJ2R0Q2WEhKdWJfYnVOalFLcU41UVhLblIxUkVCS3BVQTF5SmxoQXFDaVFjTWdyN1ZlbTBfOE9YVnl2cVprVVVhcTFYZ1FvTmpuVUpjcEJ0ZDlhLUVoUUtJb0wzYkIzVjlBWmxLY1NWNW1zUXgwTzVOcWxPaWV0YzJRYlNyM0VHcGtvUE5aWUlZYWFuSXEwM0RqTXNaQlJlNEhuM3BKM05IcjJsMzFuYThMcGVhNmnSAaMCQVVfeXFMT0YwcnNDQjdEcFUwN21uTVpFVWdPRFV1ak5tODVPMDFxYlJzZC1DeklvVVk5UnAxT3BPeTZtTGZLVzMwUENOUlloUHV3WXhQV295cVNHZE1OakN4RVdfZFdGSFRvNDFLVEp3R3hJUW9aeVBXalpnbnpyQUdWU29jUEJsRzBpbHpRZDA3QUZaY2c4TW1jaVIwYW1LeEdpcmE5NEo3NlhFMWxMaUNPUEg3NlptZ3F5Z09vQW5yYlo0c2Z5LVZRZkQwOXpRaEFyT0hqS0RuRWV2Zy1FVV95MzdrYkNPTjJFUkd6dGl1YnBlYmJ3VU1kazh2TXZyOXlNRHBTemZFY25YOUlHQjR6N21uWHl3NDVNbndnVVhfNDluWWdjY1B3?oc=5",
-     "ora": "2026-12-23T14:30:30+00:00"
-    },
-    {
-     "titolo": "Studentati: crescono i posti letto, ma la copertura si ferma al 17%",
-     "titolo_it": "",
-     "riassunto": "I posti letto negli studentati universitari crescono, ma coprono solo il 17% della domanda. Riguarda direttamente la vita e i costi abitativi di chi studia alla Sapienza, soprattutto se fuorisede.",
+     "riassunto": "Tre bandi per premi di laurea 2027 scadono a gennaio e febbraio. Conta perché riconosce economicamente i migliori laureati magistrali.",
      "fonte": "UniversiNet Magazine",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR3E4OURYQzcyRDl5eGU5aWg0bElYeEtxbU5YNXB0TVowaFF2cGI1d1FKY0FDRGpWTTd4ZW4zMFJWalZZa3pBa2luaG4yaFJCRWRXdTg3TGhGMmZxX0FKZGZtd1AyQjYwdi1TbFJLbUZpQUFNODFIdDR5NjgyMGVzX0JTZTdFT3hfM2xXQzdoclBYcmVnTjZqMg?oc=5",
-     "ora": "2026-12-24T08:03:44+00:00"
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ3ZGeUNWWEVfTEE3WGstOVlsS2JRVGdaUVF6RWkzdU5UOFA5V0p6OEVGVVhORGVCTGotaTJnNENWMXdFZlV1V3hxSDcyNFB2RHl6d053SklWX0pmREtvelY4OTZkb2lHaGdUdThuZ0oyUndEbzhzVmNGWDFDd2J5ajdoODlPMHNVc3VKSmotSF95UXBnV2pVSg?oc=5",
+     "ora": "2026-12-29T08:08:15+00:00"
+    },
+    {
+     "titolo": "Il governo vuole mantenere i limiti alle assunzioni nella ricerca pubblica",
+     "titolo_it": "",
+     "riassunto": "Il governo vuole mantenere i limiti alle assunzioni nella ricerca pubblica. Conta perché riduce le opportunità di lavoro in università ed enti di ricerca in Italia.",
+     "fonte": "Pagella Politica",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOM3gzbUJWdzlabVhaSlJsT2tkdW1MZnUtamc2aG9La1lVX1hvcjExLXEzREFaTGhRdTZYME51YXRtNUQ4cjRZcEp4a0swTXZYT3hFcDBxck81U2lFVk5xa0FMWnE2OUxhUHkwOFU1ZThocHQ5WjFLc3FvR2MxNGg3SjlwRGo?oc=5",
+     "ora": "2026-12-22T15:25:59+00:00"
     }
    ]
   },
@@ -191,68 +159,68 @@
    "nome": "Attualità",
    "notizie": [
     {
-     "titolo": "La tela di Putin. Vede Fico e parla con Stubb, 'nostro il missile abbattuto'",
+     "titolo": "Cuba, Tajani: \"Nessun italiano coinvolto negli attacchi\", centrodestra diviso sulle critiche ai raid",
      "titolo_it": "",
-     "riassunto": "'Possibili premesse per ripristinare i rapporti con l'Ue'. Sette morti nei raid russi",
-     "fonte": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/28/bombardato-un-ponte-autostradale-nella-regione-ucraina-di-kharkiv_3b1b0bdf-fefa-49bc-a6c5-68df66f0e7be.html",
-     "ora": "2026-12-28T21:51:09+01:00"
-    },
-    {
-     "titolo": "Attacco a Cuba: cosa sappiamo finora sul bombardamento USA e sui suoi motivi",
-     "titolo_it": "",
-     "riassunto": "Gli Stati Uniti hanno colpito un'installazione militare a L'Avana. Washington parla di minaccia del programma cubano di droni e missili. L'Avana ha respinto le accuse e avvertito che reagirà a nuove aggressioni",
+     "riassunto": "Tajani e altri leader italiane affermano che nessun italiano è coinvolto negli attacchi a Cuba, mentre la centrodestra si divide sulle critiche ai raid statunitensi.",
      "fonte": "Euronews",
-     "link": "https://it.euronews.com/2026/12/28/attacco-a-cuba-cosa-sappiamo-finora-sul-bombardamento-usa-e-sui-suoi-motivi",
-     "ora": "2026-12-28T15:28:55+01:00"
+     "link": "https://it.euronews.com/2026/12/29/cuba-tajani-nessun-italiano-coinvolto-negli-attacchi-centrodestra-diviso-sulle-critiche-ai",
+     "ora": "2026-12-29T11:46:08+01:00"
     },
     {
-     "titolo": "Missile russo abbattuto in Finlandia, Putin: violato lo spazio aereo per un \"guasto tecnico\"",
+     "titolo": "Attacco di droni russi causa morti a Sumy e Kharkiv, Kiev e Mosca preparano scambio di prigionieri di guerra",
      "titolo_it": "",
-     "riassunto": "Dopo aver esaminato il punto d’impatto nel sud-ovest del Paese, la Guardia di Frontiera finlandese ha stabilito che quello coinvolto nell’incidente era un missile da crociera russo Kh-101. Stubb ribadisce: \"Un simile incidente non deve più accadere\"",
+     "riassunto": "Droni russi hanno colpito civili a Sumy e Kharkiv, causando morti, e Kiev e Mosca stanno preparando uno scambio di prigionieri.",
      "fonte": "Euronews",
-     "link": "https://it.euronews.com/2026/12/28/missile-russo-abbattuto-in-finlandia-putin-violato-lo-spazio-aereo-per-un-guasto-tecnico",
-     "ora": "2026-12-28T19:58:24+01:00"
+     "link": "https://it.euronews.com/2026/12/29/attacco-di-droni-russi-causa-morti-a-sumy-e-kharkiv-kiev-e-mosca-preparano-scambio-di-prig",
+     "ora": "2026-12-29T08:22:14+01:00"
     },
     {
-     "titolo": "Putin-Stubb: Mosca ammette incidente missile in Finlandia",
+     "titolo": "Attacco Usa a Cuba, oggi riunione Consiglio sicurezza Onu. Russia: Mantenere dialogo. LIVE",
      "titolo_it": "",
-     "riassunto": "Colloquio telefonico tra Putin e Stubb durante il quale il presidente russo ammette la violazione dello spazio aereo finlandese del 23 dicembre, ma nega gli incidenti in Polonia e Moldavia. Zelensky avverte: Mosca starebbe preparando un nuovo massiccio attacco sul Paese a ridosso della tregua di Capodanno, mentre il…",
+     "riassunto": "Il Consiglio di sicurezza delle Nazioni Unite si riunisce per discutere l'attacco americano a Cuba, mentre la Russia chiede di mantenere il dialogo.",
      "fonte": "Sky TG24",
-     "link": "https://tg24.sky.it/mondo/video/2026/12/28/putin-stubb-russia-finlandia-1150220",
+     "link": "https://tg24.sky.it/mondo/2026/12/29/cuba-attacco-usa-news-diretta",
      "ora": null
     },
     {
-     "titolo": "Guerra Ucraina, Stubb: Putin ha riconosciuto violazione missile per malfunzionamento LIVE",
+     "titolo": "Guerra Iran, Teheran: \"Attacco Usa a Cuba è violazione del diritto internazionale\"",
      "titolo_it": "",
-     "riassunto": "Il presidente finlandese ha avuto un colloquio telefonico con Putin in merito alla violazione dello spazio aereo finlandese del 23 dicembre. Secondo Helsinki, il leader russo \"ha riconosciuto che il missile era effettivamente di fabbricazione russa”. Putin ha assicurato che Mosca \"svolgerà le necessarie indagini\"…",
+     "riassunto": "Teheran condanna l'attacco americano a Cuba come violazione del diritto internazionale.",
      "fonte": "Sky TG24",
-     "link": "https://tg24.sky.it/mondo/2026/12/28/guerra-ucraina-russia-ultime-notizie-diretta",
+     "link": "https://tg24.sky.it/mondo/2026/12/28/guerra-iran-usa-trump-news-diretta",
      "ora": null
     },
     {
-     "titolo": "L'attacco Usa a Cuba, i danni a L'Avana e le reazioni",
+     "titolo": "Via libera del Cdm al nuovo decreto legge per gli aiuti all'Ucraina",
      "titolo_it": "",
-     "riassunto": "La festa a Miami, l'attesa sull'isola",
+     "riassunto": "Il Consiglio dei ministri ha approvato il nuovo decreto legge per gli aiuti all'Ucraina, con l'impegno di non inviare armi entro fine legislatura.",
      "fonte": "ANSA",
-     "link": "https://www.ansa.it/sito/photogallery/primopiano/2026/12/28/lattacco-usa-a-cuba-i-danni-a-lavana-e-le-reazioni_c9d22534-3bf9-41e0-b627-23e9b687eb9a.html",
-     "ora": "2026-12-28T22:11:43+01:00"
+     "link": "https://www.ansa.it/sito/notizie/politica/2026/12/29/via-libera-del-cdm-al-nuovo-decreto-legge-per-gli-aiuti_d8f5801b-2a6b-4101-b89e-b1634078d6ab.html",
+     "ora": "2026-12-29T14:20:59+01:00"
     },
     {
-     "titolo": "Why has the US launched an attack on Cuba?",
+     "titolo": "Finlandia acquista radar anti-drone da 80 milioni di euro dopo missile russo oltreconfine",
      "titolo_it": "",
-     "riassunto": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.",
-     "fonte": "BBC World",
-     "link": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
-     "ora": "2026-12-28T14:19:07+00:00"
+     "riassunto": "La Finlandia ha acquistato un radar anti‑drone per 80 milioni di euro dopo che un missile russo ha violato il suo spazio aereo.",
+     "fonte": "Euronews",
+     "link": "https://it.euronews.com/2026/12/29/finlandia-acquista-radar-anti-drone-da-80-milioni-di-euro-dopo-missile-russo-oltreconfine",
+     "ora": "2026-12-29T11:27:49+01:00"
     },
     {
-     "titolo": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
+     "titolo": "Attacco Usa a Cuba, Pechino: 'A rischio la pace nei Caraibi e in tutta l'America Latina'. Mosca: 'Manteniamo il dialogo' - IL LIVEBLOG",
      "titolo_it": "",
-     "riassunto": "In the hours before the attack, Cuba had accused the US of \"dangerously\" presenting the country as a security threat.",
+     "riassunto": "I democratici statunitensi promettono di contrastare le azioni di Trump in Congresso, mentre l'Unione Europea invita alla moderazione.",
+     "fonte": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/attacco-usa-a-cuba-pechino-a-rischio-la-pace-nei-caraibi-e-in-tutta-lamerica_7f63c098-bd66-4184-93f7-65ab48b68f13.html",
+     "ora": "2026-12-29T14:17:37+01:00"
+    },
+    {
+     "titolo": "Putin admits Russian cruise missile entered Finnish airspace",
+     "titolo_it": "Putin ammette incursione missile in Finlandia",
+     "riassunto": "Putin ha ammesso che un missile russo ha violato lo spazio aereo finlandese per un guasto tecnico, dopo un colloquio con il presidente finlandese.",
      "fonte": "BBC World",
-     "link": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
-     "ora": "2026-12-28T09:35:35+00:00"
+     "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
+     "ora": "2026-12-28T20:03:17+00:00"
     }
    ]
   }
