@@ -32,7 +32,7 @@ UA = "Mozilla/5.0 (notiziario personale; +https://github.com)"
 GIORNI_TENUTI = 14
 # Modelli gratuiti di OpenRouter, provati in ordine (la lista gratuita cambia spesso:
 # https://openrouter.ai/models?max_price=0). "openrouter/free" ne sceglie uno da solo.
-MODELLI = os.environ.get("MODELLI", "google/gemma-4-31b-it:free,nvidia/nemotron-3-super-120b-a12b:free,openrouter/free").split(",")
+MODELLI = os.environ.get("MODELLI", "google/gemma-4-31b-it:free,nvidia/nemotron-3.5-super-vl:free,openrouter/free").split(",")
 ATTESA_MODELLO = 90  # secondi per ogni tentativo
 ATTESA_TOTALE = 600  # secondi per tutte le richieste ai modelli: poi si esce con quello che c'è
 
