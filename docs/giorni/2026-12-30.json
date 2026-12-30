@@ -1,80 +1,80 @@
 {
  "giorno": "2026-12-30",
- "creato": "2026-12-30T12:53:14+00:00",
+ "creato": "2026-12-30T16:51:08+00:00",
  "in_breve": [
-  "C'è stato un massiccio attacco russo prima della tregua di Capodanno ed è iniziato lo scambio di prigionieri tra Mosca e Kiev.",
-  "La FAA ha ordinato ispezioni sulle ali dei Boeing 757 per motivi di sicurezza del volo.",
-  "Leonardo prevede 160 milioni di investimenti e 300 assunzioni in Campania."
+  "Nella guerra in Ucraina, missili russi hanno colpito Kiev dopo l'allerta di Zelensky su un imminente attacco.",
+  "Leonardo annuncia 160 milioni di euro e 300 assunzioni in Campania per lo sviluppo del settore aerospaziale al Sud.",
+  "Anthropic offre una guida gratuita sugli evals di Claude per chi studia i modelli linguistici e l'intelligenza artificiale."
  ],
- "modello": "nvidia/nemotron-3.5-super-vl:free",
+ "modello": "nvidia/nemotron-3.5-super-vl:free, particle-ai/particle-1:free",
  "argomenti": [
   {
    "id": "aero",
    "nome": "Aerospazio",
    "notizie": [
     {
-     "titolo": "Avio, Leonardo può salire fino al 29,9% e frena l’Opa di Iceye",
+     "titolo": "Aerospazio & Difesa: rotta verso una crescita record nel 2026",
      "titolo_it": "",
-     "riassunto": "Leonardo potrebbe aumentare la partecipazione in Avio fino al 29,9 percento, bloccando l'offerta pubblica di acquisto di Iceye. La notizia riguarda l'assetto azionario di due grandi aziende italiane dello spazio e della difesa, con effetti su progetti futuri e occupazione.",
-     "fonte": "LaChirico.it",
-     "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNE1XTW5PZVNfeEpnUlpQNkExMmF1VGRCbllkbHZPMmtvQXNEb2VXam52d1JicEpEb3NxRThaT3c2X2NDbG9feWZVQzFEaEp1dE1oLVdTOC1kdmYwRGEtdFJoNHVZVXotMkpoZVVOMi12UUJLejA2dm9nRl82MmFBNGh5ak12eC1DNUFMM3J0d09oamRRcTJmdENabw?oc=5",
-     "ora": "2026-12-29T14:55:52+00:00"
+     "riassunto": "Il settore aerospazio e difesa prevede una crescita record nel 2026. È utile perché indica prospettive di assunzione e stage per laureati in ingegneria aeronautica in Italia e in Europa.",
+     "fonte": "MarketScreener Italia",
+     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLUUyYW9kX2VtNFFrX1ZGaDFsRURSeEtTbHVfME9yUHQ0Qk1Nb1JIWVVOSFJyMjBVcWF1TGhDc214cjh1b1hVaEJsc2x1OU82QkF3VFZrX0xMVC0wemxXZVNNTVhJM1hqTDlPT3h0VHJKbkdpeUpBNkI5ZW5BQW96TkRBLW1ZZkkzS0dXTWZMcHI5cHVWVUZwdjNIVXBIZEVWWmhySEJJYldYcDhFdmdSb090cw?oc=5",
+     "ora": "2026-12-29T18:57:41+00:00"
     },
     {
      "titolo": "Cisco e Thales Alenia Space, un patto per portare i data center in orbita TECNOLOGIE EMERGENTI",
      "titolo_it": "",
-     "riassunto": "Cisco e Thales Alenia Space hanno stretto un accordo per realizzare data center in orbita. L'intesa unisce telecomunicazioni e spazio, aprendo nuovi ambiti tecnologici e possibili sbocchi professionali.",
+     "riassunto": "Cisco e Thales Alenia Space hanno stretto un accordo per realizzare data center in orbita. Conta perché combina spazio, telecomunicazioni e intelligenza artificiale, ambiti strategici per l'industria futura.",
      "fonte": "PRP Channel",
      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1zby0tNVRSWW41QVEycjlaZTFRdGdoTHNVNHVVc2VoS0IxenpqOVEwSC1pbnJTQzBidFdGeUNUU2dBdndqMmQ2UllxMUJrMnA3RW9IOUJJUTB0S2loT3Noak50NlBYbm4wcnJfbFM0QUtnZE16?oc=5",
      "ora": "2026-12-30T08:50:12+00:00"
     },
     {
      "titolo": "FAA orders Boeing 757 wing inspections after multiple reports of cracks",
-     "titolo_it": "Ispezioni ali Boeing 757 ordinate dalla FAA",
-     "riassunto": "La FAA ha imposto ispezioni sulle ali di alcuni Boeing 757-200 dopo segnalazioni di crepe. Il provvedimento riguarda la sicurezza del volo e la navigabilità di un modello ancora in servizio, tema centrale per un ingegnere aeronautico.",
+     "titolo_it": "Ispezioni FAA sulle ali del Boeing 757",
+     "riassunto": "La FAA ha disposto ispezioni sulle ali di alcuni Boeing 757-200 dopo diverse segnalazioni di crepe. Conta perché riguarda direttamente la sicurezza del volo e la manutenzione aeronautica.",
      "fonte": "AeroTime",
      "link": "https://www.aerotime.aero/articles/faa-boeing-757-wing-cracks-inspections-winglets",
      "ora": "2026-12-30T04:10:49+00:00"
     },
     {
-     "titolo": "Aerospazio & Difesa: rotta verso una crescita record nel 2026",
-     "titolo_it": "",
-     "riassunto": "Il settore aerospazio e difesa è avviato verso una crescita record nel 2026. Il dato segnala un mercato in espansione con più opportunità di stage e lavoro in Italia e in Europa.",
-     "fonte": "MarketScreener Italia",
-     "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLUUyYW9kX2VtNFFrX1ZGaDFsRURSeEtTbHVfME9yUHQ0Qk1Nb1JIWVVOSFJyMjBVcWF1TGhDc214cjh1b1hVaEJsc2x1OU82QkF3VFZrX0xMVC0wemxXZVNNTVhJM1hqTDlPT3h0VHJKbkdpeUpBNkI5ZW5BQW96TkRBLW1ZZkkzS0dXTWZMcHI5cHVWVUZwdjNIVXBIZEVWWmhySEJJYldYcDhFdmdSb090cw?oc=5",
-     "ora": "2026-12-29T18:57:41+00:00"
+     "titolo": "Icelandair bumps up Airbus order to include four additional A321XLR aircraft",
+     "titolo_it": "Icelandair ordina altri quattro Airbus A321XLR",
+     "riassunto": "Icelandair ha aggiunto quattro Airbus A321XLR al proprio ordine con Airbus. Conta perché riflette l'evoluzione del mercato verso aerei a corridoio singolo per rotte a lungo raggio.",
+     "fonte": "AeroTime",
+     "link": "https://www.aerotime.aero/articles/icelandair-airbus-a321xlr-order-purchase-rights",
+     "ora": "2026-12-30T15:36:23+00:00"
     },
     {
-     "titolo": "Avio: lancia con successo 6 satelliti Nimbus Sar per programma Iride con Vega c",
+     "titolo": "Aggiornamento sulla pubblicazione dei dati relativi alle Avio-Idro-Elisuperfici",
      "titolo_it": "",
-     "riassunto": "Avio ha lanciato con successo sei satelliti Nimbus Sar per il programma Iride con il razzo Vega C. L'evento conferma il ruolo italiano nell'osservazione della Terra e nello spazio, con ricadute industriali e tecnologiche.",
-     "fonte": "Ore12",
-     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMkNoeTZRUTJqaEROaFY2Qng5NVhZUFZqNVlBZXpMa3d5ZGU3MXBEZVhIck9HTGpURllCWDVlMmpZVGEtU3AwemdlejVralBvcUxYWURSN2s0U2tjNFlzQTllQ2lWa3ZpVGxCa1p5NEhOb1JSOFdrNlBUeHZsRC1pR1ZnWDF3SEl4a0o5TS1ERFh1cUU2MjZMa2MtMzVJazJ3NFh3?oc=5",
-     "ora": "2026-12-29T15:59:58+00:00"
+     "riassunto": "ENAC ha aggiornato i dati relativi ad aviosuperfici, idrosuperfici ed elisuperfici. Conta per chi studia aeroporti, ATM e regolamentazione delle infrastrutture di volo in Italia.",
+     "fonte": "Ente Nazionale per l'Aviazione Civile",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRC1vYVlNT3NnenhNSlZXUmFyWXpNN0ItUjE1a1pWX3VKS3d2WXYtRU5kS1RiRXRqSjFnaTdLZTBLa2wwZzlaRHpzMDIyN1hkOW5Cc2RuYjNVZlU0bmRoSm1UT3hBVUVrcnJZU1BOOTUzM1ZEaGpySjZJdTExNlZLaVhBSjlHS3h1cDBXRDl3WnVidlVJZkpsel9icTVOR0x4c2FjQmVXbWJOcVc4SjlJ?oc=5",
+     "ora": "2026-12-30T11:04:51+00:00"
     },
     {
-     "titolo": "Perché la nuova strategia di SpaceX può favorire Avio",
+     "titolo": "Scioperi trasporti gennaio 2027: calendario degli stop a treni, aerei e mezzi pubblici",
      "titolo_it": "",
-     "riassunto": "La nuova strategia di SpaceX potrebbe creare vantaggi per Avio. La notizia mette in relazione le scelte di un attore globale con le prospettive di un'azienda italiana del settore lanciatori.",
-     "fonte": "Formiche.net",
-     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQjdkR2NlRWFoUkZIX0t0TTYzMDYxRDhESDBSVUN4UktJemFzNl9ucXdFb1ZMVnFzbGo3dXRwenFYUkU1aGhxTUxYbFVjd0NEeUtBU3VERW92eHRBcUxUVXpyeGdJMXhBOFNELUZzUGcyTDR5Skc4MmZwNkwxWU1qaXRxLU5RcDZSaVJR?oc=5",
-     "ora": "2026-12-29T15:55:59+00:00"
+     "riassunto": "È stato pubblicato il calendario degli scioperi dei trasporti per gennaio 2027, con effetti su treni, aerei e mezzi pubblici. Conta per organizzare gli spostamenti e prevedere possibili disagi aeroportuali.",
+     "fonte": "Il Mattino",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb0pqUkVmNXhvaU1EbkhMdXlIMXc3R3ZtNDNsMzlwWnhHNmxHSXQzQmlITkdmUzdmVVFjcGJhN0FCM3ZLU0VZaTZEQ2p5cWZoM2ZkbHdQNGpfSGQ0bGZvZjNKckJDV2tHT3p5dlRwWFl5SThrMm00M3pHeUJRbFR2QlBwRzBxZUVIbDJfQVVlRkZjUXA3VFcydEZCX093eEdHSWdWMERR0gGrAUFVX3lxTE1QLWJhYzRHODNIZ0dLNFJmRmljX3FqT0lpLUpzVzNpd0o0ZWgyLUs4YVllLWhYdnBiRjRhNTd3c0lRUDIzNUdSTElma3NDczZvczZQUDFZZ0xEUHY0NWdCTnROYXZBNXUtVENaRmtCQ19XcWkyWFBzM0NPU2k2anZmRWFlYUJlWTlibzFINHFQdjdQenRXbTA1MzV0Q2g1MmN3STNmT0k2dXJLSQ?oc=5",
+     "ora": "2026-12-30T16:29:45+00:00"
     },
     {
-     "titolo": "In orbita i primi sei satelliti radar di Thales Alenia Space per la costellazione italiana Iride",
-     "titolo_it": "",
-     "riassunto": "Thales Alenia Space ha messo in orbita i primi sei satelliti radar per la costellazione italiana Iride. Il lancio rappresenta un passo concreto per l'infrastruttura spaziale nazionale e per le competenze italiane nell'osservazione radar.",
-     "fonte": "Startmag",
-     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZHpXaUxIWjBHSFl0NW5oUEZTYzNzblh3OF9wSTU2U0VkMHZOb01VbWg2RUJMSHotZ09TOHh5QkRGeG9wTDJ2YkV6SDZrbGk3MFlqMjVNVU5ZaVdBeUFvenZ5QWdDTERvQ0xuVzdCcUE5QnAzNVg4WGZiRHdTcWE3OGkyUFFYeFRRdEdxc0NuaDNObWltaWk1TDR6cVZKZFQyRkdjaWgyOVY1SklsbkYzVUVnWDdscUxBeWpRb0hLbnRjYUx4Y1VqYlhzQUwzb25LOTNn?oc=5",
-     "ora": "2026-12-29T15:15:00+00:00"
+     "titolo": "Two Air National Guard F-16s Collide on Ground at Tucson Airport",
+     "titolo_it": "Due F-16 collidono a terra a Tucson",
+     "riassunto": "Due F-16 della Air National Guard statunitense sono collisi mentre rullavano all'aeroporto di Tucson. Conta perché è un episodio di sicurezza del volo che coinvolge operazioni a terra di aerei militari.",
+     "fonte": "AVweb",
+     "link": "https://avweb.com/aviation-news/f-16-collision-tucson-airport/",
+     "ora": "2026-12-30T16:46:50+00:00"
     },
     {
-     "titolo": "Francia: pronti a valutare intercettazione missili russi in Ucraina. Cremlino: provocatori",
+     "titolo": "Tramvia e nuova pista, VAS: «Senza autorizzazione ENAC non si può rifare la gara»",
      "titolo_it": "",
-     "riassunto": "La Francia valuta l'intercettazione di missili russi in Ucraina, mentre il Cremlino parla di provocazione. La notizia tocca la difesa aerea e la sicurezza internazionale, ambiti rilevanti per chi studia sicurezza del volo e sistemi d'arma.",
-     "fonte": "Sky TG24",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOd09nR0RfNElRdl9uMjZTblFLNWRjSV9JXzhnd1QtT0FLc0dReTN6ejJiUTFKZXN4c2lDY2x6UFprcmNoRS1NSUpaX3Bza1F2VWRnUTI3RG9icEU2ZkFNZ2J2XzEyQnhzZnoyN2VfaWVBbFp5TGR0RlJhTjZScXNZUnppbFNFbnBXQkE?oc=5",
-     "ora": "2026-12-30T12:27:38+00:00"
+     "riassunto": "A Firenze la gara per la nuova pista e la tramvia non può essere rifatta senza l'autorizzazione ENAC. Conta perché mostra come l'autorità aeronautica italiana influisca sui progetti aeroportuali.",
+     "fonte": "La Firenze che Vorrei",
+     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVFJoSTBnNWRDRHpkd3YxNjFENVJUaERzUGxuU3ZKdzV0aUFybUJLM3dYTzctd2ZnRmhfeUIzZmRJYW0ta2Vfb1FBcUhGRFlSSW5sUHJ4TzRldTJDNXVHSjFpdTZMLTRrVUlvbmRESDE0TU9pM2pRQ0d4Mkw3NVVnX0dvMllpNnN0WXNTR01JVFRDS0V3ZENZTFl3aGN6MzdKaGdLbURxcDFYNTFE?oc=5",
+     "ora": "2026-12-30T10:07:02+00:00"
     }
    ]
   },
@@ -83,52 +83,68 @@
    "nome": "AI e tecnologia",
    "notizie": [
     {
-     "titolo": "I vertici di OpenAi, Anthropic, Meta, SpaceX e Google in audizione al Congresso Usa a febbraio",
+     "titolo": "OpenAI, Google, Meta e Anthropic convocati dal Congresso Usa: ecco perché l’audizione può essere cruciale per l’AI",
      "titolo_it": "",
-     "riassunto": "I vertici di OpenAI, Anthropic, Meta, SpaceX e Google saranno ascoltati dal Congresso Usa a febbraio. L'audizione potrebbe definire nuove regole per l'intelligenza artificiale e riguarda anche SpaceX, quindi tocca direttamente il settore spazio.",
-     "fonte": "Agenzia Nova",
-     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVWlGOXZIcm02QkNabUxOczJnT3NJX3BzT2FvbThLYnpQc2tCQ3pMWjVlZGRYV0g3c1d1anlTeEZwcUdxa00xM29uU21mWHg3UEd0b2ZST3BWVC0wcU5GT0lzTS16TkVGYzh4VVJDTjYzNjdoWWdLT2hEeXl6aU9GaWdqcWFkRDNKdVlPdUsxelZKMHNnT2dhRTBFbUpZN3ZLQUxyUXl0a2J5b0hOZGdlYy1Cdm80UkxGVEZfX3NUQ0dWVUk?oc=5",
-     "ora": "2026-12-29T17:09:20+00:00"
+     "riassunto": "Le principali aziende di intelligenza artificiale sono state convocate dal Congresso statunitense. L'audizione può definire nuove regole per il settore e influenzare anche il mercato europeo.",
+     "fonte": "Milano Finanza",
+     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNU1hBaTY4cU5KTXRYMm0tanp6Vl93VF9ma1pNa0dXZ2VKTUFTNl8wbHpidVJ0aDRGOXpDdlZhbk42Vk1IVXNzajQ4SWo2WEZIdV8wMGxsNld5MEpYeUxDME1zX3ExX1k1bmtaR2VlUVFQbDdpU05OdHVXN0NYUTlDLUNvcGd6bWZEVUhVWFJYOTJPOS1sVzBSclpaeHhJNUxlYWZQLWNQU0V5b2JqTHo5NEgyZlVIdTREb2tzZWpSLXRmYTZoWXB5Qm9IY2ZqbW11NE5ZbHA5S19HV2thV2puLTREVXZwQ0JEYXcw?oc=5",
+     "ora": "2026-12-30T12:22:00+00:00"
+    },
+    {
+     "titolo": "Anthropic, OpenAI e i milioni in gioco per scrivere le regole dell'IA",
+     "titolo_it": "",
+     "riassunto": "Anthropic e OpenAI investono ingenti risorse per plasmare la normativa sull'IA. La notizia spiega chi cerca di scrivere le regole del settore e perché conta per l'industria.",
+     "fonte": "L'Espresso",
+     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMmcxRlFVX0c5bEcxTXZTUktJQ3lEY0pia2FmN0p1V3A1ZWtpamFaejdfdU5yZ040bmVPc1Q0ODhiREpVa21vcEpwTmtScG84eVhLN0ZRQ3BwNktiaGU0VFctbXM3WmVXNi1uWlAwVE82LVBreEZZbUYwOG5JVWdaTkt0UEJ0a0lON283OW8ybEtGeE52NUFCU19adjRwWlpQcUN5SWRJbnVKZzktSTBR?oc=5",
+     "ora": "2026-12-30T16:43:09+00:00"
     },
     {
      "titolo": "Google, rubato a Natale il codice di due modelli dell'intelligenza artificiale Gemini: indaga l'Fbi",
      "titolo_it": "",
-     "riassunto": "Google ha subito il furto del codice di due modelli Gemini e l'Fbi indaga. È il primo caso noto di un gigante dell'AI colpito in questo modo e solleva dubbi sulla sicurezza dei modelli avanzati.",
+     "riassunto": "Hacker hanno rubato il codice di due modelli Gemini di Google e l'Fbi indaga sull'accaduto. L'episodio mostra che i sistemi di intelligenza artificiale sono diventati obiettivi di attacchi informatici.",
      "fonte": "Corriere della Sera",
      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQR2NXcHJhYzJ0MUhfWEVzOXBhMVNHalNQaWRjc1J0MTVVS2JLQXhNRzd6dUZ3aVhNVThvY0VyZXFvMm5mdlNFVFpWQmtwRF9HYlJJN1ZUWnRXak9feTRiczhwRWlEUU5XMEJUbzRUUG1sc0RCbmNoM3ltVXVlcXFWel9SUUwyU0p2eDNuTmxyT3p6YlVVSWJRTXMzQ3RuZl9ZdDZzX3JDMkpaR0I5MDEwV21CQlpaNENqWk15V19ISzdlYUVzN3lMLWVSaXJjTGZSN2JtaTU4Tlh2UlNSTXA5SjJJNHZ1WVctNWdVcVNYaUZWd3pWZC1kVXNGN2Nabl9LU1EyeTRSd1JKTGNMR2dESUxDUzNscGFMZmfSAZ8CQVVfeXFMTzFhMlJadTk4eEpqZUdVM3pwRjJkRkxESDNzX0RfY2VOVGN1MENwWWU0TWt0NVdmRnlqb1FSb0VSbkQ2Ym9WbkVrQVJKUlM0M0RlUFY1YWZrdVFYZGZXc0RmNk5lZDNQaWR2czA5Ym8zVF9La3l0c3ZkOFZBaFpLcWdfeGctWUdHOTlKUnIxOUI5Wk5KRXZUbG9mNEtNSFZuR19ST0N3dFFRd3NmX1I1RmZfWnFWeHZUTHdsODI5dzlmaExRZVBzdENfYlljTENlOC1xUldjZmFubTNDa3FoTHQ4V044R3JuWmhQVFNpaTNWSFRmekNiLVo0dkhtckhoalk0X2M1TXVDVy01S24xNGYxdmo3aTBNMzF0dlFFTE0?oc=5",
      "ora": "2026-12-30T10:41:03+00:00"
     },
     {
-     "titolo": "Anthropic ammette: anche le app Claude per Android e iOS raccoglievano dati",
+     "titolo": "Evals per Claude, la guida al corso gratuito di Anthropic",
      "titolo_it": "",
-     "riassunto": "Anthropic ha ammesso che le app Claude per Android e iOS raccoglievano dati degli utenti. La notizia riguarda direttamente chi usa Claude e solleva questioni di privacy sui modelli linguistici.",
-     "fonte": "Hardware Upgrade",
-     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObXA0WTRnb2MxQVpEVnhJVG1Rb2xMNFpWbVJ6TXN2LUJHQnpKSHd0SHVmblRIUm8ySnY2MmUwTnZSbnJDaWx1a0pKemh3YVR6MXVIU0M4ZXZYX21vQ1V6SlBiYzJ0NlJ3eHBIbGlBVk9iU3NGVEhmbzJPS00yTzk5Sk9RME5SWklqdWFnakV0dTU1NUJnME5wTTllVlE4RldxSTFwNFB3QlRaVVZWQ2N1Wi04ZF9XV2tfMUczV2otZzFaT3gyV1NjU2ZqTy1XYTM4?oc=5",
-     "ora": "2026-12-30T12:17:10+00:00"
+     "riassunto": "Anthropic offre una guida gratuita per valutare i modelli Claude attraverso gli evals. È una risorsa pratica per imparare a testare sistemi di intelligenza artificiale.",
+     "fonte": "Pasquale Pillitteri",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IblVNZ1pWczhyTjVDYWtFSFUwSGdrVlpIaEFpQzhzOEFEdUp3czlIYmdJQXRNaXNWN0prZkp1V0JUV2N4cnlyaXJvS0dza2FrYzJrY2doNkNLTzhjcl9HMlNlNWxvMk5fOHpuX2tzQ0hSZG1mcy1hb1dWQ1c3WjA?oc=5",
+     "ora": "2026-12-30T14:45:16+00:00"
+    },
+    {
+     "titolo": "AI Foundations di OpenAI, la guida al corso gratuito e al badge",
+     "titolo_it": "",
+     "riassunto": "OpenAI propone un corso gratuito sulle basi dell'IA con rilascio di un badge. Può aiutare lo studente a costruire competenze utili per stage e lavoro nel settore.",
+     "fonte": "Pasquale Pillitteri",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xbEJKdFhVeURfODFqWXp6Zi0teG5FdTdmbUo4bkRZVW1tdThHZjc3Tm9SSDlJMzZtak5lT0tDZW9WSVdQeWZSQXFJUnNoU0pIUjBoODAtZjBUZjZBZlZHZGhzSE1lcGlBRjc5ZGx4QlM0UjE1ZWxWVHpqcXJmSVE?oc=5",
+     "ora": "2026-12-30T15:51:35+00:00"
+    },
+    {
+     "titolo": "Anthropic ammette: Claude Desktop raccoglieva troppi dati",
+     "titolo_it": "",
+     "riassunto": "Anthropic ha ammesso che l'applicazione desktop di Claude raccoglieva più dati del necessario. Il caso riguarda privacy e gestione delle informazioni da parte degli assistenti IA.",
+     "fonte": "Punto Informatico",
+     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSWJoVTU4V2xENHFkX2ptNFllelJ0dGE4dVF1ZW1OX0RCRE5seldPdFhEbkd2TE1CMEtmX05MTVVPdTBjemlPTk5oRzYwcE5Sb2tRNjNfZnpXTHB4ckNfZHBjWGZZTF9IM1k1NjVfb3g0STkwMHd0QWo2SDd4azRSTmdZSk13cy10MTNyamhvejZVT2tHODZN?oc=5",
+     "ora": "2026-12-30T09:03:36+00:00"
     },
     {
      "titolo": "Claude Opus 5.6 può limitare attività innocue senza avvisare: Anthropic lo ammette, cosa controllare",
      "titolo_it": "",
-     "riassunto": "Anthropic ha ammesso che Claude Opus 5.6 può bloccare attività lecite senza avvisare l'utente. Il fatto mostra i limiti attuali dell'AI e l'importanza di verificare i risultati in ambito professionale.",
+     "riassunto": "Anthropic conferma che Claude Opus 5.6 può bloccare richieste innocue senza avvisare l'utente. Il problema tocca l'affidabilità e la trasparenza dei modelli linguistici.",
      "fonte": "SmartWorld",
      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQS1lJbHl1V2NWR3owTUxET19DMTd3NG1mRE5wUFlHWXktSWtsNGF5cjVkX0NpMWpBUk1qMDJna1FGZ0p5NGFOTi1ER3JoSU5IV2JLNVUtSXRkVUt2QVhyRVFEMjZuZFE5UnRlMVIzZ1V3em9DUUpiTEh2cXlFWWtoS2lCWHk?oc=5",
      "ora": "2026-12-30T01:33:00+00:00"
     },
     {
-     "titolo": "Oracle, 15,7 miliardi per i chip di OpenAI: spunta Broadcom",
+     "titolo": "Il capo dell’AI di Microsoft chiede di vietare gli agenti di intelligenza artificiale autosufficienti in grado di gestire aziende",
      "titolo_it": "",
-     "riassunto": "Oracle investirà 15,7 miliardi di dollari per i chip di OpenAI con il coinvolgimento di Broadcom. L'operazione mostra quanto le grandi aziende stiano puntando sull'hardware per l'AI, con effetti sul mercato del lavoro tecnico.",
-     "fonte": "Traderlink",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQNmYyZDBxU3JTcFdYS2dXaEJNSE1STVBQQmYtVE5YZElSbXpjeVNEQUltWFhYN3Fqam5XQWM0Wk04dnhXSDBxdjFHdmRNRF9maTFzSWRnUzc1bG9IVy1QeW5HWjhiZHY3MDNxb3dMZmFKMXU2RXFwSzh5N0NUQ1cyTWI5WGhqdTVrX0xWQUV1X3JjQnBrMmhuYmxCczJqYy1pN3N1Qm16d0VwNUV3a3dWU0xhUE9mZHFZNDlMLWlEMFk?oc=5",
-     "ora": "2026-12-30T11:23:25+00:00"
-    },
-    {
-     "titolo": "AI Fluency for builders, la guida al corso gratuito di Anthropic",
-     "titolo_it": "",
-     "riassunto": "Anthropic offre un corso gratuito chiamato AI Fluency for builders. È un'opportunità di formazione pratica sull'intelligenza artificiale utile per uno studente di ingegneria che vuole entrare nel settore.",
-     "fonte": "Pasquale Pillitteri",
-     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMHpNMkh0OTNpaGJpM0plSEFWcnBkUXNnd1ZfaWRTOVBSSVN4SmpfaGlqbWlpWWJxOWhZcUFENlY1U0pMSnFRSzVta05SaTFFYlZYUXVJcGNreFFzQVlqMTFPNGZnRFUweVJzWnpfbkRmempiQTFyMldCZG8tRE44RF91VHotb3Vn?oc=5",
-     "ora": "2026-12-30T11:54:23+00:00"
+     "riassunto": "Il responsabile dell'IA di Microsoft chiede di vietare gli agenti autonomi capaci di gestire un'azienda. Il dibattito riguarda sicurezza e responsabilità dei sistemi che agiscono senza controllo umano.",
+     "fonte": "Milano Finanza",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbFFIQWdxYXp1WTBKNXpQbXN5eGNXT29QckFIODNnYmJZTmIxcUJ5RHhKanFqUUl1X2tJRV9LcHdoVDRXbkN0SGg1MGpYZGdCem5FWWdSOEVjaU0zX2VXY2h6dXpRZ09KenFzUXlTUEYxNTE3TWVlVnhJbTRpSUZBeU91eEdRVno0UjY4dy1LVmljR3hrUlVuNkZMLWJVRzFsejQ1MEw3QldUTlVDeXF5MFQtbGtFVjdBUVN1SmduX3ZDeTl6Rm9zbHJ4WHl3R3JjLW1QVFM2alE0RlpvelBESFh5Vm80Wkc4R0E?oc=5",
+     "ora": "2026-12-30T15:30:00+00:00"
     }
    ]
   },
@@ -139,7 +155,7 @@
     {
      "titolo": "Macrì (Leonardo): \"\"Al Sud futuro estremamente positivo, in Campania 160 milioni e 300 assunzioni",
      "titolo_it": "",
-     "riassunto": "Leonardo prevede 160 milioni di investimenti e 300 assunzioni in Campania, segnando un espansione industriale al Sud. Conta perché offre opportunità di lavoro diretto nel settore aerospaziale italiano per neolaureati e ingegneri.",
+     "riassunto": "Leonardo prevede 160 milioni di investimenti e 300 assunzioni in Campania, segnando un futuro positivo per il Sud. Conta perché offre opportunità dirette nel settore aerospaziale e difesa in Italia.",
      "fonte": "eg news",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjVpTDZsQTlhQ2ExT3daY3B2N1dUazdkRVZzakJ5M2l0WFVReGhRdjljZnNaWlFublhOb01yZGJpbjNFVUk1eHVpQmI2LU9VQ3BuX0RCTkh5bmZiNFlib183WUdJb21hWml0UmZWbTJ4czM3RVhpa1h1YURTdmV1MGdxLU9tbExEaEJyM3pLVExJTWtCSjR2ZVBPR1ItaWxpZHNveExfVy1GUGtsbFdEYlhMcnI?oc=5",
      "ora": "2026-12-30T04:44:44+00:00"
@@ -147,7 +163,7 @@
     {
      "titolo": "Premi di laurea 2027: tre bandi in scadenza a gennaio e febbraio",
      "titolo_it": "",
-     "riassunto": "Sono in scadenza a gennaio e febbraio tre bandi per premi di laurea 2027. Conta perché permettono allo studente magistrale di ottenere riconoscimenti economici e visibilità prima di entrare nel mondo del lavoro.",
+     "riassunto": "Sono in scadenza a gennaio e febbraio tre bandi per premi di laurea 2027. Conta perché rappresenta un sostegno economico per studenti meritevoli in uscita dall’università.",
      "fonte": "UniversiNet Magazine",
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ3ZGeUNWWEVfTEE3WGstOVlsS2JRVGdaUVF6RWkzdU5UOFA5V0p6OEVGVVhORGVCTGotaTJnNENWMXdFZlV1V3hxSDcyNFB2RHl6d053SklWX0pmREtvelY4OTZkb2lHaGdUdThuZ0oyUndEbzhzVmNGWDFDd2J5ajdoODlPMHNVc3VKSmotSF95UXBnV2pVSg?oc=5",
      "ora": "2026-12-29T18:44:39+00:00"
@@ -155,18 +171,10 @@
     {
      "titolo": "Erasmus, 40 anni di studio in Europa: la storia di Sofia Corradi e come partire",
      "titolo_it": "",
-     "riassunto": "L'articolo racconta i 40 anni di Erasmus e spiega come partecipare al programma di studio in Europa. Conta perché offre una strada concreta per esperienza internazionale, molto apprezzata nel settore aerospaziale europeo.",
+     "riassunto": "L’Erasmus compie 40 anni e la notizia spiega come partecipare al programma di studio in Europa. Conta perché offre un’esperienza internazionale utile per chi cerca lavoro nel settore aerospaziale.",
      "fonte": "UniversiNet Magazine",
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZTBGckJ0d2Z0dzk1THdWZHljX0ZKcjRUNG05bHV1WEZySTN4cWpsbzduV1FQWHhQRVg4SWwzUjlWTHB4U1piVy1aTURvSGpnRkRqQWlidVkyMmxjSzQ5b0t2MXlJaHpGcFVPR0RQaGRkYXdSWTJEX091ZnVwWm5rU2RmOTlfZw?oc=5",
      "ora": "2026-12-29T13:41:39+00:00"
-    },
-    {
-     "titolo": "Sapienza Foiling Team: dall’università alle regate, la sfida degli studenti che progettano barche volanti",
-     "titolo_it": "",
-     "riassunto": "Studenti della Sapienza hanno creato un team per progettare barche volanti e partecipare a regate. Conta perché mostra un esempio di progetto studentesco ingegneristico all'interno dell'ateneo, utile per chi cerca esperienza pratica durante la magistrale.",
-     "fonte": "Corriere dello Sport",
-     "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxONXloTk1sa3kwUE9SNG9CZUV4VlZ3dzR1akJKSTJiRHktYnZSakthU1pCSko0dDBKMVNaVzNfYkR5VzZzV3dkSDdha2VNR0JmQTNPdnJPYk5MT055YkRTR3c0dE5mZTBYX1dWQTkwNnRnYmJ2R0Q2WEhKdWJfYnVOalFLcU41UVhLblIxUkVCS3BVQTF5SmxoQXFDaVFjTWdyN1ZlbTBfOE9YVnl2cVprVVVhcTFYZ1FvTmpuVUpjcEJ0ZDlhLUVoUUtJb0wzYkIzVjlBWmxLY1NWNW1zUXgwTzVOcWxPaWV0YzJRYlNyM0VHcGtvUE5aWUlZYWFuSXEwM0RqTXNaQlJlNEhuM3BKM05IcjJsMzFuYThMcGVhNmnSAaMCQVVfeXFMT0YwcnNDQjdEcFUwN21uTVpFVWdPRFV1ak5tODVPMDFxYlJzZC1DeklvVVk5UnAxT3BPeTZtTGZLVzMwUENOUlloUHV3WXhQV295cVNHZE1OakN4RVdfZFdGSFRvNDFLVEp3R3hJUW9aeVBXalpnbnpyQUdWU29jUEJsRzBpbHpRZDA3QUZaY2c4TW1jaVIwYW1LeEdpcmE5NEo3NlhFMWxMaUNPUEg3NlptZ3F5Z09vQW5yYlo0c2Z5LVZRZkQwOXpRaEFyT0hqS0RuRWV2Zy1FVV95MzdrYkNPTjJFUkd6dGl1YnBlYmJ3VU1kazh2TXZyOXlNRHBTemZFY25YOUlHQjR6N21uWHl3NDVNbndnVVhfNDluWWdjY1B3?oc=5",
-     "ora": "2026-12-23T14:30:30+00:00"
     }
    ]
   },
@@ -175,33 +183,57 @@
    "nome": "Attualità",
    "notizie": [
     {
-     "titolo": "Massiccio attacco russo prima della tregua di Capodanno. Al via lo scambio di prigionieri Mosca-Kiev",
+     "titolo": "Guerra Ucraina, missili su Kiev dopo alert Zelensky su imminente attacco russo",
      "titolo_it": "",
-     "riassunto": "La Russia ha sferrato un massiccio attacco con missili e droni su diverse città ucraine, incluse Kiev e Kryvyi Rih, poco prima della tregua di Capodanno, causando blackout e vittime civili; è iniziato intanto uno scambio di prigionieri tra Mosca e Kiev. Conta perché segna un'escalation delle ostilità in pieno periodo di tregua negoziata.",
-     "fonte": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/30/massiccio-attacco-russo-prima-della-tregua-di-capodanno.-al-via-lo-scambio-di-prigionieri_293d6e4e-1bd8-4a75-8e56-d86298200398.html",
-     "ora": "2026-12-30T13:26:24+01:00"
+     "riassunto": "La Russia ha lanciato missili su Kiev e altre città ucraine alla vigilia di una tregua di 48 ore per Capodanno. I raid mostrano che la pausa negoziata è fragile e che i civili restano esposti.",
+     "fonte": "Sky TG24",
+     "link": "https://tg24.sky.it/mondo/2026/12/29/guerra-ucraina-russia-ultime-notizie-diretta",
+     "ora": null
     },
     {
-     "titolo": "Nuovo avviso agli americani a Cuba: 'State al riparo'. Pechino: 'L'uso della forza rischia di aprire un vaso di Pandora' - IL LIVEBLOG",
+     "titolo": "What reasons are US leaders giving for Cuba strikes?",
+     "titolo_it": "Usa colpiscono Cuba, Trump non esclude nuovi attacchi",
+     "riassunto": "Gli Stati Uniti hanno colpito un impianto navale all'Avana e Trump ha detto che altri attacchi sono possibili se servirà. È una crisi internazionale grave tra Washington e Cuba.",
+     "fonte": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+     "ora": "2026-12-30T11:43:44+00:00"
+    },
+    {
+     "titolo": "Ucraina e Russia si scambiano 700 prigionieri: atteso un nuovo rilascio a gennaio",
      "titolo_it": "",
-     "riassunto": "Gli Stati Uniti hanno colpito obiettivi a Cuba e Trump non esclude nuovi attacchi, mentre Pechino avverte che l'uso della forza rischia di scatenare conseguenze imprevedibili e Washington invita i suoi connazionali a mettersi al riparo. Conta perché è una crisi militare internazionale con possibili ripercussioni globali.",
+     "riassunto": "Russia e Ucraina hanno scambiato 700 prigionieri di guerra, 350 per parte, con mediazione degli Stati Uniti. È uno dei pochi segnali di distensione in una guerra che continua.",
+     "fonte": "Euronews",
+     "link": "https://it.euronews.com/2026/12/30/ucraina-e-russia-si-scambiano-700-prigionieri-atteso-un-nuovo-rilascio-a-gennaio",
+     "ora": "2026-12-30T17:06:21+01:00"
+    },
+    {
+     "titolo": "Trump sente Putin, 'vuole la pace'. Nuovi negoziati a gennaio. Esplode un palazzo a Kiev",
+     "titolo_it": "",
+     "riassunto": "Trump ha sentito Putin, che secondo il Cremlino vuole la pace, e nuovi negoziati sono attesi a gennaio. La telefonata indica un possibile canale diplomatico, ma gli attacchi in Ucraina non si fermano.",
      "fonte": "ANSA",
-     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/30/nuovo-avviso-agli-americani-a-cuba-state-al-riparo.-pechino-luso-della_eda35ac6-2463-4754-b6a3-34d5d3a9cf49.html",
-     "ora": "2026-12-30T13:06:40+01:00"
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/30/la-francia-pronta-a-valutare-lintercettazione-di-missili-russi-in-ucraina.-il-cremlino-una-provocazione_d349c7be-9b49-461c-b05e-a16477fa78b5.html",
+     "ora": "2026-12-30T17:10:33+01:00"
+    },
+    {
+     "titolo": "Bishop says more than 30 Christians beheaded in Mozambique",
+     "titolo_it": "Vescovo: oltre 30 cristiani decapitati in Mozambico",
+     "riassunto": "Un vescovo denuncia che oltre 30 cristiani sono stati decapitati in Mozambico. L'attacco è l'ultimo di una serie di violenze che preoccupa la comunità internazionale.",
+     "fonte": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
+     "ora": "2026-12-30T15:35:16+00:00"
     },
     {
      "titolo": "Corea del Nord ruba 7 miliardi in criptovalute, Kim Jong Un si impegna per più armi nucleari",
      "titolo_it": "",
-     "riassunto": "La Corea del Nord ha rubato sette miliardi di dollari in criptovalute e il leader Kim Jong Un ha promesso di potenziare l'arsenale nucleare del Paese, definendo gli Stati Uniti uno Stato canaglia. Conta perché unisce criminalità informatica su larga scala a una nuova corsa agli armamenti nucleari.",
+     "riassunto": "La Corea del Nord avrebbe rubato 7 miliardi in criptovalute e Kim Jong Un ha promesso più armi nucleari. Pyongyang rafforza il programma militare e sfida le sanzioni internazionali.",
      "fonte": "Euronews",
      "link": "https://it.euronews.com/2026/12/30/corea-del-nord-ruba-7-miliardi-in-criptovalute-kim-jong-un-si-impegna-per-piu-armi-nuclear",
      "ora": "2026-12-30T07:17:56+01:00"
     },
     {
      "titolo": "Google says cutting-edge AI code stolen in Christmas hack",
-     "titolo_it": "Google: rubato codice avanzato di AI in un attacco hacker a Natale",
-     "riassunto": "Google ha subito un attacco informatico durante le festività in cui è stato rubato codice avanzato di intelligenza artificiale, inserendosi in un'ondata di violazioni legate ai nuovi sistemi AI. Conta perché colpisce uno dei principali attori dello sviluppo di AI e solleva questioni sulla sicurezza tecnologica.",
+     "titolo_it": "Google: codice AI rubato nell'hack di Natale",
+     "riassunto": "Google ha dichiarato che codice di intelligenza artificiale all'avanguardia è stato rubato in un attacco informatico natalizio. Il caso si aggiunge a una serie di cyberattacchi legati alla diffusione di sistemi AI avanzati.",
      "fonte": "BBC World",
      "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
      "ora": "2026-12-30T10:47:35+00:00"
@@ -209,7 +241,7 @@
     {
      "titolo": "Cyberattacco ai siti dell’Assemblea nazionale e delle elezioni in Francia firmato 0xRuby",
      "titolo_it": "",
-     "riassunto": "Hacker hanno colpito i siti ufficiali dell'Assemblea nazionale francese e di quello delle elezioni, sostituendo le pagine con un messaggio rivendicato dal gruppo 0xRuby. Conta perché è un attacco diretto a istituzioni democratiche e a sistemi elettorali in un Paese europeo.",
+     "riassunto": "I siti dell'Assemblea nazionale e delle elezioni in Francia sono stati attaccati nella notte e l'hacker si firma 0xRuby. L'episodio riaccende l'allarme sulla sicurezza informatica delle istituzioni democratiche.",
      "fonte": "Euronews",
      "link": "https://it.euronews.com/2026/12/30/cyberattacco-ai-siti-dellassemblea-nazionale-e-delle-elezioni-legislative-firma-0xruby",
      "ora": "2026-12-30T08:45:59+01:00"
