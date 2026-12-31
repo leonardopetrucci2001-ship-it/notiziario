@@ -1,80 +1,80 @@
 {
  "giorno": "2026-12-31",
- "creato": "2026-12-31T13:10:02+00:00",
+ "creato": "2026-12-31T16:26:53+00:00",
  "in_breve": [
-  "Gli Stati Uniti valutano nuovi attacchi mentre l'Iran si dichiara pronto alla guerra.",
-  "Leonardo investe 160 milioni in Campania e prevede 300 nuove assunzioni al Sud.",
-  "Anthropic ha respinto diversi attacchi informatici e chiede più sicurezza per l'intelligenza artificiale."
+  "Scambio di prigionieri tra Russia e Ucraina.",
+  "Leonardo prevede 160 milioni di euro e 300 assunzioni in Campania.",
+  "Il 15 gennaio sciopero ENAV di 24 ore con voli a rischio in diversi aeroporti."
  ],
- "modello": "nvidia/nemotron-3.5-super-vl:free",
+ "modello": "google/gemma-4-31b-it:free, nvidia/nemotron-3.5-super-vl:free",
  "argomenti": [
   {
    "id": "aero",
    "nome": "Aerospazio",
    "notizie": [
     {
-     "titolo": "South Korea Releases Jeju Air Interim Report",
-     "titolo_it": "Corea del Sud pubblica il rapporto intermedio su Jeju Air",
-     "riassunto": "Gli investigatori non hanno ancora accertato la causa dell'incidente mortale del 2024 e prevedono il rapporto finale entro metà 2027. La notizia è utile per lo studio della sicurezza del volo e dell'analisi degli incidenti aerei.",
+     "titolo": "Avio di Colleferro, la Consob riavvia l’esame dell’Opa di Iceye: i termini scadono il 7 gennaio INDUSTRIA",
+     "titolo_it": "",
+     "riassunto": "La Consob ha riaperto l'istruttoria sull'offerta pubblica di acquisto di Iceye su Avio, con scadenza al 7 gennaio. Conta perché riguarda il futuro industriale di un'azienda spaziale italiana chiave e possibili effetti sull'occupazione nel settore.",
+     "fonte": "PRP Channel",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1fajRvbzRSbWV6LUFPZjVjX05ROWhLRURKMmpidml5aTZWa1d1Q1JhZXJFaHU2djVMM1M4TkZ1cW9neVZ3dVVyNEY0WUpPeG1DalZJNzRkT0d5cEwzdHJ5Rm8tbmM3NXBtZHo2M3NXLWZxT2RPajJlS0ZSdTdld0E?oc=5",
+     "ora": "2026-12-31T15:02:57+00:00"
+    },
+    {
+     "titolo": "Riuscito il lancio di sei satelliti Nimbus SAR da parte di Avio",
+     "titolo_it": "",
+     "riassunto": "Avio ha lanciato con successo sei satelliti Nimbus SAR. Conta perché dimostra la capacità operativa italiana nell'osservazione della Terra e apre prospettive per chi cerca stage o lavoro nel segmento spaziale.",
+     "fonte": "MarketScreener Italia",
+     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZ3RjejZwZXZZVzlLTXRqMUxCSUI3NUl6b1E0MzN1VF9QVkVIQS1rdU8wV3FodlJEcXAtVngyRF8wS3JySXN4SjlyalBOWTR0djlDZzhadTN4R0YzZkVJdjZDUFVZbzUtTFlPdGU2dXhSWWdSVmZ6LWtoSmNpZ05mSTN5QmpJMm1VZkw5a1dLR0ktZlE1V1BUaE1ydzk3Nnc5SDl0Vy1rRVJYbktIb19JY21xb0p4SDVES0E?oc=5",
+     "ora": "2026-12-31T09:11:46+00:00"
+    },
+    {
+     "titolo": "Voli a rischio il 15 gennaio: sciopero ENAV per 24 ore, ecco gli aeroporti coinvolti",
+     "titolo_it": "",
+     "riassunto": "È stato indetto uno sciopero ENAV di 24 ore il 15 gennaio con possibili disagi negli aeroporti italiani. Conta perché incide direttamente sulla gestione del traffico aereo e sulla operatività aeroportuale.",
+     "fonte": "BusinessMobility.travel",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1nam1FVEFKdzNWb3E4NnpMREU0ckNMX3d4aFpSUGtKVmRxRC1TNS1qS2dodUowWmk2eGpjY0tTd0dZSklYVk9ibEpiNlA0VDhGY21VUXpJQm5nYi1ZVEFOQTZJQXhKcDRYeWVIMDBIbGpncTViMTlzUlBYbnpmZw?oc=5",
+     "ora": "2026-12-31T10:36:19+00:00"
+    },
+    {
+     "titolo": "Why 97% Of Boeing 777 Pilots Continue An Unstable Approach Instead Of Going Around",
+     "titolo_it": "Perché i piloti Boeing 777 continuano l'avvicinamento instabile invece di eseguire il go-around",
+     "riassunto": "Il 97 per cento dei piloti Boeing 777 prosegue l'avvicinamento instabile invece di eseguire il go-around. Conta perché tocca la sicurezza del volo e i fattori umani nelle decisioni dell'equipaggio.",
+     "fonte": "Simple Flying",
+     "link": "https://simpleflying.com/why-97-percent-pilots-continue-unstable-approach-instead-around/",
+     "ora": "2026-12-31T16:00:21+00:00"
+    },
+    {
+     "titolo": "Leonardo M-346: perché tutti lo vogliono, contratti e Paesi",
+     "titolo_it": "",
+     "riassunto": "Il Leonardo M-346 riscuote successo internazionale con nuovi contratti e paesi interessati. Conta perché è un prodotto dell'industria aerospaziale italiana con ricadute su export e opportunità di carriera.",
+     "fonte": "Economia Italiacom",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ1F3bXFBZklQN2F6MWNuRnFLZ2VjRFhxd01PTWswTXNqQXR4eUVjblJBR01SWGNsUDhwUU5mSGpOMjNqSWlBSTdVU0xuU1FIWlB6OTNiY1dKZFMtSzNWUW5fOENNN2FUeTNDc0diRlh3dWhQZHI2ZFV1blpuZ1pGZlRXWGc3SFE?oc=5",
+     "ora": "2026-12-31T07:32:00+00:00"
+    },
+    {
+     "titolo": "L’esercitazione Cyber Eagle 2026 ha opposto un Red Team a un Blue Team su un attacco simulato a un aeroporto",
+     "titolo_it": "",
+     "riassunto": "L'esercitazione Cyber Eagle 2026 ha simulato un attacco informatico a un aeroporto con squadre rosso e blu. Conta perché lega sicurezza informatica, aeroporti e ATM, temi sempre più richiesti nel settore.",
+     "fonte": "GrNet.it",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9nLWc5ZFRtMVMzU1ZQNXpGNnNDOXhhNld6R1RoYzE1NmI1dXlfSWd0c2toNzRQOVM1VGRqRWpFNnAxX2MzM2lOYUJwMklCVUJqVjdTNElyRVZBZWx1bjF1Z0Nrd2pnLThIamFaUEFvVWJuMTUzZi16ZWVhb3RFUQ?oc=5",
+     "ora": "2026-12-31T14:20:47+00:00"
+    },
+    {
+     "titolo": "Artemis III SLS Short Stack Rolls Out",
+     "titolo_it": "Artemis III, il razzo SLS in configurazione short stack esce dall'assemblaggio",
+     "riassunto": "Il razzo SLS per Artemis III è stato trasferito in configurazione short stack fuori dall'edificio di assemblaggio. Conta perché segna un passo avanti nel programma di esplorazione lunare della NASA.",
+     "fonte": "NASA",
+     "link": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+     "ora": "2026-12-31T15:38:20+00:00"
+    },
+    {
+     "titolo": "Sri Lanka Approves Commercial Pilotless Air Taxi Operations",
+     "titolo_it": "Sri Lanka approva i voli commerciali degli air taxi senza pilota",
+     "riassunto": "Lo Sri Lanka ha approvato le operazioni commerciali degli air taxi senza pilota di EHang. Conta perché rappresenta un primo via libera commerciale alla mobilità aerea autonoma fuori dalla Cina.",
      "fonte": "AVweb",
-     "link": "https://avweb.com/aviation-news/south-korea-jeju-air-interim-report/",
-     "ora": "2026-12-30T18:36:31+00:00"
-    },
-    {
-     "titolo": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
-     "titolo_it": "NASA spiega il test di rifornimento per Artemis III",
-     "riassunto": "La NASA descrive il conto alla rovescia per il test di rifornimento prima della missione Artemis III con astronauti NASA e ESA, tra cui Luca Parmitano. Conta per l'esplorazione spaziale e le future missioni lunari.",
-     "fonte": "NASA",
-     "link": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
-     "ora": "2026-12-30T19:21:39+00:00"
-    },
-    {
-     "titolo": "2026 NASA Engineering & Safety Center Honor Awards",
-     "titolo_it": "NASA premia i vincitori degli NESC Honor Awards 2026",
-     "riassunto": "La NASA riconosce la leadership tecnica di Janelle L. Coutts per valutazioni su materiali e ambienti termici. Conta per la sicurezza ingegneristica e lo sviluppo di tecnologie aerospaziali.",
-     "fonte": "NASA",
-     "link": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
-     "ora": "2026-12-30T20:20:27+00:00"
-    },
-    {
-     "titolo": "Why Does The Boeing 787-10 Beat Both The Airbus A330-900neo & The 787-9 At $19.54 Per Seat-Hour?",
-     "titolo_it": "Il Boeing 787-10 ha il costo più basso per posto-ora",
-     "riassunto": "L'analisi confronta capacità, efficienza nei consumi ed economia operativa del Dreamliner con altri widebody. Conta per capire l'economia dei velivoli di linea e la competitività industriale.",
-     "fonte": "Simple Flying",
-     "link": "https://simpleflying.com/why-boeing-787-10-beat-both-airbus-a330-900neo-787-9-19-per-seat-hour/",
-     "ora": "2026-12-31T09:00:20+00:00"
-    },
-    {
-     "titolo": "Why This Country Walked Away From The F-35 & Ordered 20 More Eurofighters Instead",
-     "titolo_it": "La Spagna sceglie l'Eurofighter invece dell'F-35",
-     "riassunto": "La Spagna ha ordinato altri 20 Eurofighter nell'ambito del programma Halcon, rinunciando a nuovi F-35. Conta per le strategie di difesa e l'industria aerospaziale europea.",
-     "fonte": "Simple Flying",
-     "link": "https://simpleflying.com/why-this-country-walked-away-from-the-f-35-ordered-20-more-eurofighters-instead/",
-     "ora": "2026-12-31T12:31:21+00:00"
-    },
-    {
-     "titolo": "Icelandair bumps up Airbus order to include four additional A321XLR aircraft",
-     "titolo_it": "Icelandair aumenta l'ordine di Airbus A321XLR",
-     "riassunto": "Icelandair ha aggiunto quattro A321XLR al proprio ordine con Airbus. Conta per il mercato degli aerei a corridoio singolo a lungo raggio e le strategie di flotta.",
-     "fonte": "AeroTime",
-     "link": "https://www.aerotime.aero/articles/icelandair-airbus-a321xlr-order-purchase-rights",
-     "ora": "2026-12-30T15:36:23+00:00"
-    },
-    {
-     "titolo": "Trump gives supersonic flight major boost after signing breakthrough law",
-     "titolo_it": "Legge statunitense favorevole al volo supersonico commerciale",
-     "riassunto": "Una nuova legge negli Stati Uniti apre prospettive per voli supersonici commerciali sopra terra. Conta per la regolamentazione ATM e il futuro dell'aviazione civile.",
-     "fonte": "AeroTime",
-     "link": "https://www.aerotime.aero/articles/trump-passes-supersonic-flight-law",
-     "ora": "2026-12-31T11:24:15+00:00"
-    },
-    {
-     "titolo": "TB 26-11: Woven Fabric for Use in a High Oxygen Environment",
-     "titolo_it": "NASA pubblica un bollettino tecnico su tessuti per ambienti ad alto ossigeno",
-     "riassunto": "Il bollettino riporta risultati di prove di infiammabilità per un tessuto intrecciato in ambienti ricchi di ossigeno. Conta per la sicurezza dei materiali e la progettazione di sistemi spaziali e aeronautici.",
-     "fonte": "NASA",
-     "link": "https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/",
-     "ora": "2026-12-30T19:07:59+00:00"
+     "link": "https://avweb.com/aviation-news/sri-lanka-approve-commercial-pilotless-ops/",
+     "ora": "2026-12-31T16:23:00+00:00"
     }
    ]
   },
@@ -83,60 +83,52 @@
    "nome": "AI e tecnologia",
    "notizie": [
     {
-     "titolo": "Anthropic (Claude) frustrano diversi tentativi di cyberattacco e chiedono di rafforzare la sicurezza dell’intelligenza artificiale",
+     "titolo": "Il caso Grok: SpaceX avrebbe sfruttato Claude di Anthropic",
      "titolo_it": "",
-     "riassunto": "Anthropic ha respinto diversi attacchi informatici contro i suoi sistemi e chiede più sicurezza per l'intelligenza artificiale. Conta perché riguarda direttamente Claude e la protezione dei modelli IA usati anche in ambito tecnico.",
-     "fonte": "Demócrata",
-     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNWpzejl1MXRHR0NNSWFTaURFVl9hdDNTODg5LW9EanctYk9kUURZSGRXUzRtWHNqSGdTTFFYeE12Rlk2TVF4cFRTNFR6WWxld3dnUWVTdE5GMHhjNnpGUTd0MUdBMngxVEgzWXlLTFM2M3NELU1qUW9pRkRtUnZVTGJWOEVDQ2N2aGQzWG9pVFg1SHp5d3ZFYzNsWWtDWXBNWE5MSTRiR3JpaTNZWV9PTTEtc1VTMmRTbzM0OFctcU5sa2MxSlZoaUZnN0VTTXVPMnl0T3JlWjEtNzZuRk5TX2x2MS1ncnFnX2RSLU9QcW44UjZINlE1LdIB_gFBVV95cUxPYWM0cXZqZVFmaUlFd255NGZFeTVLZlFLQS05QUNKNmp0NTR1Z2VnU2Y2aVBtNzBYVXlCVkgzVlVxOGJiWlVySFF2ZFFqeU04OEJmeW1xNDh0Z0VocXppS1lyN0RqUU9ndnBhblRmbWtacmlST1o3Qnlta0tHWW5fNXAyVTJzckR4VVM3bUZsWE9KOENsTXZ4Q0s2U2VpTEdpcHhsbWNIS2lmbkhvUGFzVEFucGpmdnhNSEZ5aWZXTkllQXRhYVVjb3FVTER5SWxFOVFJUGhTRDE3MU84TkJ1bi01cExDVW1QOVpWUFBieHZ0eFd5cW5RV2dkMlB4Zw?oc=5",
-     "ora": "2026-12-31T12:50:33+00:00"
+     "riassunto": "SpaceX avrebbe utilizzato Claude di Anthropic nello sviluppo di Grok. Il fatto collega direttamente l'industria spaziale con i modelli linguistici, un ambito sempre più rilevante per chi cerca opportunità nel settore aerospaziale.",
+     "fonte": "Tom's Hardware",
+     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPajBGbG9oU1ByVlF1N0pQcWFwQ3pOYmw2WHRyQk1ZRWt1dUFLZGUyQkNUTjF4Wm5Td2VsMTdGWTFmQWo4d2hVVkhpQjZsVFdXNGZQcUFHSFF2YlEyRjFyRllpUDd4T2hrNmtYbThwZ1JQbENYU3RCbjdKVW5hM1hHdTl5SVQ?oc=5",
+     "ora": "2026-12-31T08:19:23+00:00"
     },
     {
-     "titolo": "SpaceX ha usato Claude di Anthropic per addestrare Grok",
+     "titolo": "Anthropic nel mirino di una class action dopo che Claude Desktop ha scansionato di nascosto i PC degli utenti",
      "titolo_it": "",
-     "riassunto": "SpaceX avrebbe usato Claude di Anthropic per addestrare Grok, il modello di xAI. Conta perché collega il settore spaziale con l'intelligenza artificiale, due aree di interesse principale.",
-     "fonte": "Punto Informatico",
-     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcGxvUGNTVUlVaGhuaHlSS3VBYldlOUNHOFVnTEtud0VYT0NBYzJZQTBTVDhpa0pkVXB2eTZOc1EyZ1lUbGVjOGkzeXNjc3I3Q0hQaW9YemcwbjZSallZU0xVRW9MY3NscDFyaDRRQzJVbGE2SnJLd3FhZFR1VFYydTAzbDNmUQ?oc=5",
-     "ora": "2026-12-31T09:38:45+00:00"
+     "riassunto": "Anthropic è oggetto di una class action dopo che Claude Desktop avrebbe scansionato i computer degli utenti senza autorizzazione. Il caso riguarda la privacy e la fiducia nei modelli linguistici, temi centrali per la sicurezza e i fattori umani.",
+     "fonte": "Notebookcheck.it",
+     "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxON1VtWjJKd01DeGZUSVdXTnJSYTROT3lVeXB5RzFaajBjY05tT1FBT3JuM21SZWFEVTd5alpHbTR5Ujd3Ym9RVHg1OVE5dTVYMnozNmtKbU1rcEt0T21yVy1kb2hJXy14bjNpWS1ENjdXVl9GczFKZ3N3Z0lBN0Y0aDZCcW1tazlKNC1nUUt1TU91TUNoZ0JqVXZiZUVjVGpyX241Uk9ra0h0cVZRcnV2SVJvTC00TXFKZ0p3UUpZMFFHQnB3UHluWXlxSVJOU1dlNkQyTFFPSlBPbE8xSy14TXJibUtOLTdD?oc=5",
+     "ora": "2026-12-31T14:08:15+00:00"
+    },
+    {
+     "titolo": "Anthropic punta sulla sicurezza, anche a costo di rallentare lo sviluppo dei modelli",
+     "titolo_it": "",
+     "riassunto": "Anthropic dichiara di voler privilegiare la sicurezza dei modelli anche a costo di uno sviluppo più lento. Questa scelta è importante per chi valuta l'affidabilità dell'intelligenza artificiale in contesti critici come il volo.",
+     "fonte": "remio",
+     "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcnBaajdlOWNEaVZDd3l3bnkzUW1PVjM0SmEzUFc3SEpET0YtUnFfenhtVThxa2tOX1ZYWVIyM082aFloVWRFN2h6a0JybWZxQTkwbmtQY0RVN3Naa0xMbkJsdV84LVE2ZzVPTEcxdERYZFdYMXl1cldmODBQTXVndVlBdXhiV0IwcDhqZjRxX05LZw?oc=5",
+     "ora": "2026-12-31T12:41:34+00:00"
+    },
+    {
+     "titolo": "Nvidia prepara una nuova sfida a OpenAI e Anthropic nel 2027: perché il CEO di Futurum punta su Nemotron",
+     "titolo_it": "",
+     "riassunto": "Nvidia si prepara a lanciare Nemotron per competere con OpenAI e Anthropic entro il 2027. L'arrivo di un nuovo attore cambia gli equilibri del settore e può creare nuove opportunità professionali in Italia e in Europa.",
+     "fonte": "Benzinga Italia",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNEk3WlVNcnJkSUdEc0sySmJKUFVkRjlxX2lQNjYwa1lYQ2VnV0R3azRCNFVLM2gxd3VPVFdnUUVVa2VLcnZFQ3VnOGhyUWdOYXZscDhjRDk4T1cxajFZZUhMRk9ZUjRkU1RFcHFxeFc1Yk9ZNkIzNzR0aDZmR0NPa1pnc29Xdy15S3owekwyNjVVVWRCc0NZa2ROaGd2MFA0?oc=5",
+     "ora": "2026-12-31T15:58:08+00:00"
     },
     {
      "titolo": "OpenAI e Anthropic sfidano i matematici: nell’era dell’AI il vero valore non è trovare le risposte, ma dimostrare che sono giuste",
      "titolo_it": "",
-     "riassunto": "OpenAI e Anthropic affermano che nell'era dell'IA conta più dimostrare che una risposta è corretta che semplicemente trovarla. Conta perché tocca il ruolo della verifica e della sicurezza nei sistemi intelligenti, tema chiave per un ingegnere.",
+     "riassunto": "OpenAI e Anthropic sostengono che nell'era dell'AI conti meno trovare la risposta che dimostrare che è corretta. Il concetto è utile per chi si occupa di sicurezza del volo e gestione del traffico aereo, dove la verificabilità è essenziale.",
      "fonte": "Industria Italiana",
      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPaGZJWHRIdU1ZSlZpMm0wb0tHblBlRFdsMjdlckNSdHY1dHRleHNERUdpMVpYWEd3d0FoWjRNQVJhaENlRjFrcm5Ncnlla0d4SmU2aTJDa00yWEZ5RDJObF9OaldrUDJMdkdKeFh1dDQ0SW5vWFh3U25DS1VwVzNQQjZiajMtTDR5NkhXNW51ZkFONUJndm5STVVaQm54NVZ1VTNaY0dacWlTb3E2T2lraTg3Zzg5X1Mzd0xCc2o1WjBvel9DVElpQ3NoMlFDVEs3dkRUSGVVeF9PX1NYemx3T3JKamlYazlEdXFtV2pGNUw?oc=5",
      "ora": "2026-12-31T08:29:52+00:00"
     },
     {
-     "titolo": "Google’s Gemini AI code breach is being investigated by the FBI",
-     "titolo_it": "L'FBI indaga sul furto di codice di Gemini",
-     "riassunto": "L'FBI sta indagando sull'attacco informatico che ha permesso di rubare il codice di due modelli Gemini di Google. Conta perché mostra che anche i concorrenti di Claude subiscono violazioni di sicurezza rilevanti.",
-     "fonte": "The Verge",
-     "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-     "ora": "2026-12-30T09:28:47-05:00"
-    },
-    {
-     "titolo": "Anthropic disattiva il codice di tracciamento dopo le proteste",
+     "titolo": "Anthropic ha rilevato e bloccato un accesso ai sistemi interni",
      "titolo_it": "",
-     "riassunto": "Anthropic ha disattivato un sistema di tracciamento dopo le proteste degli utenti. Conta perché riguarda la privacy di chi usa Claude, strumento rilevante per lo studio e il lavoro.",
-     "fonte": "remio",
-     "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMXhaZGFRQWdHLTlySjVtTU01Q19HbXpndE55ZWxOR1ZmdTBkQmpZS2tGYlNNOUdoN0xieG5TLXNxdWR4YnVuVFJ4REVUU0J1dE1RTWZSNFdxck5BMlRSQlZFQVVlUGlWUTRTYXIxcXJnNGY4blRLV3ZKeGEwS1Y3bzhNdlQ?oc=5",
-     "ora": "2026-12-31T12:39:12+00:00"
-    },
-    {
-     "titolo": "Claude Desktop invia l'ID account a Sift, un utente scopre anche il titolo di una chat",
-     "titolo_it": "",
-     "riassunto": "Claude Desktop invia l'ID account a Sift e può esporre il titolo delle chat. Conta perché è un problema pratico di privacy per chi utilizza l'applicazione desktop di Claude.",
-     "fonte": "Pasquale Pillitteri",
-     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1VbTRiZUgwaEU5ZWhrYnNGOUd3WU0zUUx1LVNOa2tQenhxVFlXb2FPZC15REtfc1lmWGZQNjVabnhETjQ0MjhLQnJuRG9YbVZ0ZHlSbnVzSEtxVnFYNC1hZF9EU09QR3JZTjhNUGJIc2tkUDk5T2VZbWIxc0k?oc=5",
-     "ora": "2026-12-31T12:04:17+00:00"
-    },
-    {
-     "titolo": "Perplexity CLI importa le sessioni di Claude Code e Codex",
-     "titolo_it": "",
-     "riassunto": "Perplexity CLI può importare le sessioni di Claude Code e Codex. Conta perché offre uno strumento utile per chi sviluppa con l'intelligenza artificiale.",
-     "fonte": "remio",
-     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVzRKRnBZUEt2ZHBuUkRieTVvdkJkanJabE9KVjBNa2JSRS1UU1dYaG14aHVGeTB6OHo3ekFmaERROHp4LWxwSGZqOU1zcEc3eUQ3RHRDVmtpRFV3R3p0eE5aeGFyeWdJaC13R1NnRDVkWTZOVWF6V0E3OTdtVklISDlFRFhBMmZpQ2FiRWxObw?oc=5",
-     "ora": "2026-12-31T12:40:10+00:00"
+     "riassunto": "Anthropic ha individuato e bloccato un accesso non autorizzato ai suoi sistemi interni. L'episodio evidenzia i rischi di sicurezza informatica nelle aziende di intelligenza artificiale e l'importanza della protezione dei dati.",
+     "fonte": "Punto Informatico",
+     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTE44MzVKTmdESjhnczBSUE9PU1VwWnEyTnJJaWtoN25qVnEyYWcycmdwMmplSHBGTWdDOFQwOHNBS1FFQTFyNWlTMGpiczhfaTcycjIzUkNYQldtUVlnLWZZclFKVFE5SGlCRWVfRzFoeElMMTNYQlR5cjNBRTFKM2lCczRSeVFTOHBmaXNR?oc=5",
+     "ora": "2026-12-31T13:52:56+00:00"
     }
    ]
   },
@@ -147,7 +139,7 @@
     {
      "titolo": "Macrì (Leonardo): \"\"Al Sud futuro estremamente positivo, in Campania 160 milioni e 300 assunzioni",
      "titolo_it": "",
-     "riassunto": "Leonardo prevede 160 milioni di investimenti e 300 assunzioni in Campania. La notizia conta perché offre posti di lavoro diretti nel settore aerospaziale italiano per ingegneri.",
+     "riassunto": "Leonardo investirà 160 milioni in Campania e assumerà 300 persone. Conta perché offre opportunità di lavoro dirette nel settore aerospaziale in Italia.",
      "fonte": "eg news",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjVpTDZsQTlhQ2ExT3daY3B2N1dUazdkRVZzakJ5M2l0WFVReGhRdjljZnNaWlFublhOb01yZGJpbjNFVUk1eHVpQmI2LU9VQ3BuX0RCTkh5bmZiNFlib183WUdJb21hWml0UmZWbTJ4czM3RVhpa1h1YURTdmV1MGdxLU9tbExEaEJyM3pLVExJTWtCSjR2ZVBPR1ItaWxpZHNveExfVy1GUGtsbFdEYlhMcnI?oc=5",
      "ora": "2026-12-30T04:44:44+00:00"
@@ -155,23 +147,23 @@
     {
      "titolo": "Aerospazio: le nuove rotte per gli studenti in un settore a \"tolleranza zero\"",
      "titolo_it": "",
-     "riassunto": "Vengono illustrate le nuove rotte per gli studenti che vogliono lavorare nel settore aerospaziale, definito a tolleranza zero. Conta perché indica quali competenze e percorsi sono richiesti oggi dall'industria.",
+     "riassunto": "L'articolo illustra i percorsi formativi e professionali per gli studenti che vogliono lavorare nell'aerospazio. Conta perché spiega le competenze richieste in un settore con standard di sicurezza molto alti.",
      "fonte": "VareseNews",
-     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZEJVNUtRXzRVWEtMNTM2S1BDdUVhM19XSXdYbzI5V2tKYmlEczIwbVRIM0FtN1VUM2VzMjdLSEw5STBBN0tMX0FJc21aT2d5aUdhalVmZ0I2QjFmMGNOUDU5R1ZZX0NJdm1VTHBrUUN2NWZISXBtYjQySWFaZl9LMEx3eFdkTTBXaUJGaC1YS2I1NVN1TGNDTklJQUhzM3ZzYlZTdjQ1QkxMMkdwR1ZSWmtfc2RPUDNt?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeFhWNVFzNzEtdHNFX290bTRYWFdmVURUMTJVWS1tazAxWjhPX3JEZ1d6WXRwRzFtdldaSk8tTTZfOTA0Qk5xUjY5UExwa1hfZ2V4UzBReDNpRG4zWDZhbTI0MXZaSlJzamhtQ0VWWnp4WWt0bVZaUzd1bS1lbHlIb2R0M3lqV255M3d3YTBjRWVvT3B5Q29FNWN4bVVoVjFJV3plV0F6eThJVnczYVBHcnVUekJ3Z0U?oc=5",
      "ora": "2026-12-30T07:03:17+00:00"
     },
     {
      "titolo": "Master universitari 2027, le scadenze di gennaio da Palermo a Roma",
      "titolo_it": "",
-     "riassunto": "A gennaio 2027 scadono i bandi per diversi master universitari da Palermo a Roma. Conta perché uno studente magistrale può scegliere una specializzazione utile per il lavoro.",
+     "riassunto": "Sono in scadenza a gennaio le iscrizioni a vari master universitari da Palermo a Roma. Conta perché permette allo studente di scegliere una specializzazione utile per il lavoro.",
      "fonte": "UniversiNet Magazine",
      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Kd0RCMEQwcDZ6VVZuSWJudmZtZE03WTNKUXRxTXVWVlhVSHhKNXJpV01NNEw5NXVaNy1XNlUxZXpuaW8xLUZXUTVnMFU0aC1rVmpzaW45UEdmWURPQm93Mmk5MVpHcGVhMjE2UjFKbkR3REZxYUwzVw?oc=5",
-     "ora": "2026-12-31T09:01:34+00:00"
+     "ora": "2026-12-31T09:01:15+00:00"
     },
     {
      "titolo": "Premi di laurea 2027: tre bandi in scadenza a gennaio e febbraio",
      "titolo_it": "",
-     "riassunto": "Sono in scadenza tra gennaio e febbraio 2027 tre bandi per premi di laurea. Conta perché premiano il merito dei neolaureati e possono supportare l'avvio della carriera.",
+     "riassunto": "Tre bandi per premi di laurea scadono tra gennaio e febbraio 2027. Conta perché offrono riconoscimento economico a chi si è appena laureato.",
      "fonte": "UniversiNet Magazine",
      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ3ZGeUNWWEVfTEE3WGstOVlsS2JRVGdaUVF6RWkzdU5UOFA5V0p6OEVGVVhORGVCTGotaTJnNENWMXdFZlV1V3hxSDcyNFB2RHl6d053SklWX0pmREtvelY4OTZkb2lHaGdUdThuZ0oyUndEbzhzVmNGWDFDd2J5ajdoODlPMHNVc3VKSmotSF95UXBnV2pVSg?oc=5",
      "ora": "2026-12-29T18:44:39+00:00"
@@ -179,26 +171,10 @@
     {
      "titolo": "Erasmus, 40 anni di studio in Europa: la storia di Sofia Corradi e come partire",
      "titolo_it": "",
-     "riassunto": "L'Erasmus compie 40 anni e l'articolo spiega come partecipare, partendo dalla storia di Sofia Corradi. Conta perché offre un'opportunità concreta di studio ed esperienza in Europa.",
+     "riassunto": "L'articolo racconta i 40 anni di Erasmus e spiega come partecipare al programma. Conta perché è una opportunità concreta per studiare o fare tirocinio in Europa.",
      "fonte": "UniversiNet Magazine",
      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZTBGckJ0d2Z0dzk1THdWZHljX0ZKcjRUNG05bHV1WEZySTN4cWpsbzduV1FQWHhQRVg4SWwzUjlWTHB4U1piVy1aTURvSGpnRkRqQWlidVkyMmxjSzQ5b0t2MXlJaHpGcFVPR0RQaGRkYXdSWTJEX091ZnVwWm5rU2RmOTlfZw?oc=5",
      "ora": "2026-12-29T13:41:39+00:00"
-    },
-    {
-     "titolo": "Cinque delle università più antiche d’Italia: Bologna, Padova, Napoli, Siena e Sapienza",
-     "titolo_it": "",
-     "riassunto": "Vengono elencate le cinque università più antiche d'Italia, tra cui la Sapienza di Roma. Conta perché dà conto del ruolo storico dell'ateneo dove studia il lettore.",
-     "fonte": "UniversiNet Magazine",
-     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOUxaaUF1RzZNeVF3QzBNa19UUWljd3M4RnVPM1NfWXJWRVAwWUk0Qk1qQ2VrMXQtdUdqWmZ0OXlhZEJVaXFvd2VKLVM5ejM5V3JPTWVEcGJXdHlGNkg4VzBEUkRsc2FTLWhlRXFVekNpVTJrYXJ0MUtoVUE5X3JmVWZGRXF4UTV2Nk11SlBRNW9yb3NYbmpZU3BR?oc=5",
-     "ora": "2026-12-29T13:41:39+00:00"
-    },
-    {
-     "titolo": "Concorsi gennaio 2027: oltre 5.000 assunzioni, bandi e scadenze",
-     "titolo_it": "",
-     "riassunto": "A gennaio 2027 sono previste oltre 5.000 assunzioni con vari bandi e scadenze. Conta perché segnala opportunità di lavoro, anche se non specifiche per l'aerospazio.",
-     "fonte": "Ti Consiglio",
-     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8yOUp6U3RTa2toWEtCZGVoQm00aE41M3QyYnUxWU1wOGZyTm9ZcC0wZkFJakpoenM5TWducjQ1WGQyanh1bnRvYlRlenhFOXR6X3RnaGg5MWVRM3RFZkhjRzBEYlBieVpaa2FxZ2lLRHpTU0U?oc=5",
-     "ora": "2026-12-28T08:48:00+00:00"
     }
    ]
   },
@@ -207,50 +183,73 @@
    "nome": "Attualità",
    "notizie": [
     {
-     "titolo": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-     "titolo_it": "Iran pronto alla guerra, Trump valuta nuovi attacchi",
-     "riassunto": "Gli Stati Uniti valutano nuovi attacchi contro l'Iran e Teheran si dice pronta alla guerra. Le tensioni hanno fatto salire il prezzo del petrolio e aumentano il rischio di un conflitto in Medio Oriente.",
-     "fonte": "BBC World",
-     "link": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
-     "ora": "2026-12-31T12:33:17+00:00"
+     "titolo": "Media Usa: Trump valuta nuovi attacchi all'Iran dopo il bombardamento a Cuba",
+     "titolo_it": "Tensioni tra USA e Iran",
+     "riassunto": "Donald Trump valuta nuovi attacchi contro l'Iran, provocando minacce di guerra totale da parte di Teheran.",
+     "fonte": "Euronews",
+     "link": "https://it.euronews.com/2026/12/31/media-usa-trump-valuta-nuovi-attacchi-alliran-dopo-il-bombardamento-a-cuba",
+     "ora": "2026-12-31T11:46:14+01:00"
     },
     {
-     "titolo": "Watch: On the ground in Cuba after US strikes",
-     "titolo_it": "Attacco statunitense a un obiettivo a L'Avana",
-     "riassunto": "Gli Stati Uniti hanno colpito con un raid aereo un magazzino nel porto dell'Avana, definito una struttura per droni. L'azione apre una crisi diretta tra Washington e l'Avana.",
-     "fonte": "BBC World",
-     "link": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
-     "ora": "2026-12-30T19:59:03+00:00"
+     "titolo": "Prezzo del petrolio +5%: il greggio verso il maggior rialzo annuo da 5 anni",
+     "titolo_it": "Rialzo prezzo petrolio",
+     "riassunto": "Il prezzo del greggio è salito di oltre il 5% a causa del rischio di un'escalation militare in Medio Oriente.",
+     "fonte": "Euronews",
+     "link": "https://it.euronews.com/2026/12/31/prezzo-del-petrolio-5-il-greggio-verso-il-maggior-rialzo-annuo-da-5-anni",
+     "ora": "2026-12-31T09:42:53+01:00"
     },
     {
-     "titolo": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
-     "titolo_it": "Tregua tra Russia e Ucraina e scambio di prigionieri",
-     "riassunto": "Russia e Ucraina hanno scambiato centinaia di prigionieri mentre regge la tregua di Capodanno. L'accordo segnala una possibile pausa nei combattimenti della guerra in corso.",
-     "fonte": "BBC World",
-     "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-     "ora": "2026-12-31T11:25:36+00:00"
+     "titolo": "Ucraina e Russia scambiano 350 prigionieri di guerra mentre la tregua di Capodanno sembra reggere",
+     "titolo_it": "Scambio prigionieri Russia-Ucraina",
+     "riassunto": "Russia e Ucraina hanno scambiato 350 prigionieri di guerra mentre regge una tregua di Capodanno.",
+     "fonte": "Euronews",
+     "link": "https://it.euronews.com/2026/12/31/ucraina-e-russia-scambiano-350-prigionieri-di-guerra-mentre-la-tregua-di-capodanno-sembra-",
+     "ora": "2026-12-31T15:12:31+01:00"
+    },
+    {
+     "titolo": "Trump parla di 'ottime conversazioni con Cuba' ma L'Avana smentisce: 'Nessun negoziato né dialogo'",
+     "titolo_it": "Rapporti USA-Cuba",
+     "riassunto": "L'Avana smentisce le dichiarazioni di Trump su presunti negoziati, dopo i recenti attacchi statunitensi sull'isola.",
+     "fonte": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/31/cuba-al-momento-nessun-negoziato-ne-dialogo-con-gli-usa_1846689f-4ff6-4796-8c5f-03fd625bd38d.html",
+     "ora": "2026-12-31T15:56:43+01:00"
+    },
+    {
+     "titolo": "Valanga su un villaggio nel Kashmir in India, 28 morti e 60 dispersi",
+     "titolo_it": "Valanga in India",
+     "riassunto": "Una valanga nel Kashmir ha causato 28 morti e decine di dispersi.",
+     "fonte": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/valanga-su-villaggio-nel-kashmir-in-india-il-governatore-temiamo-60-morti_e571c537-f8ff-43b4-a269-de975e5003c4.html",
+     "ora": "2026-12-31T15:59:42+01:00"
     },
     {
      "titolo": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-     "titolo_it": "Ucciso un operatore di Al Jazeera in Sudan",
-     "riassunto": "Un drone ha colpito un albergo a Gedaref uccidendo un cameraman di Al Jazeera. L'episodio mostra i rischi per i giornalisti e l'intensità del conflitto in Sudan.",
+     "titolo_it": "Attacco in Sudan",
+     "riassunto": "Un attacco con drone contro un hotel in Sudan ha ucciso un cameraman di Al Jazeera.",
      "fonte": "BBC World",
      "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
      "ora": "2026-12-31T10:52:37+00:00"
     },
     {
-     "titolo": "Bishop says more than 30 Christians beheaded in Mozambique",
-     "titolo_it": "Oltre trenta cristiani decapitati in Mozambico",
-     "riassunto": "Un vescovo riferisce che più di trenta cristiani sono stati decapitati in recenti attacchi in Mozambico. Gli episodi hanno suscitato condanna internazionale per la violenza estremista.",
+     "titolo": "Why has the US banned Chinese cars?",
+     "titolo_it": "Bando auto cinesi negli USA",
+     "riassunto": "Gli Stati Uniti hanno vietato l'importazione di auto cinesi per contrastare i sussidi statali e la concorrenza.",
      "fonte": "BBC World",
-     "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss",
-     "ora": "2026-12-31T01:16:09+00:00"
+     "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+     "ora": "2026-12-31T15:16:36+00:00"
+    },
+    {
+     "titolo": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+     "titolo_it": "Cyberattacco a Woolworths",
+     "riassunto": "Il gigante australiano della vendita al dettaglio ha subito perdite per 647 milioni di dollari a causa di un attacco hacker.",
+     "fonte": "BBC World",
+     "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+     "ora": "2026-12-31T01:52:39+00:00"
     }
    ]
   }
  ],
  "fonti_giu": [
-  "ESA: HTTPError",
-  "Google News: HTTPError"
+  "ESA: HTTPError"
  ]
 }
