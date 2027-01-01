@@ -1,0 +1,280 @@
+{
+ "giorno": "2027-01-01",
+ "creato": "2027-01-01T13:42:18+00:00",
+ "in_breve": [
+  "L'Iran avverte che un attacco degli Stati Uniti provocherebbe una guerra totale e Trump dice di non aver ancora deciso.",
+  "Per il programma GCAP servono 5.600 persone e ci sono assunzioni nel settore aerospaziale in Italia.",
+  "Anthropic ha inviato i titoli delle chat di Claude a una società esterna per due anni e mezzo."
+ ],
+ "modello": "nvidia/nemotron-3.5-super-vl:free",
+ "argomenti": [
+  {
+   "id": "aero",
+   "nome": "Aerospazio",
+   "notizie": [
+    {
+     "titolo": "Avio di Colleferro, la Consob riavvia l’esame dell’Opa di Iceye: i termini scadono il 7 gennaio INDUSTRIA",
+     "titolo_it": "",
+     "riassunto": "La Consob ha riavviato l'esame dell'offerta pubblica di acquisto di Iceye su Avio di Colleferro, con scadenza fissata al 7 gennaio. La notizia conta perché riguarda il futuro di un'azienda italiana strategica per lo spazio e la difesa e le possibili ricadute sull'occupazione nel settore.",
+     "fonte": "PRP Channel",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1fajRvbzRSbWV6LUFPZjVjX05ROWhLRURKMmpidml5aTZWa1d1Q1JhZXJFaHU2djVMM1M4TkZ1cW9neVZ3dVVyNEY0WUpPeG1DalZJNzRkT0d5cEwzdHJ5Rm8tbmM3NXBtZHo2M3NXLWZxT2RPajJlS0ZSdTdld0E?oc=5",
+     "ora": "2026-12-31T16:59:32+00:00"
+    },
+    {
+     "titolo": "Aerospazio, industria navale e difesa: la sfida delle filiere italiane",
+     "titolo_it": "",
+     "riassunto": "Il Sole 24 Ore analizza le sfide delle filiere italiane di aerospazio, industria navale e difesa. Conta perché descrive le difficoltà industriali e le prospettive di lavoro che un ingegnere aeronautico incontrerà in Italia.",
+     "fonte": "Il Sole 24 ORE",
+     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOVI0cE5YUUhXdTgyTm14aV9yalhMSHo0X21XOHpiWVhMaTVLSndiOVdhX09JTEYzZ2ZIYzZXeVFVWTV5emNpaFRwanR0TnZUZVhlbTRIZXktTTkwd2M1UVo5MnhCb0lSSzlHSTY3eElHcEN2MTUtMVhVMlZnbzFmVnVhb0NJRFRTYlQ3WnRyYUVVOE1lV0tKVFJUQUs4ekF0LVN5VjV3?oc=5",
+     "ora": "2026-12-31T17:00:06+00:00"
+    },
+    {
+     "titolo": "Prima casa sulla Luna, cosa costruisce l'Italia per la NASA",
+     "titolo_it": "",
+     "riassunto": "L'articolo spiega cosa l'Italia sta costruendo per la NASA in vista della prima casa sulla Luna. Conta perché mostra il contributo delle aziende italiane all'esplorazione spaziale e le opportunità di carriera nel settore.",
+     "fonte": "Pasquale Pillitteri",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmb1U4ZVRsWXVlZDBZekFGN0E5Q1VKWF9NZzhWYndJTXlRQmZrUGNsUWFOWkl1VkhDUFVJZ2tocXU4TWtneHhJSTBXdTJ1TXRfV096azl1Vlg4dGtZVDN6RXdvQ0xVYV9KR2VvSms4M0E5U1c5ZjVWdVRqQ2s3WWc?oc=5",
+     "ora": "2027-01-01T10:38:12+00:00"
+    },
+    {
+     "titolo": "American Airlines 737 Declares Emergency As Pilots Shut Down Engine Stuck At High Thrust",
+     "titolo_it": "Emergenza su un Boeing 737 di American Airlines per motore bloccato",
+     "riassunto": "Un Boeing 737-800 di American Airlines è tornato a Dallas dopo che l'equipaggio ha dichiarato emergenza per un motore bloccato a spinta elevata. Conta perché è un caso recente di sicurezza del volo e di gestione dell'emergenza in cabina.",
+     "fonte": "Simple Flying",
+     "link": "https://simpleflying.com/video/american-airlines-737-declares-emergency-as-pilots-shut-down-engine-stuck-at-high-thrust/",
+     "ora": "2027-01-01T13:28:21+00:00"
+    },
+    {
+     "titolo": "Airbus Wants To Stop Delivering Nearly 40% Of Jets In The Last 3 Months Of The Year, Report Finds",
+     "titolo_it": "Airbus rivede le consegne di aerei negli ultimi tre mesi dell'anno",
+     "riassunto": "Airbus vuole ridurre di quasi il 40 per cento le consegne degli aerei negli ultimi tre mesi dell'anno per evitare la ressa invernale. Conta perché illustra come un grande costruttore sta ripensando la pianificazione produttiva per il 2027 e oltre.",
+     "fonte": "Simple Flying",
+     "link": "https://simpleflying.com/airbus-wants-stop-delivering-neary-40-percent-jets-last-3-months-year-report/",
+     "ora": "2027-01-01T02:05:20+00:00"
+    },
+    {
+     "titolo": "US President signs ROTOR Act into law nearly two years after DCA midair tragedy",
+     "titolo_it": "Firmato il ROTOR Act sulla sicurezza aerea dopo l'incidente di DCA",
+     "riassunto": "Il presidente degli Stati Uniti ha firmato una nuova legge sulla sicurezza aerea dopo la tragedia di metà aria a Washington. Conta perché introduce norme su elicotteri e spazio aereo, temi legati alla sicurezza del volo e alla gestione del traffico aereo.",
+     "fonte": "AeroTime",
+     "link": "https://www.aerotime.aero/articles/us-president-donald-trump-signs-rotor-act-dca-midair-tragedy",
+     "ora": "2026-12-31T16:23:20+00:00"
+    },
+    {
+     "titolo": "L’Air Force ordina altri sei HH-60W Jolly Green II",
+     "titolo_it": "",
+     "riassunto": "L'Air Force statunitense ha ordinato altri sei elicotteri HH-60W Jolly Green II. Conta perché segnala la domanda continua di piattaforme elicotteristiche e l'attività del comparto difesa aerospaziale.",
+     "fonte": "MiGFlug",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9oWG5uQldtT1huZHJyRkZ5TFd0aklpLUpEQ1lrR1hqMThBVC0xUTdYSFJkdGFwVm9wYW5md2lEN0QtOHlaOHdJcTNqajU4cDAzeGFPajA4bDViV0VXX1JtMXRiZk1iNzJmQWREVVdBTUk1Q3BVbjlOQTFpREY?oc=5",
+     "ora": "2027-01-01T11:44:48+00:00"
+    },
+    {
+     "titolo": "King Air crash kills two in Ecuador airport’s second accident in 83 days",
+     "titolo_it": "Incidente di un King Air in Ecuador, secondo in 83 giorni",
+     "riassunto": "Un Beechcraft King Air 350i dell'Aeronautica ecuadoriana è uscito di pista uccidendo due persone. Conta perché è un altro esempio di incidente aeroportuale e di sicurezza del volo in contesto operativo.",
+     "fonte": "AeroTime",
+     "link": "https://www.aerotime.aero/articles/king-air-crash-ecuador-cuenca-airport-two-killed",
+     "ora": "2026-12-31T17:30:41+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "nome": "AI e tecnologia",
+   "notizie": [
+    {
+     "titolo": "Anthropic ha inviato per due anni e mezzo i titoli delle chat di Claude a una società esterna. Come controllare su Mac e Windows",
+     "titolo_it": "",
+     "riassunto": "Anthropic ha inviato per due anni e mezzo i titoli delle conversazioni di Claude a una società esterna chiamata Sift. Conta perché riguarda la privacy di chi usa Claude e spiega come verificare la condivisione su Mac e Windows.",
+     "fonte": "DDay.it",
+     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNSTRVS194NjA1N09nV3BKb3VPZTg1THF1Z1R1ZGVMN2hWQUxOOE9PU3hyTHpoYS1qZFdEbGZ2WnFQYU5MXzFzXy12U3NnU1U2NE5WazRJUTJEdlMwSEF4Y016Z281Y2R6Qk94NFBVVGZPRkc5NEFHSjVqYW9aX2FHZTI0MVNJNEY4bmpWZ2VLVFlmcElJV1BiSHJ3SzVmUGVnVkY3UTItM1VWU0doS002UXR0M3QxMnNYaWlQZWtpbnVTVEItS2pKcXIzQXR5OVFyVFc4LWRabXJRckxsOEpqaVQxNUhFNTJGbXBEelI0MkZjam5GcEE?oc=5",
+     "ora": "2027-01-01T09:44:00+00:00"
+    },
+    {
+     "titolo": "Bug di ChatGPT desktop, codice e file .env inviati a OpenAI",
+     "titolo_it": "",
+     "riassunto": "Una falla nella versione desktop di ChatGPT ha inviato codice e file di configurazione sensibili a OpenAI. Conta perché mostra i rischi per la sicurezza dei dati quando si usano strumenti di intelligenza artificiale installati in locale.",
+     "fonte": "Pasquale Pillitteri",
+     "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9LZ1Ezb3hPVTBEbk80SFpnQ0lGcWpLd2tEWExtakp3ZGgxNVJIUkdyb0F4cmJ4cXRnZllXU2dMZ3I3em5TUGlwSTVabWJrajFFcnlMb0tEOWNtX3dueFlhNEl0VWl3MDRwbHlVWndHSm1JUFRFeXNmWUdKcWpxdw?oc=5",
+     "ora": "2027-01-01T10:30:34+00:00"
+    },
+    {
+     "titolo": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+     "titolo_it": "Codex Desktop invia diff di Git alle analisi anche con le analisi disattivate",
+     "riassunto": "Lo strumento Codex Desktop di OpenAI invia le modifiche del codice ai sistemi di analisi anche quando l'utente le ha disattivate. Conta perché segnala un problema di trasparenza sulla gestione dei dati nei tool di programmazione basati su AI.",
+     "fonte": "Hacker News",
+     "link": "https://github.com/openai/codex/issues/71902",
+     "ora": "2027-01-01T07:21:10+00:00"
+    },
+    {
+     "titolo": "AWS ritira Kimi K3, modello di Intelligenza Artificiale, da Bedrock",
+     "titolo_it": "",
+     "riassunto": "AWS ha rimosso il modello Kimi K3 dalla piattaforma Bedrock. Conta perché mostra come i grandi provider cloud selezionano e ritirano modelli di intelligenza artificiale, utile per chi cerca opportunità nel settore cloud e AI.",
+     "fonte": "Tom's Hardware",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSTh0bEFfWTRaSDdmdmJDR2NjTkdrM1J4RGk3a2ZiOWlKajBITDl4andUZ202UUw5QUh6SWhKY1JmMU1KYUFHMHR2RXZScEotX2doaEpMWXFtLVpXTFpiYWtlOU4wbEFsME5LU0JfSnI2LTc3clgwT085S1hKVGpHcldPRWdDdFdDYkRmUm9KVlczTWhHdi01VEtOMm8?oc=5",
+     "ora": "2026-12-31T19:39:00+00:00"
+    },
+    {
+     "titolo": "Tell HN: Opus 5.5 is aggressively checking licenses",
+     "titolo_it": "Opus 5.5 controlla le licenze in modo aggressivo",
+     "riassunto": "La nuova versione Opus 5.5 di Claude rifiuta di usare codice con licenze non compatibili. Conta perché influenza chi utilizza l'intelligenza artificiale per lo sviluppo software e la gestione delle licenze.",
+     "fonte": "Hacker News",
+     "link": "https://news.ycombinator.com/item?id=51139671",
+     "ora": "2026-12-31T22:33:02+00:00"
+    },
+    {
+     "titolo": "Anthropic sventa gli attacchi e spenderà di più in sicurezza",
+     "titolo_it": "",
+     "riassunto": "Anthropic comunica di aver sventato attacchi e annuncia maggiori investimenti in sicurezza. Conta perché la sicurezza dei sistemi di intelligenza artificiale è un tema crescente per l'industria e per chi vuole lavorare nel settore.",
+     "fonte": "Techzilla.it",
+     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1aNmdiSzBhczdVbWZycHNYN2lzbi1RMUhZeGZQdjc4ZEhvZkF1OC04SjFnYWo5ellDanpTWDhFU3NNNnhMYlp2NE13dHZKOEl2QV9RVHVxeDJoa0t1aEpKcWwwcUJlSXdzcnZaMWM3eGZ1RTNuRGJzam9R?oc=5",
+     "ora": "2027-01-01T12:05:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "lavoro",
+   "nome": "Università e lavoro",
+   "notizie": [
+    {
+     "titolo": "GCAP, mancano 5.600 persone: chi assume in Italia?",
+     "titolo_it": "",
+     "riassunto": "Il programma GCAP cerca 5.600 persone in Italia. Conta perché segnala opportunità di lavoro concrete nell'aerospazio e difesa per laureati in ingegneria.",
+     "fonte": "Economia Italiacom",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBmdmhrV2RjZjN3aXVTNS10UnY3QVVIRmE3OTBKYkFqOXdkWVFicVB6OHVQWk1pT2xDbUlSb0s4dk5tUkdyYU9NTDhUYk1HckZuSC1ZaTFmckhEWndqckhHdDZLZk52S09uejY1LW5MMzJfUDBKUjNVVFdYNA?oc=5",
+     "ora": "2026-12-31T07:32:21+00:00"
+    },
+    {
+     "titolo": "Aerospazio: le nuove rotte per gli studenti in un settore a \"tolleranza zero\"",
+     "titolo_it": "",
+     "riassunto": "L'articolo illustra le prospettive per gli studenti nel settore aerospaziale. Conta perché collega formazione e sicurezza del volo, temi chiave per il profilo.",
+     "fonte": "VareseNews",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeFhWNVFzNzEtdHNFX290bTRYWFdmVURUMTJVWS1tazAxWjhPX3JEZ1d6WXRwRzFtdldaSk8tTTZfOTA0Qk5xUjY5UExwa1hfZ2V4UzBReDNpRG4zWDZhbTI0MXZaSlJzamhtQ0VWWnp4WWt0bVZaUzd1bS1lbHlIb2R0M3lqV255M3d3YTBjRWVvT3B5Q29FNWN4bVVoVjFJV3plV0F6eThJVnczYVBHcnVUekJ3Z0U?oc=5",
+     "ora": "2026-12-30T07:03:17+00:00"
+    },
+    {
+     "titolo": "Macrì (Leonardo): \"\"Al Sud futuro estremamente positivo, in Campania 160 milioni e 300 assunzioni",
+     "titolo_it": "",
+     "riassunto": "Leonardo annuncia investimenti e 300 assunzioni in Campania. Conta perché offre posti di lavoro nell'industria aerospaziale italiana.",
+     "fonte": "eg news",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjVpTDZsQTlhQ2ExT3daY3B2N1dUazdkRVZzakJ5M2l0WFVReGhRdjljZnNaWlFublhOb01yZGJpbjNFVUk1eHVpQmI2LU9VQ3BuX0RCTkh5bmZiNFlib183WUdJb21hWml0UmZWbTJ4czM3RVhpa1h1YURTdmV1MGdxLU9tbExEaEJyM3pLVExJTWtCSjR2ZVBPR1ItaWxpZHNveExfVy1GUGtsbFdEYlhMcnI?oc=5",
+     "ora": "2026-12-30T04:44:44+00:00"
+    },
+    {
+     "titolo": "Premi di laurea 2027: tre bandi in scadenza a gennaio e febbraio",
+     "titolo_it": "",
+     "riassunto": "Tre bandi per premi di laurea scadono tra gennaio e febbraio. Conta perché sono opportunità di riconoscimento e finanziamento per neolaureati.",
+     "fonte": "UniversiNet Magazine",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ3ZGeUNWWEVfTEE3WGstOVlsS2JRVGdaUVF6RWkzdU5UOFA5V0p6OEVGVVhORGVCTGotaTJnNENWMXdFZlV1V3hxSDcyNFB2RHl6d053SklWX0pmREtvelY4OTZkb2lHaGdUdThuZ0oyUndEbzhzVmNGWDFDd2J5ajdoODlPMHNVc3VKSmotSF95UXBnV2pVSg?oc=5",
+     "ora": "2026-12-29T18:44:39+00:00"
+    },
+    {
+     "titolo": "Master universitari 2027, le scadenze di gennaio da Palermo a Roma",
+     "titolo_it": "",
+     "riassunto": "Scadenze di gennaio per master universitari in diverse città italiane. Conta perché uno studente magistrale può valutare specializzazioni post laurea.",
+     "fonte": "UniversiNet Magazine",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Kd0RCMEQwcDZ6VVZuSWJudmZtZE03WTNKUXRxTXVWVlhVSHhKNXJpV01NNEw5NXVaNy1XNlUxZXpuaW8xLUZXUTVnMFU0aC1rVmpzaW45UEdmWURPQm93Mmk5MVpHcGVhMjE2UjFKbkR3REZxYUwzVw?oc=5",
+     "ora": "2026-12-31T09:01:15+00:00"
+    },
+    {
+     "titolo": "Manovra 2027 e università: fondi, eccellenze e psicologi",
+     "titolo_it": "",
+     "riassunto": "La manovra 2027 stanzia fondi per università e eccellenze. Conta perché riguarda risorse e politiche che impattano sul percorso accademico.",
+     "fonte": "UniversiNet Magazine",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdWxWM1d4WTBNU2VJd3NHZVBDeVpTVFFzUS1ZUHp2cFM2dlBaZ0FLcFlaS1M3TlAxZDFMSlBxMUJsU0ZuNFlIZ2xIdUJON3VCcVdmR0xmcG03Ui1FS3gxMlRCbXZQSHkwdXpzSFBrb25jZ2xNT2stUFVmaWJCMC15cTJBUGVhbndRdjk1b2w3VQ?oc=5",
+     "ora": "2027-01-01T09:34:04+00:00"
+    },
+    {
+     "titolo": "Erasmus, 40 anni di studio in Europa: la storia di Sofia Corradi e come partire",
+     "titolo_it": "",
+     "riassunto": "40 anni di Erasmus e guida su come partecipare. Conta perché offre esperienza studio all'estero in Europa, utile per carriera aerospaziale internazionale.",
+     "fonte": "UniversiNet Magazine",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZTBGckJ0d2Z0dzk1THdWZHljX0ZKcjRUNG05bHV1WEZySTN4cWpsbzduV1FQWHhQRVg4SWwzUjlWTHB4U1piVy1aTURvSGpnRkRqQWlidVkyMmxjSzQ5b0t2MXlJaHpGcFVPR0RQaGRkYXdSWTJEX091ZnVwWm5rU2RmOTlfZw?oc=5",
+     "ora": "2026-12-29T13:41:39+00:00"
+    },
+    {
+     "titolo": "Anno nuovo, vita nuova: 3.000 assunzioni a gennaio per diplomati e laureati",
+     "titolo_it": "",
+     "riassunto": "3.000 assunzioni previste a gennaio per diplomati e laureati. Conta perché segnala opportunità di ingresso nel mondo del lavoro.",
+     "fonte": "Lavoro Facile",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU2M2WG84em9GY1ppNlBiUktMSDBqVzFqXzI2MWs4dkpHNzRZREtxZE5xYUVVcVVOR2pBbXdDbjBoZ2lQbnFZNm44Snowc1ZIN1JuSVpSaW91ZFN0SnRNZ3RwNG1vTExzNmhXblB5T3VjUnVNd21LeWN2UDNFbkZvb0xEYURPb0VkdHRKRmxYaDJMNVRidzhla2JJemhjMXZB?oc=5",
+     "ora": "2026-12-27T08:40:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "mondo",
+   "nome": "Attualità",
+   "notizie": [
+    {
+     "titolo": "Fonte Iran a Cnn: \"Se Usa attaccano sarà guerra totale\". Trump: \"Non ho ancora deciso\"",
+     "titolo_it": "",
+     "riassunto": "L'Iran ha avvertito che risponderà con una guerra totale in Medio Oriente se gli Stati Uniti lo attaccheranno, mentre Trump ha detto di non aver ancora deciso. Conta perché aumenta il rischio di un nuovo conflitto internazionale con conseguenze globali.",
+     "fonte": "Sky TG24",
+     "link": "https://tg24.sky.it/mondo/2026/12/31/guerra-iran-usa-trump-news-diretta",
+     "ora": null
+    },
+    {
+     "titolo": "Medio Oriente, 7 membri di una famiglia tra le 15 vittime dei raid israeliani a Gaza. LIVE",
+     "titolo_it": "",
+     "riassunto": "I raid israeliani a Gaza hanno causato almeno 15 morti, tra cui sette membri di una stessa famiglia. Conta perché il conflitto continua a produrre vittime civili e a destabilizzare l'area.",
+     "fonte": "Sky TG24",
+     "link": "https://tg24.sky.it/mondo/2027/01/01/guerra-iran-usa-trump-news-diretta",
+     "ora": null
+    },
+    {
+     "titolo": "Kiev: 'Sei morti e 15 feriti in violazioni della tregua da parte dei russi'",
+     "titolo_it": "",
+     "riassunto": "L'Ucraina ha denunciato sei morti e quindici feriti per attacchi russi con droni e bombardamenti nonostante la tregua. Conta perché mostra che la guerra in Ucraina è ancora attiva e causa vittime.",
+     "fonte": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/europa/2027/01/01/kiev-sei-morti-e-15-feriti-in-violazioni-della-tregua-da-parte-dei-russi_d4e0aba8-b397-4c3b-8458-adf5208d585a.html",
+     "ora": "2027-01-01T13:20:03+01:00"
+    },
+    {
+     "titolo": "Russia e Ucraina si scambiano 700 prigionieri di guerra nel cessate il fuoco di Capodanno",
+     "titolo_it": "",
+     "riassunto": "Russia e Ucraina hanno scambiato 700 prigionieri di guerra grazie a un accordo mediato dagli Stati Uniti durante il cessate il fuoco di Capodanno. Conta perché è uno dei più grandi scambi di prigionieri dall'inizio del conflitto.",
+     "fonte": "Euronews",
+     "link": "https://it.euronews.com/video/2027/01/01/russia-e-ucraina-si-scambiano-700-prigionieri-di-guerra-nel-cessate-il-fuoco-di-capodanno",
+     "ora": "2027-01-01T10:28:08+01:00"
+    },
+    {
+     "titolo": "Dazi Usa al 35% su auto e componenti dal Canada. Pechino: 'Ritorsioni dopo il no alle nostre auto'",
+     "titolo_it": "",
+     "riassunto": "Gli Stati Uniti hanno imposto dazi al 35 per cento su auto e componenti dal Canada, scatenando la reazione di Pechino e del governo canadese. Conta perché inasprisce le tensioni commerciali e può danneggiare l'industria automobilistica nordamericana.",
+     "fonte": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2027/01/01/carney-ingiustificati-i-dazi-usa-al-35-su-auto-e-componenti-dal-canada_26df1950-6102-4c2f-a684-e5ad494797e0.html",
+     "ora": "2027-01-01T13:21:16+01:00"
+    },
+    {
+     "titolo": "Strage di migranti al largo della Tunisia, donne e bambini tra i 25 morti",
+     "titolo_it": "",
+     "riassunto": "Al largo della Tunisia sono morti almeno 25 migranti, tra donne e bambini, dopo che il loro gommone ha urtato una piattaforma petrolifera dismessa. Conta perché è l'ennesimo naufragio che evidenzia la pericolosità delle rotte migratorie nel Mediterraneo.",
+     "fonte": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2027/01/01/strage-di-migranti-al-largo-della-tunisia-donne-e-bambini-tra-i-25-morti_699e3732-5cd6-4122-89e7-369e49f1fe41.html",
+     "ora": "2027-01-01T14:34:23+01:00"
+    },
+    {
+     "titolo": "Venticinque anni con l'euro, cemento dell'integrazione europea e faro per l'Ue",
+     "titolo_it": "",
+     "riassunto": "L'euro compie venticinque anni e viene descritto come un elemento chiave per l'integrazione europea in un momento di difficoltà per l'Unione. Conta perché riguarda il futuro della moneta comune e della cooperazione tra i Ventisette.",
+     "fonte": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/economia/2027/01/01/venticinque-anni-con-leuro-cemento-dellintegrazione-europea-e-faro-per-lue_cf70fcdb-82f0-4344-b48a-2f93f31904ec.html",
+     "ora": "2027-01-01T13:49:03+01:00"
+    },
+    {
+     "titolo": "Stop all'home banking su diverse banche fino al 4 gennaio contro gli attacchi hacker",
+     "titolo_it": "",
+     "riassunto": "Diverse banche italiane hanno sospeso l'home banking fino al 4 gennaio per precauzione contro attacchi hacker, impedendo bonifici e operazioni online. Conta perché colpisce i servizi finanziari e segnala una minaccia informatica crescente.",
+     "fonte": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/31/stop-allhome-banking-su-diverse-banche-fino-al-4-gennaio-contro-gli-attacchi_c0945425-5a6c-48df-8b08-913aa70cf359.html",
+     "ora": "2027-01-01T14:10:30+01:00"
+    }
+   ]
+  }
+ ],
+ "fonti_giu": [
+  "ESA: HTTPError",
+  "MIT Technology Review: ParseError"
+ ]
+}
