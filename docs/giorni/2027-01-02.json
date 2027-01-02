@@ -1,0 +1,232 @@
+{
+ "giorno": "2027-01-02",
+ "creato": "2027-01-02T12:17:29+00:00",
+ "in_breve": [
+  "Gli Stati Uniti e Israele hanno attaccato l'Iran, con esplosioni in diversi paesi del Golfo.",
+  "Per il programma GCAP servono 5.600 persone e ci sono opportunità di lavoro in Italia.",
+  "Tesla e SpaceX potrebbero aver usato Claude di Anthropic per addestrare Grok."
+ ],
+ "modello": "nvidia/nemotron-3.5-super-vl:free",
+ "argomenti": [
+  {
+   "id": "aero",
+   "nome": "Aerospazio",
+   "notizie": [
+    {
+     "titolo": "Avio, riparte l'esame dell'Opa ICEYE: il nodo Golden Power",
+     "titolo_it": "",
+     "riassunto": "Riparte l'esame dell'Opa di ICEYE su Avio con il nodo del Golden Power. Riguarda l'industria spaziale italiana e le regole sugli investimenti esteri, con possibili effetti su occupazione e assetti strategici.",
+     "fonte": "ForzeArmate.org",
+     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ0R4amxIc0J2V0Z1S2RWSDFSNnN3Tjh5NjdlUXJScEhQNHJhRE1RbGRCV1lCWDUxcnhOMkJCQzR3X09keFNuZTg2OTlfcVRPb0ZDYW5lYTFJUmN1b3BBYkFGNlplNEQ2ajkyRWlwTURtcGlTQkdCUlJ3aDBlVlBJaWd0amFhRUdYMWc?oc=5",
+     "ora": "2027-01-01T15:16:21+00:00"
+    },
+    {
+     "titolo": "D-flight, zone geografiche UAS anche in ED-318: cosa cambia per chi ha un drone non aggiornato",
+     "titolo_it": "",
+     "riassunto": "D-flight introduce le zone geografiche UAS anche nello standard ED-318 per i droni non aggiornati. Riguarda la gestione dello spazio aereo e dei droni in Italia, tema chiave per ATM e aeroporti.",
+     "fonte": "Quadricottero News",
+     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNLUxQa3RPb1VzQnd1dTg4MmhOM0pJSTdOdWl1QXFhcHYwemw2clJZNGo3WUZJYjViS1o5OG0yWFBlUFRtSXFMRkRENVhhcFFTNDFSejU2MFZtZmE1dDFJRmQ5U1lpc0RRTEF6OWxqVmhGSU55MXFCTkp4RlotbHJ4MVVCWm0tQQ?oc=5",
+     "ora": "2027-01-02T10:13:00+00:00"
+    },
+    {
+     "titolo": "Why The Boeing 737's Flat-Bottomed Engines Exist",
+     "titolo_it": "Perché i motori del Boeing 737 hanno la parte inferiore piatta",
+     "riassunto": "Spiega l'origine di una scelta di design di sessant'anni fa che ancora oggi caratterizza il Boeing 737. Mostra come decisioni storiche influenzano ancora la sicurezza e l'ingegneria degli aerei di linea.",
+     "fonte": "Simple Flying",
+     "link": "https://simpleflying.com/why-boeing-737-flat-bottomed-engines-exist/",
+     "ora": "2027-01-02T09:00:20+00:00"
+    },
+    {
+     "titolo": "What Pilots Actually Do During A 14-Hour Flight When The Autopilot Is Handling Everything",
+     "titolo_it": "Cosa fanno davvero i piloti durante un volo di 14 ore con l'autopilota",
+     "riassunto": "Descrive l'attività dei piloti durante voli lunghi con l'autopilota inserito. Tocca i fattori umani e l'automazione, centrali per la sicurezza del volo e la formazione degli ingegneri aeronautici.",
+     "fonte": "Simple Flying",
+     "link": "https://simpleflying.com/what-pilots-actually-do-14-hour-flight-autopilot-handling-everything/",
+     "ora": "2027-01-02T10:00:20+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "nome": "AI e tecnologia",
+   "notizie": [
+    {
+     "titolo": "2026 in LLMs: The year of tools in a loop",
+     "titolo_it": "2026 negli LLM: l'anno degli strumenti in un loop",
+     "riassunto": "Simon Willison descrive il 2026 come l'anno in cui i modelli linguistici hanno imparato a usare strumenti in modo autonomo, aprendo la strada agli agenti. Conta perché mostra come l'AI sta diventando infrastruttura critica anche per l'ingegneria e il settore aerospaziale.",
+     "fonte": "Simon Willison",
+     "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+     "ora": "2027-01-01T23:58:18+00:00"
+    },
+    {
+     "titolo": "Tesla e SpaceX potrebbero aver utilizzato Claude di Anthropic per addestrare Grok",
+     "titolo_it": "",
+     "riassunto": "Secondo Hardware Upgrade, Tesla e SpaceX potrebbero aver usato Claude di Anthropic per addestrare Grok. Conta perché collega direttamente l'industria spaziale con lo sviluppo di modelli linguistici avanzati.",
+     "fonte": "Hardware Upgrade",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOemJnWHlmbU1Rb0pzQWc5dUJSTExmbDBYdXROX09ZV0M0NWhpVUNjaDQ4QmdObmk3cHg1NllaMW83U3h2SklBVnJvY0Rnc19GN3poTURSQm15MGE3MDVjSWZGU1pzUXMzODZqS0ZrQ2VZc0ZPUkxLTlQ0ODM1ZHBvQ1lfeGRKYWx2VE52OTdERDJlTENXNUVDV2FteVhTZnVPTktvazFSdm1NQ0NaTF9wVmc4c2hZNWg3N1FLOVlrUDd3S1dIWWowQ0xGZ1lSdw?oc=5",
+     "ora": "2027-01-01T17:49:00+00:00"
+    },
+    {
+     "titolo": "Grok 5 sfida GPT e Claude: il nuovo modello AI da 1.800 miliardi di parametri entra in beta",
+     "titolo_it": "",
+     "riassunto": "Grok 5, modello da 1.800 miliardi di parametri, entra in beta e si posiziona come concorrente diretto di GPT e Claude. Conta perché amplia le opzioni di modelli AI disponibili per studio e progetti tecnici.",
+     "fonte": "Red Hot Cyber",
+     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVWNRTnRsNzc2VlhkMDQ4czBVQ3NQOUJnZFFOWGdnNG9CQUhBREpmeklUS3J2Y3dFR0J6cU00SjRIY2UtWWtOYjdXZ3dMR2F4eGdwSkk5cHE5bkZoU1M3a0Z1TFBBMV9TUU1HbWdiYXRUemM3U3BBc25YNXVOcWR2OXk5bGtBZkV1VmtaSmNQdEtHOFhXd094d1FoSHZZVFJ0NE1odjdqT21qU0tkcGx5OVQzalpiT1JWWTZrenNKZG02QQ?oc=5",
+     "ora": "2027-01-02T07:32:00+00:00"
+    },
+    {
+     "titolo": "Claude ha condiviso i titoli delle chat per due anni e mezzo: quali dati sono stati trasmessi",
+     "titolo_it": "",
+     "riassunto": "La Stampa riporta che Anthropic ha condiviso per oltre due anni i titoli delle chat di Claude con un'azienda esterna, Sift. Conta perché solleva dubbi sulla privacy dei dati per chi usa Claude per lavoro o studio.",
+     "fonte": "La Stampa",
+     "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaVdXTU5CQkF6Wi0wMWRaeFpSTmNZSElTaDBEcHM1U2xjYVZmTnNPLXREb0tRYm1Sbkp6VFhzOHVUS1RTQ3Y2aVd0RVNza0t2b1Y3ektMcE1QbTkxSFhYVDdIOUlDekJ6c19IY0I4b0pWRG1tVmluUnM3ckFobjY1dHJ1bzcweGRIUDNYTlJmRGdKV1MxRDJTWGdtYzZFb1AxcC13endwa0x0OXU5R1BHYk5sdk5SaVgxQm1lQWU5bnRId18zY0NrV1Z1TlV0cEppRkRsYUlnWHZySy1UQmNFdQ?oc=5",
+     "ora": "2027-01-02T11:17:00+00:00"
+    },
+    {
+     "titolo": "Ask HN: What tools are you using to avoid AI lock in?",
+     "titolo_it": "Evitare il lock-in nell'AI: quali strumenti usare?",
+     "riassunto": "Su Hacker News si discute quali strumenti usare per non dipendere da un unico fornitore di AI. Conta per chi vuole mantenere indipendenza nelle scelte tecnologiche durante il percorso universitario e professionale.",
+     "fonte": "Hacker News",
+     "link": "https://news.ycombinator.com/item?id=51147014",
+     "ora": "2027-01-01T14:12:19+00:00"
+    },
+    {
+     "titolo": "No more trivial problems",
+     "titolo_it": "Non esistono più problemi banali",
+     "riassunto": "Simon Willison riflette su come l'AI generativa stia cambiando il modo in cui i programmatori affrontano i problemi tecnici. Conta perché offre uno spunto utile per chi studia ingegneria e usa l'AI nel proprio lavoro.",
+     "fonte": "Simon Willison",
+     "link": "https://simonwillison.net/2027/Jan/2/trivial/",
+     "ora": "2027-01-02T09:01:52+00:00"
+    }
+   ]
+  },
+  {
+   "id": "lavoro",
+   "nome": "Università e lavoro",
+   "notizie": [
+    {
+     "titolo": "GCAP, mancano 5.600 persone: chi assume in Italia?",
+     "titolo_it": "",
+     "riassunto": "Il programma GCAP per il nuovo caccia europeo cerca 5.600 persone in Italia. È un segnale concreto di assunzioni nel settore aerospaziale e difesa per laureati in ingegneria.",
+     "fonte": "Economia Italiacom",
+     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBmdmhrV2RjZjN3aXVTNS10UnY3QVVIRmE3OTBKYkFqOXdkWVFicVB6OHVQWk1pT2xDbUlSb0s4dk5tUkdyYU9NTDhUYk1HckZuSC1ZaTFmckhEWndqckhHdDZLZk52S09uejY1LW5MMzJfUDBKUjNVVFdYNA?oc=5",
+     "ora": "2026-12-31T07:32:21+00:00"
+    },
+    {
+     "titolo": "Aerospazio: le nuove rotte per gli studenti in un settore a \"tolleranza zero\"",
+     "titolo_it": "",
+     "riassunto": "L'articolo descrive i percorsi per entrare nell'aerospazio, settore con standard di sicurezza molto rigidi. Utile per capire quali competenze servono agli studenti di ingegneria aeronautica.",
+     "fonte": "VareseNews",
+     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeFhWNVFzNzEtdHNFX290bTRYWFdmVURUMTJVWS1tazAxWjhPX3JEZ1d6WXRwRzFtdldaSk8tTTZfOTA0Qk5xUjY5UExwa1hfZ2V4UzBReDNpRG4zWDZhbTI0MXZaSlJzamhtQ0VWWnp4WWt0bVZaUzd1bS1lbHlIb2R0M3lqV255M3d3YTBjRWVvT3B5Q29FNWN4bVVoVjFJV3plV0F6eThJVnczYVBHcnVUekJ3Z0U?oc=5",
+     "ora": "2026-12-30T07:03:17+00:00"
+    },
+    {
+     "titolo": "Erasmus Sapienza 2027/28: scadenze, borse e requisiti",
+     "titolo_it": "",
+     "riassunto": "Sono aperte le scadenze per Erasmus 2027/28 alla Sapienza con borse e requisiti specifici. Offre un'opportunità di studio all'estero rilevante per il curriculum aerospaziale.",
+     "fonte": "UniversiNet Magazine",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9VaHI2RTd2c1MtSGxVdU9TbnluU0RPMS1FZEJnZW9jQ1NieHZBdzFxSmsxRERlRVU0MWhrcFNTZUNBOF91aXhKVHpWUU42NjZEYmtqd3JqeW16cDlXM3BUbEUwd2xBNzREVWs2WkVjOW94alk?oc=5",
+     "ora": "2027-01-02T10:37:12+00:00"
+    },
+    {
+     "titolo": "Master universitari 2027, le scadenze di gennaio da Palermo a Roma",
+     "titolo_it": "",
+     "riassunto": "Vengono elencate le scadenze di gennaio per i master universitari 2027 tra Palermo e Roma. Aiuta a pianificare una specializzazione dopo la laurea magistrale.",
+     "fonte": "UniversiNet Magazine",
+     "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Kd0RCMEQwcDZ6VVZuSWJudmZtZE03WTNKUXRxTXVWVlhVSHhKNXJpV01NNEw5NXVaNy1XNlUxZXpuaW8xLUZXUTVnMFU0aC1rVmpzaW45UEdmWURPQm93Mmk5MVpHcGVhMjE2UjFKbkR3REZxYUwzVw?oc=5",
+     "ora": "2026-12-31T09:01:15+00:00"
+    },
+    {
+     "titolo": "Premi di laurea 2027: tre bandi in scadenza a gennaio e febbraio",
+     "titolo_it": "",
+     "riassunto": "Sono in scadenza a gennaio e febbraio tre bandi per premi di laurea 2027. Rappresentano un sostegno economico per i migliori neolaureati.",
+     "fonte": "UniversiNet Magazine",
+     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZ3ZGeUNWWEVfTEE3WGstOVlsS2JRVGdaUVF6RWkzdU5UOFA5V0p6OEVGVVhORGVCTGotaTJnNENWMXdFZlV1V3hxSDcyNFB2RHl6d053SklWX0pmREtvelY4OTZkb2lHaGdUdThuZ0oyUndEbzhzVmNGWDFDd2J5ajdoODlPMHNVc3VKSmotSF95UXBnV2pVSg?oc=5",
+     "ora": "2026-12-29T18:44:39+00:00"
+    },
+    {
+     "titolo": "Premio di laurea DiSCo Lazio: graduatoria e come incassarlo",
+     "titolo_it": "",
+     "riassunto": "È pubblicata la graduatoria del premio di laurea DiSCo Lazio con le istruzioni per incassarlo. È un aiuto concreto per gli studenti residenti nel Lazio.",
+     "fonte": "UniversiNet Magazine",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE01WGs2U0loNk1MaHBXaGIzOGE0U2NRWlhoclh1azRTVzlPb3MxRlVHR3F2clRnc1B4bTJLX1lGOG9GeVgxTXJ5Qjl6TVV4cm1BRjRNVUhLM3R6blNYR0JveFlTRG9SM2hzYWdSaDhyVG5GQkk?oc=5",
+     "ora": "2026-12-29T08:00:00+00:00"
+    },
+    {
+     "titolo": "Manovra 2027 e università: fondi, eccellenze e psicologi",
+     "titolo_it": "",
+     "riassunto": "La manovra 2027 stanzia fondi per università, eccellenze e servizi psicologici. Influisce sulle risorse disponibili per atenei e studenti.",
+     "fonte": "UniversiNet Magazine",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdWxWM1d4WTBNU2VJd3NHZVBDeVpTVFFzUS1ZUHp2cFM2dlBaZ0FLcFlaS1M3TlAxZDFMSlBxMUJsU0ZuNFlIZ2xIdUJON3VCcVdmR0xmcG03Ui1FS3gxMlRCbXZQSHkwdXpzSFBrb25jZ2xNT2stUFVmaWJCMC15cTJBUGVhbndRdjk1b2w3VQ?oc=5",
+     "ora": "2027-01-01T09:44:30+00:00"
+    },
+    {
+     "titolo": "Classifica Censis università 2026/27: i migliori atenei",
+     "titolo_it": "",
+     "riassunto": "La classifica Censis 2026/27 indica i migliori atenei italiani. Fornisce un riferimento sulla qualità istituzionale della Sapienza rispetto ad altri poli.",
+     "fonte": "UniversiNet Magazine",
+     "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5HbWNVbWh6ZDN5Z3RIOER3bVE4djBfV1BUdGl3aW9XOUVjZ0FpNUlWenpMYjJVSWx6ckI3Vm43U010N0RLZW5HUXl5Qm56dUUwcnJKR1VYTmJsR01mM3R2OTJPZ3pVWE5vSXlraFNBTFc5X25rd2NjSnVFSmE?oc=5",
+     "ora": "2027-01-02T08:40:45+00:00"
+    }
+   ]
+  },
+  {
+   "id": "mondo",
+   "nome": "Attualità",
+   "notizie": [
+    {
+     "titolo": "How fresh attacks on Iran by US and Israel have unfolded",
+     "titolo_it": "Attacchi Usa e Israele contro l'Iran, esplosioni in diversi paesi del Golfo",
+     "riassunto": "Stati Uniti e Israele hanno lanciato missili e droni contro l'Iran; le esplosioni sono state udite in diversi paesi del Golfo e Teheran ha risposto con missili su Israele. Conta perché segna una grave escalation militare regionale con il possibile coinvolgimento di molti stati.",
+     "fonte": "BBC World",
+     "link": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss",
+     "ora": "2027-01-02T11:15:04+00:00"
+    },
+    {
+     "titolo": "Cuba, le installazioni militari bombardate dagli Usa",
+     "titolo_it": "",
+     "riassunto": "Gli Stati Uniti hanno bombardato installazioni militari cubane vicino al porto dell'Avana. Conta perché è un attacco diretto a uno stato sovrano che apre una nuova crisi internazionale nelle Americhe.",
+     "fonte": "Sky TG24",
+     "link": "https://tg24.sky.it/mondo/video/2027/01/01/cuba-installazioni-militari-bombardate-usa-1150793",
+     "ora": null
+    },
+    {
+     "titolo": "Ucraina Russia, tregua di Capodanno conclusa. Sirene anti-missile suonano a Kiev",
+     "titolo_it": "",
+     "riassunto": "È terminata la tregua di Capodanno tra Ucraina e Russia; a Kiev sono suonate le sirene anti-missile e l'Ucraina attribuisce alla Russia migliaia di violazioni e sei civili uccisi. Conta perché segna la ripresa delle ostilità nella guerra in Europa con vittime civili.",
+     "fonte": "Sky TG24",
+     "link": "https://tg24.sky.it/mondo/2027/01/01/guerra-ucraina-russia-ultime-notizie-diretta",
+     "ora": null
+    },
+    {
+     "titolo": "Gaza, almeno 20 morti nei raid israeliani a Capodanno",
+     "titolo_it": "",
+     "riassunto": "Raidi israeliani a Capodanno nella Striscia di Gaza hanno causato almeno 20 morti, tra cui bambini di una stessa famiglia. Conta perché proseguono i bombardamenti su Gaza con un alto bilancio di vittime civili.",
+     "fonte": "Sky TG24",
+     "link": "https://tg24.sky.it/mondo/2027/01/01/capodanno-gaza-attacchi-israele",
+     "ora": null
+    },
+    {
+     "titolo": "Colombia, raid aereo dell'esercito contro narcos: almeno 31 morti",
+     "titolo_it": "",
+     "riassunto": "L'esercito colombiano ha condotto un raid aereo contro i narcos causando almeno 31 morti. Conta perché rappresenta un'escalation della violenza legata al narcotraffico in Colombia.",
+     "fonte": "Euronews",
+     "link": "https://it.euronews.com/2027/01/02/colombia-raid-aereo-dellesercito-contro-narcos-almeno-31-morti",
+     "ora": "2027-01-02T08:34:23+01:00"
+    },
+    {
+     "titolo": "I dem Usa all'attacco: ''Useremo ogni strumento per la fine della guerra'",
+     "titolo_it": "",
+     "riassunto": "I democratici alla Camera statunitense annunciano una normativa vincolante per porre fine alla guerra e valutano l'impeachment. Conta perché è una grande decisione politica interna negli Stati Uniti legata ai conflitti in corso.",
+     "fonte": "ANSA",
+     "link": "https://www.ansa.it/sito/notizie/mondo/2027/01/02/i-dem-usa-allattacco-useremo-ogni-strumento-per-la-fine-della-guerra_dbe5ce4a-bbc7-4ec7-8897-799a2da7b6e4.html",
+     "ora": "2027-01-02T09:27:05+01:00"
+    }
+   ]
+  }
+ ],
+ "fonti_giu": [
+  "ESA: HTTPError",
+  "MIT Technology Review: ParseError"
+ ]
+}
